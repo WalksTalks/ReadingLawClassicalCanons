@@ -1,0 +1,2 @@
+# ReadingLawClassicalCanons
+原文日本語Claude訳を読むレポジトリ
