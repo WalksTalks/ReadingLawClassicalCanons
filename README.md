@@ -36,6 +36,12 @@
 - [巻一](%E6%9C%B1%E7%86%B9_%E6%99%A6%E5%BA%B5%E9%9B%86/%E5%B7%BB001_%E5%AF%BE%E8%A8%B3.md)（賦・詞・琴操・詩）
 - [巻二](%E6%9C%B1%E7%86%B9_%E6%99%A6%E5%BA%B5%E9%9B%86/%E5%B7%BB002_%E5%AF%BE%E8%A8%B3.md)（詩）
 
+参考メモ（朱熹の生涯と著作）:
+
+- [年譜と著作の対照表](%E6%9C%B1%E7%86%B9_%E6%99%A6%E5%BA%B5%E9%9B%86/notes/zhuxi_life_and_works.md)
+- [現存著作 成書年代順リスト](%E6%9C%B1%E7%86%B9_%E6%99%A6%E5%BA%B5%E9%9B%86/notes/zhuxi_works_chronological.md)
+- [現存著作リスト（分野別）](%E6%9C%B1%E7%86%B9_%E6%99%A6%E5%BA%B5%E9%9B%86/notes/zhuxi_extant_works.md)
+
 ## イギリス海軍判例 対訳
 
 - [ベンボウ事件 軍法会議録](%E3%82%A4%E3%82%AE%E3%83%AA%E3%82%B9%E6%B5%B7%E8%BB%8D%E5%88%A4%E4%BE%8B/benbow_1702_court_martial_parallel.md)（1702年）
