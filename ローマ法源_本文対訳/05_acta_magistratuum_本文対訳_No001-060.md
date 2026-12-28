@@ -99,12 +99,12 @@ Barnabei, NSc, 1891, p. 232 ; Dessau, Inscriptiones Latinae Selectae, Berlin, 18
 （注1）ロベールの読み：「元老院〔の決議を与えた〕」
 
 
-> (2) Τρικκαίο̣[ις](?)
+> (2) Τρικκαίο̣[ις]\(?)
 
 （注2）「トリッカ人に」（？）
 
 
-> (3) ἡμερ<ῶ>[ν](?)
+> (3) ἡμερ<ῶ>[ν]\(?)
 
 （注3）「日々の」（？）
 
@@ -202,7 +202,7 @@ Lenel, Palingenesia iuris civilis, II, Leipzig, 1889, c. 1177 ; Lenel & Peltier,
 『学説彙纂』第21巻1章（モムゼン＆クリューガー版、ベルリン、1954年）。
 
 
-> (40) Deinde aiunt aediles : ‘ ne quis canem, verrem vel minorem aprum, lupum, ursum, pantheram, leonem ’, (41) et generaliter aliudve quod noceret animal, sive soluta sint, sive alligata, ut contineri vinculis, quo minus damnum inferant, non possint, (42) ‘ qua vulgo iter fiet, ita habuisse velit, ut cuiquam nocere damnumve dare possit. si adversus ea factum erit et homo liber ex ea re perierit, <solidi> ducenti, si nocitum homini libero esse dicetur, quanti bonum aequum iudici videbitur, condemnetur, ceterarum rerum, quanti damnum datum factumve sit, dupli ’.
+> (40) Deinde aiunt aediles : ‘ ne quis canem, verrem vel minorem aprum, lupum, ursum, pantheram, leonem ’, (41) et generaliter aliudve quod noceret animal, sive soluta sint, sive alligata, ut contineri vinculis, quo minus damnum inferant, non possint, (42) ‘ qua vulgo iter fiet, ita habuisse velit, ut cuiquam nocere damnumve dare possit. si adversus ea factum erit et homo liber ex ea re perierit, \<solidi> ducenti, si nocitum homini libero esse dicetur, quanti bonum aequum iudici videbitur, condemnetur, ceterarum rerum, quanti damnum datum factumve sit, dupli ’.
 
 (40) 次いで按察官は言う。「何人も、犬、豚またはより小さな猪、狼、熊、豹、獅子を」、(41) また一般に、害を加えるその他の動物を、放たれていても、損害を加えないよう鎖で抑えておくことができないように繋がれていても、(42)「人が通常通行する所で、誰かを害し、または損害を与えうるように飼っておこうとしてはならない。もしこれに反してなされ、それによって自由人が死亡したならば200＜ソリドゥス＞、自由人が害されたと主張されるならば、審判人に善良かつ衡平と思われる額について、その他の物については、与えられ、または生じた損害の2倍額について有責判決を受けるべし。」
 
@@ -460,7 +460,7 @@ Picard, Ephèse et Claros, Paris, 1922, p. 145, n. 5 ; Roussel in Supplementum E
 （P. F. ジラール＆F. サン『ローマ人の法律』ナポリ、1977年、343–344頁、第1番）。
 
 
-> L. Aimilius L. f. inpeirator decreiuit, | utei quei Hastensium seruei | in turri Lascutana habitarent, | leiberei essent ; agrum oppidumqu<e>, || quod ea tempestate posedisent, | item possidere habereque | iousit, dum poplus senatusque | Romanus uellet. Act(um) in castreis | a. d. XII k. Febr.
+> L. Aimilius L. f. inpeirator decreiuit, | utei quei Hastensium seruei | in turri Lascutana habitarent, | leiberei essent ; agrum oppidumqu\<e>, || quod ea tempestate posedisent, | item possidere habereque | iousit, dum poplus senatusque | Romanus uellet. Act(um) in castreis | a. d. XII k. Febr.
 
 アエミリウスの子、最高指揮官（imperator）ルキウス・アエミリウスは次のように決定した。ラスクタの塔に住むハスタ人の奴隷は自由であるべきこと。また、その時に彼らが占有していた土地と町とを、ローマ国民と元老院が望む限り、引き続き占有し保有することを命じた。2月1日の12日前（1月21日）、陣営にて作成〈前189年〉。
 
