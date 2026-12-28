@@ -110,7 +110,7 @@
 このようなことを口走り、狂おしい心で私は突き進んでいた。その時、これまでになく〔欠文〕題名は『アエネイス』で、アエネアスに由来する派生名である。テセウスから『テセイス』が作られるのと同じである。そのようにユウェナリスも「しゃがれ声のコドルスの『テセイス』にこれほどたびたび悩まされて」と言っている。詩の性質は明らかである。韻律は英雄詩（ヘクサメトロス）で、語りの形式は混合形式、すなわち詩人自身も語り、ほかの人物も語らせるものである。英雄詩とは、神々と人間の登場人物から成り、真実を虚構とともに含むものである。というのも、アエネアスがイタリアに来たことは明らかであるが、ウェヌスがユッピテルと語ったとか、メルクリウスが遣わされたとかいうことは作り事であることが確かだからである。また文体は荘重体であり、これは高尚な言葉と大いなる思想から成る。というのも、われわれは語りの様式に三種類、すなわち平易体、中間体、荘重体があることを知っているからである。ウェルギリウスの意図は、ホメロスを模倣し、アウグストゥスをその祖先から称えることである。すなわちアウグストゥスはアティアの子であり、アティアはカエサルの姉妹ユリアから生まれた。そしてユリウス・カエサルは、アエネアスの子イウルスから起源を引いているのであり、ウェルギリウス自身も「大いなるイウルスから下された名」と言ってこれを確認している。巻数についてはここでは何の問題もない。ほかの著作家については問題が見いだされるが。というのも、プラウトゥスについては、ある者は二十一の劇を書いたと言い、ある者は四十、ある者は百と言っているからである。順序もまた明らかである。もっとも、ある者たちは余計なことに、第2巻が第一、第3巻が第二、第1巻が第三であると言っている。最初にイリオンが滅び、その後アエネアスがさまよい、それからディドの王国にたどり着いたからだというのである。しかし彼らは、中ほどから始めて語りによって最初のことを示し、時には予言によるように未来のことを先取りするのが詩の技法であることを知らないのである。このことはホラティウスも『詩論』で次のように教えている。「今まさに語るべきことを今語り、多くを先に延ばし、さしあたっては省くように」。それゆえウェルギリウスが巧みにそうしたことは明らかである。残るのは解釈だけであり、それは以下の解説で示されるであろう。『アエネイス』に関しては、これだけ述べれば十分であろう。『牧歌』と『農耕詩』については別の論じ方があるからである。さらに知っておくべきことは、われわれがこれから語ろうとする時に主題を提示するように、古人も自分の詩の題名から詩を始めたということである。たとえば「武器と人とを私は歌う」、ルカヌスの「エマティアの野を越えた戦争を」、スタティウスの「兄弟の戦列と交互の王権を」などである。
 
 
-> 1. 1. ARMA multi varie disserunt cur ab armis Vergilius coeperit, omnes tamen inania sentire manifestum est, cum eum constet aliunde sumpsisse principium, sicut in praemissa eius vita monstratum est. per 'arma' autem bellum significat, et est tropus metonymia. nam arma quibus in bello utimur pro bello posuit, sicut toga qua in pace utimur pro pace ponitur, ut Cicero "cedant arma togae'', id est bellum paci. alii ideo 'arma' hoc loco proprie dicta accipiunt, primo quod fuerint victricia, secundo quod divina, tertio quod prope semper armis virum subiungit, ut "arma virumque ferens'' et "arma acri facienda viro''.
+> 1. 1\. ARMA multi varie disserunt cur ab armis Vergilius coeperit, omnes tamen inania sentire manifestum est, cum eum constet aliunde sumpsisse principium, sicut in praemissa eius vita monstratum est. per 'arma' autem bellum significat, et est tropus metonymia. nam arma quibus in bello utimur pro bello posuit, sicut toga qua in pace utimur pro pace ponitur, ut Cicero "cedant arma togae'', id est bellum paci. alii ideo 'arma' hoc loco proprie dicta accipiunt, primo quod fuerint victricia, secundo quod divina, tertio quod prope semper armis virum subiungit, ut "arma virumque ferens'' et "arma acri facienda viro''.
 
 1.1.　【ARMA（武器を）】ウェルギリウスがなぜ「武器」から始めたのかについて、多くの者がさまざまに論じているが、皆が空しいことを考えているのは明らかである。先に掲げた彼の生涯で示されたように、彼がほかのところから始めていたことは確かだからである。さて「武器」によって彼は戦争を意味しており、これは換喩（メトニュミア）という比喩である。すなわち戦争において用いる武器を戦争の代わりに置いたのであって、それはちょうど平和において用いるトガが平和の代わりに置かれるのと同じである。キケロの「武器はトガに譲れ」、すなわち戦争は平和に譲れ、のように。ほかの者たちは、この箇所の「武器」を文字どおりに言われたものと受け取る。第一に、それが勝利をもたらした武器だったから、第二に、神的な武器だったから、第三に、彼はほとんど常に武器に人を結びつけているから、というのである。たとえば「武器と人とを運びつつ」や「激しき人のために作るべき武器」のように。
 
@@ -140,7 +140,7 @@
 1.6.　【QUI PRIMUS（初めて…した者）】多くの者が、少し後で、アエネアスの到来より前にアンテノルが都市を建設したと言っているのに、なぜアエネアスが初めてイタリアに来たと言ったのか、と問う。それは確かにそうであるが、ウェルギリウスは時代を考慮して、きわめて巧みにそう言ったのである。というのも、アエネアスがイタリアに来たその当時、イタリアの境はルビコン川までであった。このことはルカヌスが「そして確かな境界が、ガリアの野をアウソニアの植民者たちから隔てる」と述べている。そこから、アンテノルはイタリアに来たのではなく、ウェネティアのあるガリア・キサルピナに来たことが明らかである。しかしその後、イタリアの境がアルプスまで広げられると、この新しさが誤りを生んだのである。それでも多くの者は、この問題は後に続く語句によって解決されると考え、ウェルギリウスはアンテノルを指していると受け取られないよう、そのために「ラウィニウムの岸に」を付け加えたように見えるとしている。しかし前の解説のほうが優れている。
 
 
-> 1.7. PRIMUS [ergo] non ante quem nemo, sed post quem nullus, <ut> "tuque o, cui prima furentem fundit equum magno tellus percussa tridenti et hic mihi responsum primus dedit''. vel laudative 'primus', ut "primam qui legibus urbem fundabit, Curibus parvis''.
+> 1.7. PRIMUS [ergo] non ante quem nemo, sed post quem nullus, \<ut> "tuque o, cui prima furentem fundit equum magno tellus percussa tridenti et hic mihi responsum primus dedit''. vel laudative 'primus', ut "primam qui legibus urbem fundabit, Curibus parvis''.
 
 1.7.　【PRIMUS（初めて）】〔それゆえ〕その前に誰もいなかった者という意味ではなく、その後に誰もいなかった者という意味である。たとえば「そして汝よ、大いなる三叉の鉾に打たれて大地が初めて猛る馬を生み出した者よ」や「そしてここで彼が初めて私に答えを与えた」のように。あるいは称賛の意味での「第一の」であり、たとえば「小さなクレスから出て、初めて法によって都を基礎づける者」のように。
 
@@ -150,7 +150,7 @@
 1.8.　【AB ORIS（岸から）】類の代わりに種を置いたもの。というのも、「岸（orae）」を一般に「土地」と受け取るべきだからである。たしかに前置詞を変えている。「ex oris」と言ったほうがよかったであろう。
 
 
-> 2. 1. ITALIAM ars quidem hoc exigit, ut nominibus provinciarum praepositiones addamus, civitatum numquam. tamen plerumque perverso ordine lectum est; nam ecce hoc loco detraxit provinciae praepositionem dicens 'Italiam venit' pro ad Italiam venit. Tullius in Verrinis "ea die Verres ad Messanam venit'' pro Messanam venit. sane sciendum est usurpari ab auctoribus, ut vel addant vel detrahant praepositiones; namque ait Vergilius "silvis te, Tyrrhene, feras agitare putasti'' pro in silvis. ut ergo illic detraxit loco praepositionem, sic hic provinciae. et est figura. Italia autem pars Europae est. Italus enim rex Siculorum profectus de Sicilia venit ad loca, quae sunt iuxta Tiberim, et ex nomine suo appellavit Italiam. ibi autem habitasse Siculos ubi est Laurolavinium, manifestum est, sicut ipse alio loco dicit "Siculi veteresque Sicani et gentes venere Sicanae saepius''. sane 'Italiam' i contra naturam producta est, cum sit natura brevis.
+> 2. 1\. ITALIAM ars quidem hoc exigit, ut nominibus provinciarum praepositiones addamus, civitatum numquam. tamen plerumque perverso ordine lectum est; nam ecce hoc loco detraxit provinciae praepositionem dicens 'Italiam venit' pro ad Italiam venit. Tullius in Verrinis "ea die Verres ad Messanam venit'' pro Messanam venit. sane sciendum est usurpari ab auctoribus, ut vel addant vel detrahant praepositiones; namque ait Vergilius "silvis te, Tyrrhene, feras agitare putasti'' pro in silvis. ut ergo illic detraxit loco praepositionem, sic hic provinciae. et est figura. Italia autem pars Europae est. Italus enim rex Siculorum profectus de Sicilia venit ad loca, quae sunt iuxta Tiberim, et ex nomine suo appellavit Italiam. ibi autem habitasse Siculos ubi est Laurolavinium, manifestum est, sicut ipse alio loco dicit "Siculi veteresque Sicani et gentes venere Sicanae saepius''. sane 'Italiam' i contra naturam producta est, cum sit natura brevis.
 
 2.1.　【ITALIAM（イタリアに）】文法の規則は、属州の名には前置詞を付けるが、都市の名には決して付けないことを求める。しかしたいていは逆の順序で読まれてきた。たとえばこの箇所では、属州から前置詞を取り去って「ad Italiam venit（イタリアに来た）」の代わりに「Italiam venit」と言っている。トゥッリウス（キケロ）も『ウェッレス弾劾』で「Messanam venit」の代わりに「その日ウェッレスは ad Messanam（メッサナに）来た」と言っている。実際、著作家たちが前置詞を加えたり取り去ったりする用法を用いることを知っておくべきである。ウェルギリウスも「in silvis」の代わりに「テュッレヌスよ、汝は森で（silvis）獣を追っていると思ったか」と言っている。それゆえ、あそこで場所から前置詞を取り去ったように、ここでは属州から取り去ったのである。そしてこれは文彩である。さてイタリアはエウロパの一部である。というのも、シクリ人の王イタルスがシキリアを発って、ティベリス川の近くにある土地に来て、自分の名からイタリアと名づけたからである。そしてシクリ人がラウロラウィニウムのある所に住んでいたことは明らかであり、彼自身もほかの箇所で「シクリ人と古のシカニ人、そしてシカニの民がたびたびやって来た」と言っている。また「Italiam」の i は、本来は短いのに、自然に反して長くされている。
 
@@ -165,7 +165,7 @@
 2.3.　【LAVINAQUE VENIT LITORA（そしてラウィニウムの岸に来た）】この都市は三つの名を持っていた。まず、ラティヌスの兄弟ラウィヌスにちなんでラウィヌムと呼ばれた。その後、兄弟の死後に支配権を得て都市を拡張していたラティヌスが月桂樹（laurus）を見つけたことからラウレントゥムと呼ばれた。その後、アエネアスの妻ラウィニアにちなんでラウィニウムと呼ばれた。それゆえ「Lavinia」ではなく「Lavina」と読むべきである。アエネアスの到来の後にラウィニウムの名を受けたのであるから、彼が言ったようにラウィヌムと言うか、あるいはラウレントゥムと言うべきだったからである。もっともある者たちは、余計なことに、これは予弁法（プロレプシス）であるとしたがるが。いずれにせよ「ラウィニウムの」を加えたのは適切である。アエネアスがイタリアのどの部分に来たのかを示すためである。というのも、その当時ほかにも多くの者がイタリアに来ていたからであり、たとえばカプアを建設したカピュスや、ポリトリウムを建設したポリテスがそうである。
 
 
-> 3. 1. LITORA Laurolavinium constat octo milibus a mari remotam. nec nos debet fallere quia dixit 'Lavina litora'. litus enim dicitur terra quoque mari vicina, sicut ipse Vergilius in quarto "cui litus arandum'', cum per naturam litus arari non possit. ergo scire debemus, litus posse et terram dici. Fabius Maximus annalium primo "tum Aeneas aegre patiebatur in eum devenisse agrum, macerrimum litorosissimumque''.
+> 3. 1\. LITORA Laurolavinium constat octo milibus a mari remotam. nec nos debet fallere quia dixit 'Lavina litora'. litus enim dicitur terra quoque mari vicina, sicut ipse Vergilius in quarto "cui litus arandum'', cum per naturam litus arari non possit. ergo scire debemus, litus posse et terram dici. Fabius Maximus annalium primo "tum Aeneas aegre patiebatur in eum devenisse agrum, macerrimum litorosissimumque''.
 
 3.1.　【LITORA（岸に）】ラウロラウィニウムは海から八マイル離れていることが確かである。そして彼が「ラウィニウムの岸」と言ったからといって、われわれは惑わされてはならない。というのも、海に近い土地も litus（岸）と言われるからであり、ウェルギリウス自身も第4巻で「耕すべき岸のある者に」と言っている。本来、岸は耕すことができないのであるが。それゆえわれわれは、litus が陸地をも言いうることを知っておくべきである。ファビウス・マクシムスも『年代記』第1巻で「その時アエネアスは、きわめて痩せた、最も海辺らしい土地に来てしまったことを苦々しく思っていた」と言っている。
 
@@ -185,7 +185,7 @@
 3.4.　【ET ALTO（そして深みで）】すなわち海で。航海しながらスキュラとポリュフェモスを逃れ、またオロンテスを失い、パリヌルスとミセヌスを失ったからである。ただし altum は上方の高さも、たとえば「マイアの生んだ子（メルクリウス）を高みから（ex alto）遣わす」、下方の深さも意味することを知っておくべきである。というのも altitudo は計測の名だからである。
 
 
-> 4. 1. VI SUPERUM violentia deorum, secundum Homerum, qui dicit a Iunone rogatos esse deos in odium Troianorum: quod et Vergilius tetigit dicens "vos quoque Pergameae iam fas est parcere genti, dique deaeque omnes''. latenter autem defendit hac ratione Troianos, quod non suo merito eos insequebantur numina, sed Iunonis inpulsu. multi 'vi superum' posse accipi dicunt Irim Aeolum Iuturnam Iunonem, sed melius iudicant, vi quam superi habent.
+> 4. 1\. VI SUPERUM violentia deorum, secundum Homerum, qui dicit a Iunone rogatos esse deos in odium Troianorum: quod et Vergilius tetigit dicens "vos quoque Pergameae iam fas est parcere genti, dique deaeque omnes''. latenter autem defendit hac ratione Troianos, quod non suo merito eos insequebantur numina, sed Iunonis inpulsu. multi 'vi superum' posse accipi dicunt Irim Aeolum Iuturnam Iunonem, sed melius iudicant, vi quam superi habent.
 
 4.1.　【VI SUPERUM（天上の神々の力によって）】神々の暴力によって、である。これはホメロスに従ったもので、彼は、神々がトロイア人を憎むようユノに頼まれたと言っている。このことにはウェルギリウスも「汝らもまた、ペルガマの民を許すことが今や正しい、すべての神々と女神たちよ」と言って触れている。そしてひそかに彼は、この理屈によってトロイア人を弁護している。すなわち、神々が彼らを追い立てたのは彼ら自身の罪のためではなく、ユノに唆されたからだ、と。多くの者は、「天上の神々の力によって」はイリス、アイオロス、ユトゥルナ、ユノと受け取れると言うが、天上の神々が持つ力によって、と判断するほうがよい。
 
@@ -200,7 +200,7 @@
 4.3.　【MEMOREM IUNONIS OB IRAM（ユノの忘れぬ怒りのために）】著作家たちのもとでは、反対の意味を表すものが多く見いだされることが確かである。能動の代わりに受動、たとえば「彩られた武具でアマゾンたちが戦う」。受動の代わりに能動、たとえば「（蟻が）巨大な穀物の山を荒らす」。そしてこの多様性、いやむしろ反対性は、ほかの品詞にも見いだされる。たとえば副詞の代わりに副詞、「huc（ここへ）」の代わりの「hoc tunc（その時ここに）火の神は高き天から降りてきた」。分詞においては、「qua vehebatur」の代わりの「そしてアバスが運ばれた（vectus）所に」。名詞においては、「memorem Iunonis ob iram」で、記憶していた怒りではなく、記憶の中にあった怒りの意である。これらについては、読まれたものだけを挙げ、その例に倣ってほかのものを作ることはしない。いずれにせよ、memor は古人のもとでは「記憶している者（ὁ μεμνημένος）」ばかりでなく、「記憶させる者（ὁ μνήμων）」の意でも言われた。そしてこれは動詞と名詞の混同によるものである。というのも memorem は名詞ではないのに、動詞の意味を持っているからである。
 
 
-> 5. 1. MULTA QUOQUE ET BELLO PASSUS hoc ad posteriores sex pertinet libros. sane duas coniunctiones separatas naturaliter nemo coniungit. sed hoc plerumque a poetis causa metri fit. ergo hic una vacat, sicut alio loco "dixitque et proelia voce diremit''. Sallustius "tyrannumque et Cinnam''.
+> 5. 1\. MULTA QUOQUE ET BELLO PASSUS hoc ad posteriores sex pertinet libros. sane duas coniunctiones separatas naturaliter nemo coniungit. sed hoc plerumque a poetis causa metri fit. ergo hic una vacat, sicut alio loco "dixitque et proelia voce diremit''. Sallustius "tyrannumque et Cinnam''.
 
 5.1.　【MULTA QUOQUE ET BELLO PASSUS（また戦争でも多くを耐え）】これは後半の六巻にかかわる。たしかに、本来、離れた二つの接続詞をつなげる者はいない。しかしこれはたいてい詩人たちによって韻律のためになされる。それゆえここでは一方が余計であり、ほかの箇所の「そして言い（dixitque）、そして（et）声で戦いを分けた」と同じである。サッルスティウスにも「僭主と（-que）そして（et）キンナを」とある。
 
@@ -215,7 +215,7 @@
 5.3.　【DUM CONDERET URBEM（都を建てるまで）】ここには三つの意味がある。すなわち、アエネアスがイタリアに来てすぐに作ったトロイアを言っているか――これについて彼は「陣営のように胸壁と土塁で囲む」と言い、ほかの箇所でメルクリウスが「トロイアも汝を収めきれぬ」と言っている。アエネアスが最初に作ったものがトロイアと呼ばれたことは、リウィウスも第1巻で、カトも『起源論』で証言している。そしてこれが作られている間に、王の鹿が傷つけられたために農民たちによって戦争が起こされたのである――、あるいはラウロラウィニウムを言っていて、この場合 dum は「…までずっと」を意味する。すなわち彼は都市を作る時が来るまで、つまりトゥルヌスが倒れるまでずっと戦ったのである。あるいはローマを言っていて、その場合の意味は「都を建てさえすれば」である。〔トロイアか、ラウロラウィニウムか、ローマを意味する。〕
 
 
-> 6. 1. INFERRETQUE DEOS LATIO Latium duplex est, unum a Tiberi usque ad Fundos, aliud inde usque ad Vulturnum. denique ipse dixit "veteresque Latini'' ideo quia scit esse etiam novos, id est a Fundis usque ad Vulturnum. Latium autem dictum est, quod illic Saturnus latuerit. Saufeius Latium dictum ait, quod ibi latuerant incolae, qui quoniam in cavis montium vel occultis caventes sibi a feris beluis vel a valentioribus vel a tempestatibus habitaverint Cascei vocati sunt, quos posteri Aborigines cognominarunt, quoniam aliis ortos esse recognoscebant. ex quibus Latinos etiam dictos.
+> 6. 1\. INFERRETQUE DEOS LATIO Latium duplex est, unum a Tiberi usque ad Fundos, aliud inde usque ad Vulturnum. denique ipse dixit "veteresque Latini'' ideo quia scit esse etiam novos, id est a Fundis usque ad Vulturnum. Latium autem dictum est, quod illic Saturnus latuerit. Saufeius Latium dictum ait, quod ibi latuerant incolae, qui quoniam in cavis montium vel occultis caventes sibi a feris beluis vel a valentioribus vel a tempestatibus habitaverint Cascei vocati sunt, quos posteri Aborigines cognominarunt, quoniam aliis ortos esse recognoscebant. ex quibus Latinos etiam dictos.
 
 6.1.　【INFERRETQUE DEOS LATIO（そして神々をラティウムに運び入れる）】ラティウムには二つある。一つはティベリス川からフンディまで、もう一つはそこからウルトゥルヌス川までである。だからこそ彼自身も「古きラテン人」と言った。新しいラテン人、すなわちフンディからウルトゥルヌスまでの者もいることを知っていたからである。さてラティウムと呼ばれたのは、そこにサトゥルヌスが隠れた（latuerit）からである。サウフェイウスは、ラティウムと呼ばれたのは、そこに住民が隠れていたからだと言う。彼らは、野獣や、より強い者や、嵐から身を守るために、山の洞穴や人目につかない所に住んでいたので「カスケイ」と呼ばれ、後の人々は彼らを「アボリギネス」と添え名で呼んだ。ほかの者たちから生まれた者だと認めていたからである。そこからラテン人とも呼ばれたのだという。
 
@@ -225,12 +225,12 @@
 6.2.　【INFERRETQUE DEOS LATIO（そして神々をラティウムに運び入れる）】すなわち「in Latium（ラティウムの中へ）」である。そしてこれはウェルギリウスのもとでよく用いられる文彩である。すなわち、われわれが前置詞付きの対格で言うことを、彼は前置詞なしの与格で置くのである。ほかの箇所の「叫びが天に（caelo）昇る」が in caelum の代わりであるのと同じである。さて「神々」とは、ペナテス（家の守り神）のことか――「神々のこのような姿と声に驚いて」のように――、それとも彼自身とアスカニウスとその子孫のことか――彼らについては「神々から生まれ、神々を生むであろう者よ」と言われている――。
 
 
-> 6.3. GENUS UNDE LATINUM si iam fuerunt Latini et iam Latium dicebatur, contrarium est quod dicit ab Aenea Latinos originem ducere. prima est iucunda absolutio, ut 'unde' non referas ad personam, sed ad locum; namque 'unde' adverbium est de loco, non de ductu a persona. tamen Cato in originibus hoc dicit, cuius auctoritatem Sallustius sequitur in bello Catilinae, "primo Italiam tenuisse quosdam qui appellabantur Aborigines. hos postea adventu Aeneae Phrygibus iunctos Latinos uno nomine nuncupatos''. ergo descendunt Latini non tantum a Troianis, sed etiam ab Aboriginibus. est autem vera expositio haec. novimus quod victi victorum nomen accipiunt. potuit ergo victore Aenea perire nomen Latinum. sed volens sibi favorem Latii conciliare nomen Latinum non solum illis non sustulit, sed etiam Troianis inposuit. merito ergo illi tribuit quod in ipso fuerat ut posset perire. unde et ipse inducit in duodecimo libro rogantem Iunonem, ne pereat nomen Latinum. item in execratione Didonis legimus "nec cum se sub leges pacis iniquae tradiderit''; iniqua enim pax est in qua nomen amittit ille qui vicit. sed veteres 'unde' etiam ad personam adplicabant, ita ut ad omne genus, ad omnem numerum iungerent, ut hoc loco 'genus unde Latinum' masculino generi et numero singulari iunxit, alibi <ad> genus femininum et numerum pluralem refert, ut "nymphae, Laurentes nymphae, genus amnibus unde est'', sicut 'hinc' particulam, cum sit loci adverbium, Terentius vetuste ad personam transtulit "sed eccum Syrum incedere video: hinc iam scibo quid siet''.
+> 6.3. GENUS UNDE LATINUM si iam fuerunt Latini et iam Latium dicebatur, contrarium est quod dicit ab Aenea Latinos originem ducere. prima est iucunda absolutio, ut 'unde' non referas ad personam, sed ad locum; namque 'unde' adverbium est de loco, non de ductu a persona. tamen Cato in originibus hoc dicit, cuius auctoritatem Sallustius sequitur in bello Catilinae, "primo Italiam tenuisse quosdam qui appellabantur Aborigines. hos postea adventu Aeneae Phrygibus iunctos Latinos uno nomine nuncupatos''. ergo descendunt Latini non tantum a Troianis, sed etiam ab Aboriginibus. est autem vera expositio haec. novimus quod victi victorum nomen accipiunt. potuit ergo victore Aenea perire nomen Latinum. sed volens sibi favorem Latii conciliare nomen Latinum non solum illis non sustulit, sed etiam Troianis inposuit. merito ergo illi tribuit quod in ipso fuerat ut posset perire. unde et ipse inducit in duodecimo libro rogantem Iunonem, ne pereat nomen Latinum. item in execratione Didonis legimus "nec cum se sub leges pacis iniquae tradiderit''; iniqua enim pax est in qua nomen amittit ille qui vicit. sed veteres 'unde' etiam ad personam adplicabant, ita ut ad omne genus, ad omnem numerum iungerent, ut hoc loco 'genus unde Latinum' masculino generi et numero singulari iunxit, alibi \<ad> genus femininum et numerum pluralem refert, ut "nymphae, Laurentes nymphae, genus amnibus unde est'', sicut 'hinc' particulam, cum sit loci adverbium, Terentius vetuste ad personam transtulit "sed eccum Syrum incedere video: hinc iam scibo quid siet''.
 
 6.3.　【GENUS UNDE LATINUM（そこからラテン民族が）】もしすでにラテン人がおり、すでにラティウムと呼ばれていたのであれば、ラテン人がアエネアスから起源を引くと言うのは矛盾している。第一の解決は気の利いたもので、unde を人物にではなく場所にかけるというものである。というのも unde は場所についての副詞であって、人物からの由来についての副詞ではないからである。しかしカトは『起源論』で次のように言っており、その権威にサッルスティウスも『カティリナ戦記』で従っている。「最初にイタリアを占めていたのはアボリギネスと呼ばれるある人々であった。彼らは後に、アエネアスの到来によってフリュギア人と結びつき、ラテン人という一つの名で呼ばれた」。それゆえラテン人はトロイア人からだけでなく、アボリギネスからも下っているのである。しかし真の解釈は次のとおりである。われわれは、敗者が勝者の名を受け取ることを知っている。それゆえ、アエネアスが勝者となった時、ラテン人の名は滅びえた。しかし彼は、ラティウムの好意を自分に得ようとして、ラテン人の名を彼らから奪わなかったばかりか、トロイア人にもそれを課したのである。それゆえ、彼の手中にあって滅ぼしえたものを、彼に帰したのは当然である。そのため彼自身も第12巻で、ラテン人の名が滅びないようユノが願う場面を描いている。同様にディドの呪いの中でも「また不公平な平和の掟に身を委ねた時も」と読む。勝った者が名を失う平和は、不公平な平和だからである。しかし古人は unde を人物にも当てはめ、あらゆる性、あらゆる数に結びつけた。この箇所の「genus unde Latinum」では男性・単数に結びつけ、ほかの箇所では女性・複数にかけている。たとえば「ニンフたちよ、ラウレントゥムのニンフたちよ、川の一族がそこから出た者たちよ（unde）」のように。同様に hinc という小辞も、場所の副詞であるのに、テレンティウスは古風に人物に転用している。「だが見よ、シュルスがやって来るのが見える。今すぐ彼から（hinc）何事か知るであろう」。
 
 
-> 7. 1. ALBANIQUE PATRES Albam ab Ascanio conditam constat, sed a quo incertum est, utrum a Creusae an a Laviniae filio: de qua re etiam Livius dubitat. hanc autem cum evertisset Tullus Hostilius, omnes nobiles familias Romam transtulit. et sciendum bene hunc ordinem semper servare Vergilium, ut ante dicat Latium, inde Albam, post Romam. quod et hoc loco fecit et in quinto libro, ut "priscos docuit celebrare Latinos'' et deinde "Albani docuere suos, nunc maxima porro accepit Roma et patrium servavit honorem''. item in septimo libro "mos erat Hesperio in Latio quem protinus urbes Albanae coluere sacrum, nunc maxima rerum Roma colit''.
+> 7. 1\. ALBANIQUE PATRES Albam ab Ascanio conditam constat, sed a quo incertum est, utrum a Creusae an a Laviniae filio: de qua re etiam Livius dubitat. hanc autem cum evertisset Tullus Hostilius, omnes nobiles familias Romam transtulit. et sciendum bene hunc ordinem semper servare Vergilium, ut ante dicat Latium, inde Albam, post Romam. quod et hoc loco fecit et in quinto libro, ut "priscos docuit celebrare Latinos'' et deinde "Albani docuere suos, nunc maxima porro accepit Roma et patrium servavit honorem''. item in septimo libro "mos erat Hesperio in Latio quem protinus urbes Albanae coluere sacrum, nunc maxima rerum Roma colit''.
 
 7.1.　【ALBANIQUE PATRES（そしてアルバの祖先たち）】アルバがアスカニウスによって建設されたことは確かであるが、それがクレウサの子なのかラウィニアの子なのか、どちらによってかは不確かである。この点についてはリウィウスも疑っている。トゥッルス・ホスティリウスはこの都市を滅ぼした時、すべての高貴な家族をローマに移した。そしてウェルギリウスが常にこの順序、すなわちまずラティウム、次にアルバ、それからローマと言う順序を見事に守っていることを知っておくべきである。それをこの箇所でも第5巻でも行っている。たとえば「古のラテン人に祝うことを教えた」、次いで「アルバの人々が自分たちの子孫に教え、それから最大のローマがそれを受け継いで、父祖の栄誉を守った」。同様に第7巻でも「ヘスペリアのラティウムには慣習があり、それをすぐにアルバの諸都市が神聖なものとして守り、今や世界の最大の都ローマが守っている」。
 
@@ -240,7 +240,7 @@
 7.2.　【ATQUE ALTAE MOENIA ROMAE（そして高きローマの城壁が）】栄光のためか、巨大な建物のためか、あるいは山々の上に置かれているためである。
 
 
-> 8. 1. MUSA MIHI CAUSAS MEMORA 'mihi' longa hic, alibi brevis, ut "mihique haec edissere vera roganti''. sane in tres partes dividunt poetae carmen suum: proponunt invocant narrant. plerumque tamen duas res faciunt et ipsam propositionem miscent invocationi, quod in utroque opere Homerus fecit; namque hoc melius est. Lucanus tamen ipsum ordinem invertit; primo enim proposuit, inde narravit, postea invocavit, ut est "nec si te pectore vates accipio''. sane observandum est, ut non in omnibus carminibus numen aliquod invocetur, nisi cum aliquid ultra humanam possibilitatem requirimus. hinc in arte poetica Horatius "nec deus intersit nisi dignus vindice nodus inciderit''. bene ergo invocat Vergilius, non enim poterat per se iram numinis nosse. item in nono libro nisi adderet "Iuno vires animumque ministrat'', quis crederet Turnum evasisse de castris? et hic 8.2. MUSA non addidit menin aeide thea. sed 'musa mihi causas memora' pro adesto, ut memores. sane musas multi novem, multi septem dixerunt. his Numa aediculam aeneam brevem fecerat, quam postea de caelo tactam et in aede Honoris et Virtutis conlocatam Fulvius Nobilior in aedem Herculis transtulit, unde aedes Herculis et Musarum appellatur. has alii virgines perhibent; nam ideo et porcam eis sacrificari aiunt, quod multum pariat. alii eis etiam filios dant, Orpheum Linum sirenas. alii has octo, ut Athenis visuntur, alii quattuor dicunt, alias Boeotias, alias Atthidas, alias Siculas. has musas Siculus Epicharmus non musas, sed homonoousas dicit.
+> 8. 1\. MUSA MIHI CAUSAS MEMORA 'mihi' longa hic, alibi brevis, ut "mihique haec edissere vera roganti''. sane in tres partes dividunt poetae carmen suum: proponunt invocant narrant. plerumque tamen duas res faciunt et ipsam propositionem miscent invocationi, quod in utroque opere Homerus fecit; namque hoc melius est. Lucanus tamen ipsum ordinem invertit; primo enim proposuit, inde narravit, postea invocavit, ut est "nec si te pectore vates accipio''. sane observandum est, ut non in omnibus carminibus numen aliquod invocetur, nisi cum aliquid ultra humanam possibilitatem requirimus. hinc in arte poetica Horatius "nec deus intersit nisi dignus vindice nodus inciderit''. bene ergo invocat Vergilius, non enim poterat per se iram numinis nosse. item in nono libro nisi adderet "Iuno vires animumque ministrat'', quis crederet Turnum evasisse de castris? et hic 8.2. MUSA non addidit menin aeide thea. sed 'musa mihi causas memora' pro adesto, ut memores. sane musas multi novem, multi septem dixerunt. his Numa aediculam aeneam brevem fecerat, quam postea de caelo tactam et in aede Honoris et Virtutis conlocatam Fulvius Nobilior in aedem Herculis transtulit, unde aedes Herculis et Musarum appellatur. has alii virgines perhibent; nam ideo et porcam eis sacrificari aiunt, quod multum pariat. alii eis etiam filios dant, Orpheum Linum sirenas. alii has octo, ut Athenis visuntur, alii quattuor dicunt, alias Boeotias, alias Atthidas, alias Siculas. has musas Siculus Epicharmus non musas, sed homonoousas dicit.
 
 8.1.　【MUSA MIHI CAUSAS MEMORA（ムーサよ、私に理由を語れ）】mihi はここでは長く、ほかの箇所では短い。たとえば「そして尋ねる私に（mihique）これらの真実を語れ」のように。たしかに詩人たちは自分の詩を三つの部分に分ける。提示し、祈願し、叙述する。しかしたいていは二つのことを行い、提示そのものを祈願と混ぜる。ホメロスは両方の作品でそうしている。そしてこのほうが優れているのである。しかしルカヌスはこの順序そのものを逆にした。すなわち、まず提示し、次に叙述し、その後で祈願した。「たとえ私があなたを予言者として胸に受け入れなくとも」のように。また、あらゆる詩において何らかの神格が呼び求められるわけではなく、人間の可能性を超えたことを求める時にだけ呼び求められることに注意すべきである。そこからホラティウスも『詩論』で「神が介入してはならない、救い手にふさわしい結び目が生じない限り」と言っている。それゆえウェルギリウスが祈願しているのは適切である。彼は自力では神の怒りを知ることができなかったからである。同様に第9巻でも、もし「ユノが力と気概を与える」と付け加えていなかったら、誰がトゥルヌスが陣営から逃れたと信じたであろうか。そしてここで 8.2.　【MUSA（ムーサよ）】彼は「女神よ、怒りを歌え」〔※原文ギリシア語 menin aeide thea、ホメロス『イリアス』冒頭〕とは付け加えなかった。そうではなく「ムーサよ、私に理由を語れ」で、語るように傍らにいてくれ、の意である。たしかにムーサを多くの者は九人、多くの者は七人と言った。ヌマは彼女たちのために青銅の小さな祠を作っていたが、それが後に雷に打たれ、名誉と武勇の神殿に置かれていたのを、フルウィウス・ノビリオルがヘラクレスの神殿に移した。そのためそれは「ヘラクレスとムーサたちの神殿」と呼ばれている。ある者たちは彼女たちを処女であるとしている。だからこそ、彼女たちには多くの子を産む雌豚が犠牲に捧げられるのだという。ほかの者たちは彼女たちに息子たち、オルフェウス、リノス、セイレンたちまで与えている。ほかの者たちは、アテナイで見られるように彼女たちを八人とし、ほかの者たちは四人と言い、あるいはボイオティアの、あるいはアッティカの、あるいはシキリアのムーサたちを挙げる。シキリアのエピカルモスはこれらのムーサを、ムーサ（mousai）ではなく「心を一つにする者たち（homonoousai）」と呼んでいる。
 
@@ -255,7 +255,7 @@
 8.4.　【QUO NUMINE LAESO（いかなる神威を損なって）】それゆえ曖昧さに引き込まれ、アエネアスがどの点でユノの神威を損なったのかを問うている。というのも、彼自身に対しては確かな憎しみはなく、少し後で述べる理由により、その民族に対して憎しみがあったからである。ほかの者たちは numen を「意志」と受け取る。また「損なって（laeso）」と言うことによって、まさにその言葉で、たとえ罪があったとしてもごく軽いものであったことを示している。「冒して（violato）」とか「不正を受けて」とは言わなかったからである。
 
 
-> 9. 1. QUIDVE DOLENS bene philosophice dubitavit. dicunt enim quidam ad deos nihil pertinere.
+> 9. 1\. QUIDVE DOLENS bene philosophice dubitavit. dicunt enim quidam ad deos nihil pertinere.
 
 9.1.　【QUIDVE DOLENS（あるいは何を苦にして）】きわめて哲学的に疑っている。というのも、神々には何事も関わりがないと言う者たちがいるからである。
 
@@ -270,7 +270,7 @@
 10.　【INSIGNEM PIETATE VIRUM（敬虔さで名高い人を）】父と家の守り神（ペナテス）をトロイアから運び出したからである。そしてここで、自分がムーサを呼び求めたのは当然であったことを示している。というのも、もしアエネアスが正しい人であるなら、なぜ神々の憎しみに苦しむのか。
 
 
-> 11. 1. TANTAENE ANIMIS CAELESTIBUS IRAE hic iam non de qua litate iracundiae, sed de quantitate quaerit; nimia etenim ira est quae pietatis non habet considerationem. et hoc quidem secundum Stoicos dicit, [sed miratur, cur tantum] nam Epicurei dicunt deos humana penitus non curare. 'tantaene' quasi exclamatio est mirantis, cum es ipsa narratione sententiam trahentes nostram personam interponimus, ut "'tanton' placuit concurrere motu''. non nulli 'tantaene' legunt, ut interrogatio sit potius quam exclamatio.
+> 11. 1\. TANTAENE ANIMIS CAELESTIBUS IRAE hic iam non de qua litate iracundiae, sed de quantitate quaerit; nimia etenim ira est quae pietatis non habet considerationem. et hoc quidem secundum Stoicos dicit, [sed miratur, cur tantum] nam Epicurei dicunt deos humana penitus non curare. 'tantaene' quasi exclamatio est mirantis, cum es ipsa narratione sententiam trahentes nostram personam interponimus, ut "'tanton' placuit concurrere motu''. non nulli 'tantaene' legunt, ut interrogatio sit potius quam exclamatio.
 
 11.1.　【TANTAENE ANIMIS CAELESTIBUS IRAE（天上の心にかくも大いなる怒りがあるのか）】ここではもはや怒りの性質についてではなく、その量について問うている。というのも、敬虔さへの配慮を持たない怒りは過度の怒りだからである。そしてこれはストア派に従って言っている〔しかし、なぜこれほどなのかと驚いている〕。というのも、エピクロス派は神々は人間のことをまったく気にかけないと言うからである。tantaene は驚く者の感嘆のようなものである。われわれが叙述そのものの中で意見を述べつつ、われわれ自身の人格を差し挟む時のものである。たとえば「これほどの動乱でぶつかり合うことが（神の）お気に召したのか」のように。何人かは tantaene を、感嘆というよりは疑問であるように読む。
 
@@ -280,7 +280,7 @@
 11.2.　【ANIMIS CAELESTIBUS（天上の心に）】天上の神々に、である。というのも、冥界には怒りがあることが確かであり、そこには復讐の女神たち（フリアエ）がいるからである。また animis は「激情（tois thumois）」である。
 
 
-> 12. 1. URBS ANTIQUA FUIT urbs dicta ab orbe, quod antiquae civitates in orbem fiebant; vel ab urvo, parte aratri, quo muri designabantur. et 'antiqua' autem et 'fuit' bene dixit, namque et ante septuaginta annos urbis Romae condita erat, et eam deleverat Scipio Aemilianus. quae autem nunc est postea a Romanis est condita: unde antiquam accipe et ad conparationem istius quae nunc est, et Roma antiquiorem. alii 'antiqua' nobilis, 'fuit' autem pro 'erat' accipiunt.
+> 12. 1\. URBS ANTIQUA FUIT urbs dicta ab orbe, quod antiquae civitates in orbem fiebant; vel ab urvo, parte aratri, quo muri designabantur. et 'antiqua' autem et 'fuit' bene dixit, namque et ante septuaginta annos urbis Romae condita erat, et eam deleverat Scipio Aemilianus. quae autem nunc est postea a Romanis est condita: unde antiquam accipe et ad conparationem istius quae nunc est, et Roma antiquiorem. alii 'antiqua' nobilis, 'fuit' autem pro 'erat' accipiunt.
 
 12.1.　【URBS ANTIQUA FUIT（古き都があった）】urbs（都）は orbis（円）から名づけられた。古の都市は円形に作られたからである。あるいは、城壁の線を引くための犂の一部である urvum から名づけられた。そして「古き」と「あった」はどちらも適切に言っている。というのも、その都市はローマの都より七十年前に建設され、それをスキピオ・アエミリアヌスが滅ぼしたからである。今ある都市は、その後ローマ人によって建設されたものである。それゆえ「古き」は、今ある都市との比較においても、ローマより古いという意味においても受け取れ。ほかの者たちは「古き」を「高貴な」、「あった」を「…であった（erat）」の代わりと受け取る。
 
@@ -290,7 +290,7 @@
 12.2.　【TYRII TENUERE COLONI（テュロスの植民者たちが占めた）】quam（それを）が、あるいはほかの者たちが考えるように hanc（これを）が欠けている。古人は、われわれが代名詞を挟んで表すことを、説明的付加（エペクセゲーシス）によって言うのを好むからである。同様に「ギリシア人がヘスペリアと名づける場所がある」でも quem が欠けている。さて coloni（植民者）とは、よそから来て土地を耕す者たちのことであり、カルタゴを建設した者たちがテュロスから来たことは確かである。たしかに古人は植民市を次のように定義している。植民市とは、建物で固められた一定の場所に全体として送り込まれ、一定の法のもとにそれを保持する人々の集まりである、と。ほかの者たちは言う。植民市とはギリシア語で apoikia と呼ばれるものである。それは「耕す（colere）」ことから名づけられた。そして、自らの国家の同意によって、あるいはそれが出発した民の公の決定によって、国家を持つために送り出された市民あるいは同盟者の一部である、と。そしてこれらの植民市は、分離によってではなく、公の同意によって建設されたものである。
 
 
-> 13. 1. ITALIAM CONTRA constat tria latera habere Italiam, superi maris, inferi, Alpium: unde tollendi erroris causa adiecit 'contra Tiberina ostia', quae in infero mari sunt. aut certe [ideo] 'Italiam contra' quasi de aemula dictum accipiamus, ut non tantum situ quantum et animis contra. Ostiam vero ideo veteres consecratam esse voluerunt, sicut Tiberim, ut si quid bello navali ageretur, id auspicato fieret ex maritima et effata urbe, ut ubique coniunctum auspici, ut Tiberis, cum colonia esset.
+> 13. 1\. ITALIAM CONTRA constat tria latera habere Italiam, superi maris, inferi, Alpium: unde tollendi erroris causa adiecit 'contra Tiberina ostia', quae in infero mari sunt. aut certe [ideo] 'Italiam contra' quasi de aemula dictum accipiamus, ut non tantum situ quantum et animis contra. Ostiam vero ideo veteres consecratam esse voluerunt, sicut Tiberim, ut si quid bello navali ageretur, id auspicato fieret ex maritima et effata urbe, ut ubique coniunctum auspici, ut Tiberis, cum colonia esset.
 
 13.1.　【ITALIAM CONTRA（イタリアに向かい合って）】イタリアには三つの側面、すなわち上の海（アドリア海）、下の海（テュッレニア海）、アルプスの側面があることは確かである。そこで誤りを除くために「ティベリスの河口に向かい合って」を付け加えた。それは下の海にあるからである。あるいは確かに、「イタリアに向かい合って」を、いわば競争相手について言ったものと受け取ろう。位置においてだけでなく、心においても敵対しているという意味である。古人はオスティアを、ティベリス川と同様に聖別されたものとしようとした。それは、海戦で何かが行われる場合に、海に面し、儀式で宣言された都市から、鳥占いを経て行われるようにするためであり、ティベリス川と同様に、植民市であった時にも、どこでも鳥占いと結びついているようにするためであった。
 
@@ -300,7 +300,7 @@
 13.2.　【LONGE（遠く／はるかに）】「大いに」である。サッルスティウスの「元老院議員諸君、私の考えはまったく（longe）異なる」のように。あるいは確かに「最も」あるいは「とりわけ」であって、カルタゴがとりわけティベリスの河口に向かい合って置かれていたという意味になる。キケロの『ラビリウス弁護』の「全ローマ国民にとって、そしてとりわけ騎士身分にとって、はるかに（longe）最も親愛なる」のように。また Tiberina（ティベリスの）を Tiberis（ティベリス川の）の代わりに置いている。ある者たちは、「遠い河口」ではなく「はるかに富んだ」、すなわち大いに富んだ、と結びつけることを望んでいる。
 
 
-> 14. 1. DIVES OPUM modo tantum dives dicimus, antiqui adiungebant cuius rei, ut "dives equum, dives pictai vestis et auri'' iungentes tantum genetivo casui.
+> 14. 1\. DIVES OPUM modo tantum dives dicimus, antiqui adiungebant cuius rei, ut "dives equum, dives pictai vestis et auri'' iungentes tantum genetivo casui.
 
 14.1.　【DIVES OPUM（富に富んだ）】今日では単に dives（富んだ）とだけ言うが、古人は何に富んでいるかを付け加えた。たとえば「馬に富み、彩られた衣と金に富む」のように、属格だけに結びつけて。
 
@@ -310,7 +310,7 @@
 14.2.　【STUDIISQUE ASPERRIMA BELLI（戦争の営みにおいて最も荒々しい）】驚くべき理由を示している。彼らは好戦的であり、しかも富んでいると言っているのである。富裕は常に怠惰なものであるのに。それゆえユノがこの都市を愛し、世界の王国を得させようと望むのは当然である。そしてこのことが、トロイア人に対する彼女の憎しみをかき立てる。また「営み」を単数 studio ではなく複数 studiis としたのは適切である。ローマ国民に対して三度反乱を起こしたからである。
 
 
-> 15. 1. FERTVR dicitur. et ingenti arte Vergilius, ne in rebus fabulosis aperte utatur poetarum licentia, quasi opinionem sequitur et per transitum poetico utitur more. vel certe 'fertur' creditur.
+> 15. 1\. FERTVR dicitur. et ingenti arte Vergilius, ne in rebus fabulosis aperte utatur poetarum licentia, quasi opinionem sequitur et per transitum poetico utitur more. vel certe 'fertur' creditur.
 
 15.1.　【FERTUR（伝えられる）】「言われる」である。そしてウェルギリウスは、神話的な事柄において詩人の放縦をあからさまに用いないよう、大いなる技巧をもって、いわば世評に従い、ついでのように詩的な習慣を用いている。あるいは確かに fertur は「信じられている」である。
 
@@ -320,7 +320,7 @@
 15.2.　【MAGIS（より多く）】「大いに」の代わり。
 
 
-> 16. 1. POSTHABITA non contempta, sed in secundis habita; namque in superiore versu dixit 'magis', ut etiam originali loco servetur adfectio.
+> 16. 1\. POSTHABITA non contempta, sed in secundis habita; namque in superiore versu dixit 'magis', ut etiam originali loco servetur adfectio.
 
 16.1.　【POSTHABITA（後回しにして）】軽んじられたのではなく、二番目に置かれたのである。というのも、前の行で magis（より多く）と言ったので、元の場所（サモス）にもなお愛情が保たれているのである。
 
@@ -345,7 +345,7 @@
 16.5.　【ARMA（武器）】ユノが武器を身に着けていることは、彼自身がほかの箇所で証言している。たとえば「剣を帯びて呼ぶ」のように。
 
 
-> 17. 1. CURRUS aut vere currum quo secundum Homerum in bello utitur, aut thensam significat, qua deorum simulacra portantur. thensa autem cum aspiratione scribitur apo tou theiou, id est a re divina. aut certe illud 'currus' quod ait "ductos alta ad donaria currus''. habere enim Iunonem currus certum est. sic autem esse etiam in sacris Tiburtibus constat, ubi sic precantur "Iuno curitis tuo curru clipeoque tuere meos curiae vernulas''. sane 17.2. HIC ILLIUS ARMA, HIC CURRUS FUIT quotienscumque nomina pluralis et singularis numeri conectuntur, respondemus viciniori, ut ecce hoc loco currui, non armis respondit. eadem et in diversis generibus est observatio, ut magis vicino, sive masculinum sit sive femininum respondeamus, ut puta 'vir et mulier magna ad me venit'. si autem plurali numero velimus uti, ad masculinum transeamus necesse est, ut 'vir et mulier magni ad me venerunt'. sane 'fuit' pro fuerat.
+> 17. 1\. CURRUS aut vere currum quo secundum Homerum in bello utitur, aut thensam significat, qua deorum simulacra portantur. thensa autem cum aspiratione scribitur apo tou theiou, id est a re divina. aut certe illud 'currus' quod ait "ductos alta ad donaria currus''. habere enim Iunonem currus certum est. sic autem esse etiam in sacris Tiburtibus constat, ubi sic precantur "Iuno curitis tuo curru clipeoque tuere meos curiae vernulas''. sane 17.2. HIC ILLIUS ARMA, HIC CURRUS FUIT quotienscumque nomina pluralis et singularis numeri conectuntur, respondemus viciniori, ut ecce hoc loco currui, non armis respondit. eadem et in diversis generibus est observatio, ut magis vicino, sive masculinum sit sive femininum respondeamus, ut puta 'vir et mulier magna ad me venit'. si autem plurali numero velimus uti, ad masculinum transeamus necesse est, ut 'vir et mulier magni ad me venerunt'. sane 'fuit' pro fuerat.
 
 17.1.　【CURRUS（戦車）】ホメロスに従えば彼女が戦争で用いる本当の戦車か、あるいは神々の像を運ぶ神輿（thensa）を意味する。thensa は「神的なものから（apo tou theiou）」、すなわち神事から来ているので、h を付けて書かれる。あるいは確かに、彼が「高き奉納物へと引かれていく戦車」と言っているあの「戦車」である。ユノが戦車を持っていることは確かだからである。そしてティブルの祭儀でもそうであることが確かであり、そこでは次のように祈る。「クリティスのユノよ、汝の戦車と盾によってわがクリアの家生まれの者たちを守りたまえ」。たしかに 17.2.　【HIC ILLIUS ARMA, HIC CURRUS FUIT（ここに彼女の武器が、ここに戦車があった）】複数と単数の名詞が結びつけられるたびに、われわれはより近いほうに合わせる。この箇所では武器にではなく戦車に合わせている（fuit は単数）。異なる性においても同じ規則が守られ、男性であれ女性であれ、より近いほうに合わせる。たとえば「男と女が大きな（magna、女性単数）…私のもとに来た」のように。しかし複数を用いたい場合には、必ず男性に移らねばならない。たとえば「男と女が大きな（magni、男性複数）…私のもとに来た」のように。また fuit は fuerat（あった）の代わりである。
 
@@ -355,7 +355,7 @@
 17.3.　【GENTIBUS（民に）】gentium（民の）の代わりで、属格の代わりの与格である。
 
 
-> 18. 1. SIQUA 'qua' vacat et est ornatus causa positum, ut 'que' 'tandem' 'gentium' 'locorum' et reliqua, ut "dixitque et proelia voce diremit''.
+> 18. 1\. SIQUA 'qua' vacat et est ornatus causa positum, ut 'que' 'tandem' 'gentium' 'locorum' et reliqua, ut "dixitque et proelia voce diremit''.
 
 18.1.　【SIQUA（もしどうにかして）】qua は余剰であり、飾りのために置かれている。que、tandem、gentium、locorum などと同様である。たとえば「そして言い（dixitque）、そして声で戦いを分けた」のように。
 
@@ -380,7 +380,7 @@
 19.　【DUCI（引き出される）】ductum iri（引き出されるであろう）である。受動の不定法の現在時制を未来の代わりに置いたもので、先に示したように動詞の代わりに動詞を置いている。
 
 
-> 20. 1. AVDIERAT a Iove aut a Fatis. non enim omnia numina habent divinandi facultatem; denique ne ipse quidem Apollo sua sponte divinat, ut est "quae Phoebo pater omnipotens, mihi Phoebus Apollo praedixit''. et perite 'audierat'; in Ennio enim inducitur Iuppiter promittens Romanis excidium Carthaginis.
+> 20. 1\. AVDIERAT a Iove aut a Fatis. non enim omnia numina habent divinandi facultatem; denique ne ipse quidem Apollo sua sponte divinat, ut est "quae Phoebo pater omnipotens, mihi Phoebus Apollo praedixit''. et perite 'audierat'; in Ennio enim inducitur Iuppiter promittens Romanis excidium Carthaginis.
 
 20.1.　【AUDIERAT（聞いていた）】ユッピテルから、あるいは運命の女神たちから。というのも、すべての神々が予言の能力を持っているわけではないからである。結局、アポロン自身でさえ自分の意志で予言するのではない。「全能の父がポイボスに、そしてポイボス・アポロンが私に予言したこと」のように。そして「聞いていた」は巧みである。というのも、エンニウスの作中では、ユッピテルがローマ人にカルタゴの滅亡を約束する場面が描かれているからである。
 
@@ -825,7 +825,7 @@
 52.　【AEOLIAM VENIT（アイオリアに来た）】シキリア海峡の向こうにある九つの島は、ヒッポテスの子アイオロス王にちなんでアイオリアと呼ばれている。もっともそれぞれ固有の名も持っているが。そこからウェルギリウスも「アイオリアのリパラ」と言っている。詩人たちはこの王が風の王であると作り話をするが、ウァッロが言うように、彼は島々の王であり、ウルカヌスの島の霧と煙から、来るべき風の吹き方を予言したので、無知な者たちには、自分の力で風を抑えているように見えたのである。
 
 
-> AEOLIAM VENIT in Aeoliam. detraxit <praepositionem>, ut "Italiam fato''. Aeolus Hippotae sive Iovis sive Neptuni filius. qui cum immineret bellum, quo Tyrrhenus, Lipari frater, Peloponnesum vastare proposuisset, missus ab Agamemnone, ut freta tueretur, pervenit ad Liparum, qui supra dictas insulas regebat imperio, factaque amicitia Cyanam filiam eius in matrimonium sumpsit et Strongulam insulam in qua maneret accepit.
+> AEOLIAM VENIT in Aeoliam. detraxit \<praepositionem>, ut "Italiam fato''. Aeolus Hippotae sive Iovis sive Neptuni filius. qui cum immineret bellum, quo Tyrrhenus, Lipari frater, Peloponnesum vastare proposuisset, missus ab Agamemnone, ut freta tueretur, pervenit ad Liparum, qui supra dictas insulas regebat imperio, factaque amicitia Cyanam filiam eius in matrimonium sumpsit et Strongulam insulam in qua maneret accepit.
 
 【AEOLIAM VENIT（アイオリアに来た）】in Aeoliam（アイオリアの中へ）である。「運命によってイタリアに（Italiam fato）」と同様に前置詞を取り去った。アイオロスはヒッポテスの子とも、ユッピテルの子とも、ネプトゥヌスの子とも言われる。リパルスの兄弟テュッレヌスがペロポンネソスを荒らそうと企てた戦争が迫った時、彼はアガメムノンによって海峡を守るために派遣され、先に述べた島々を支配していたリパルスのもとに着いた。そして友好を結んで、その娘キュアナを妻とし、住むためにストロンギュレ島を受け取った。
 
@@ -890,7 +890,7 @@
 57.　【MOLLITQUE ANIMOS（そして気性をなだめる）】すなわち風を、である。anemoi（風）からである。彼自身ほかの箇所で「火と風（animae）がどれほどの力を持つか」と言い、ホラティウスも「トラキアの風（animae）が帆を押す」と言っている。また mollit（なだめる）と言ったのは、ついでに、本性の欠陥はいかなる理屈によっても変えられず、ある程度和らげることができるだけだということを示すためである。
 
 
-> 58. MARIA AC TERRAS CAELVMQUE PROFVNDUM atqui quattuor elementa sunt, terra aqua ae+r aether. sed hoc loco rite praetermisit aetherem, quia venti non turbant superiora, ut ait Lucanus "pacem summa tenent'', sed aut terras aut maria aut ae+rem. nam caelum hoc loco pro ae+re posuit, ut Lucretius "in hoc caelo qui dicitur ae+r''. 'profundum' autem et sublime dicitur [et profundum mare], ut 'supremum' <et> altum "pro supreme Iuppiter'', <et> postremum. potest et ad maria et ad terras referri. quidam 'profundum' in profundum accipiunt, alii pro funditus. et sicut hic 'profundum' in altitudinem, sic alibi fastigia de infima parte "forsitan et scrobibus quae sint fastigia quaeras''.
+> 58. MARIA AC TERRAS CAELVMQUE PROFVNDUM atqui quattuor elementa sunt, terra aqua ae+r aether. sed hoc loco rite praetermisit aetherem, quia venti non turbant superiora, ut ait Lucanus "pacem summa tenent'', sed aut terras aut maria aut ae+rem. nam caelum hoc loco pro ae+re posuit, ut Lucretius "in hoc caelo qui dicitur ae+r''. 'profundum' autem et sublime dicitur [et profundum mare], ut 'supremum' \<et> altum "pro supreme Iuppiter'', \<et> postremum. potest et ad maria et ad terras referri. quidam 'profundum' in profundum accipiunt, alii pro funditus. et sicut hic 'profundum' in altitudinem, sic alibi fastigia de infima parte "forsitan et scrobibus quae sint fastigia quaeras''.
 
 58.　【MARIA AC TERRAS CAELUMQUE PROFUNDUM（海と陸と深い天を）】しかし元素は四つ、すなわち土、水、空気、アイテールである。しかしこの箇所ではアイテールを正しく省いた。ルカヌスが「最高天は平和を保つ」と言うように、風は上方のものをかき乱さず、陸か海か空気をかき乱すからである。というのも、この箇所では天を空気の代わりに置いたからであり、ルクレティウスの「空気と呼ばれるこの天において」のとおりである。また profundum は「高い」ことにも言われる〔そして深い海〕。supremum が「至高のユッピテルよ」のように高いことにも、最後のことにも言われるのと同じである。そしてこれは海にも陸にもかけることができる。ある者たちは profundum を「深みへ」と受け取り、ほかの者たちは「根こそぎ」の代わりと受け取る。そしてここで profundum が高さに向けて言われているように、ほかの箇所では fastigia（頂き）が最も低い部分について言われている。「そしておそらく溝の深さ（fastigia）がどれほどかを汝は尋ねるであろう」のように。
 
@@ -1015,7 +1015,7 @@
 69.　【INCUTE VIM VENTIS（風に力を打ち込め）】二重の意味がある。incute が「投げ込め」を意味するなら、ventis は与格であり、「風の力は小さいから、汝が彼らに大きな力を与えよ」となる。しかし「なせ」を意味するなら、第七格（奪格）であって、意味は「風によってトロイア人に暴力をなせ」、すなわち風によってトロイア人に暴力を打ち込め、となる。エンニウスに「言葉によってローマ人に怒りを打ち込む」とある。
 
 
-> SUBMERSASQUE OBRVE PUPPES ordo est <inversus> in sensu; ante enim est ut obruantur fluctibus, et sic submerguntur. tota autem Iunonis petitio in sequentibus explanatur.
+> SUBMERSASQUE OBRVE PUPPES ordo est \<inversus> in sensu; ante enim est ut obruantur fluctibus, et sic submerguntur. tota autem Iunonis petitio in sequentibus explanatur.
 
 【SUBMERSASQUE OBRUE PUPPES（そして沈んだ船を覆い隠せ）】意味において語順が〔逆になって〕いる。というのも、先に波に覆われ、そうして沈むからである。そしてユノの請願の全体は、続く箇所で説明される。
 
@@ -1110,7 +1110,7 @@
 【MIHI IUSSA CAPESSERE FAS EST（私には命令を果たすことが義務である）】これは緩叙法（リトテース）という文彩であり、少なく言って反対の意味を理解させることによって、より多くを表すたびに生じる。この箇所で彼は、「汝の命じることを果たしてもよい」とは言わず、「汝が命じたことを果たさないのは許されない」と言っているのである。同様に「贈り物も軽んじない」、すなわち喜んで受け取る、である。
 
 
-> MIHI IVSSA CAPESSERE FAS EST] hoc secundum ea quae aliter dicuntur, aliter audiuntur dictum est. [nam] cum dicit non se posse <non> inplere quae Iuno praecipiat, nefas tamen putat [non] inplere praecepta. 'mihi' sane ultima syllaba produci debet, quia hoc casu omnia vel nomina vel pronomina vel participia in ultima syllaba produci debent. 'capessere' autem est saepe capere.
+> MIHI IVSSA CAPESSERE FAS EST] hoc secundum ea quae aliter dicuntur, aliter audiuntur dictum est. [nam] cum dicit non se posse \<non> inplere quae Iuno praecipiat, nefas tamen putat [non] inplere praecepta. 'mihi' sane ultima syllaba produci debet, quia hoc casu omnia vel nomina vel pronomina vel participia in ultima syllaba produci debent. 'capessere' autem est saepe capere.
 
 【MIHI IUSSA CAPESSERE FAS EST（私には命令を果たすことが義務である）】これは、ある仕方で言われ別の仕方で聞かれるものに従って言われている。〔というのも〕彼は、ユノの命じることを果たさ〔ずに〕はいられないと言いながら、命令を果たさないことを不正と考えているのである。たしかに mihi の最終音節は長くされるべきである。この格では、名詞であれ代名詞であれ分詞であれ、すべて最終音節が長くされるべきだからである。また capessere は「しばしば取る」である。
 
@@ -1335,7 +1335,7 @@
 【EFFUNDERE（注ぎ出す）】血が魂であると言う人々に従っている。彼自身ほかの箇所で「彼は真紅の魂を吐き出す」と言っているように。というのもほかの箇所では、気息が魂であると言うほかの人々の見解に従っており、そこから「そして命は風の中へ去った」とあるからである。
 
 
-> 99. SAEVUS magnus, ut superius diximus. vel fortis, vel bellicosus, ut est "et saevum Aenean agnovit Turnus in armis''. vel adversus hostes 'saevus', et est epitheton ad tempus; nam incongruum erat ab Aenea saevum Hectorem dici. aut 'saevus', quod adversum Antenorem et Aeneam et Helenum sentiens Helenam non permiserit reddi. <aut> ideo 'saevus' Hector, quia Aeneas pius. quod autem ait 'Aeacidae telo' vult ostendere feliciorem Hectorem, cui contigerit ab Achille perire, quod ipse optaverit ei congressus, sicut in V. Neptunus Veneri loquitur. et bene elegit, cum quibus perisse debuerit; ipse enim et fortis est, et numinum proles: recte ergo his iungitur, in quibus talia fuerunt.
+> 99. SAEVUS magnus, ut superius diximus. vel fortis, vel bellicosus, ut est "et saevum Aenean agnovit Turnus in armis''. vel adversus hostes 'saevus', et est epitheton ad tempus; nam incongruum erat ab Aenea saevum Hectorem dici. aut 'saevus', quod adversum Antenorem et Aeneam et Helenum sentiens Helenam non permiserit reddi. \<aut> ideo 'saevus' Hector, quia Aeneas pius. quod autem ait 'Aeacidae telo' vult ostendere feliciorem Hectorem, cui contigerit ab Achille perire, quod ipse optaverit ei congressus, sicut in V. Neptunus Veneri loquitur. et bene elegit, cum quibus perisse debuerit; ipse enim et fortis est, et numinum proles: recte ergo his iungitur, in quibus talia fuerunt.
 
 99.　【SAEVUS（猛き）】先に述べたように「大いなる」である。あるいは「勇敢な」、あるいは「好戦的な」であり、「そしてトゥルヌスは武具に身を固めた猛きアエネアスを認めた」のようになる。あるいは敵に対して「猛き」であり、その時に限った形容辞である。アエネアスによってヘクトルが猛きと言われるのは不釣り合いだったからである。あるいは「猛き」とは、アンテノルやアエネアスやヘレヌスに反対して、ヘレネを返すことを許さなかったからである。〔あるいは〕アエネアスが敬虔であるから、ヘクトルは猛きなのである。また「アイアコスの末裔の槍によって」と言ったのは、アキレウスの手にかかって死ぬことができたヘクトルのほうがより幸せであることを示そうとしている。それは、第5巻でネプトゥヌスがウェヌスに語るように、アエネアス自身もアキレウスと戦った時に望んだことであった。そして、ともに死ぬべきであった者たちをうまく選んでいる。彼自身も勇敢であり、神々の子孫だからである。それゆえ、そのような資質を持つ者たちと結びつけられるのは正しい。
 
@@ -1455,12 +1455,12 @@
 【TORQUET（投げつける）】投げる、送り込む、である。「水を含んだ冬の嵐を投げつける（torquet）」のように。ほかの箇所では torquet は「向きを変える」であり、「湿った夜が中天で戦車の向きを変える」のようになる。ほかの箇所では「統べる、抑える」であり、「父よ、汝の神威のもとにすべての戦争を統べる（torques）汝」のようになる。ほかの箇所では「支える、担う」であり、「輝く星々をちりばめた天軸を肩に担う（torquet）」のようになる。
 
 
-> 109. SAXA VOCANT ITALI MEDIIS QUAE IN FLUCTIBUS ARAS ordo est, quae saxa in mediis fluctibus Itali aras vocant. pro quibus hunc ordinem esse ait 'tris Notus abreptas mediis fluctibus in saxa latentia torquet'. alii 'mediis <quae> fluctibus aras' legunt, ut sit ordo 'saxa vocant Itali aras, quae mediis fluctibus', ut desit 'sunt'. Italos autem aliqui non qui in Italia nati sint, sed qui Latine loquantur accipiunt.
+> 109. SAXA VOCANT ITALI MEDIIS QUAE IN FLUCTIBUS ARAS ordo est, quae saxa in mediis fluctibus Itali aras vocant. pro quibus hunc ordinem esse ait 'tris Notus abreptas mediis fluctibus in saxa latentia torquet'. alii 'mediis \<quae> fluctibus aras' legunt, ut sit ordo 'saxa vocant Itali aras, quae mediis fluctibus', ut desit 'sunt'. Italos autem aliqui non qui in Italia nati sint, sed qui Latine loquantur accipiunt.
 
 109.　【SAXA VOCANT ITALI MEDIIS QUAE IN FLUCTIBUS ARAS（波の只中にあってイタリア人が祭壇と呼ぶ岩）】語順は「波の只中にあってイタリア人が祭壇と呼ぶ岩」である。〔プロブスは〕これらの代わりに、「南風が三隻をさらって、波の只中で隠れた岩へと投げつける」という語順であると言う。ほかの者たちは mediis〈quae〉fluctibus aras と読み、語順は「イタリア人が祭壇と呼ぶ、波の只中にある岩」で、sunt（ある）が欠けているとする。またイタリア人を、ある者たちはイタリアで生まれた者ではなく、ラテン語を話す者と受け取っている。
 
 
-> 110. DORSUM INMANE eminens, altum, secundum Homerum. vel certe eminens planities aut superficies durior. aut sic ait hic poeta 'dorsum' de saxo, ut Homerus "nota thalasses'', sicut alibi ipse "dorso dum pendet iniquo''. quidam 'inmane' pro malo accipiunt positum propter naufragia, quae ibi solent fieri; nam 'manum' bonum dicunt, ergo quod bono contrarium inmane; non enim potest pro magno accipi, <ut> alibi "posuitque inmania templa'', quia non facile apparent haec saxa, nisi cum mare ventis movetur. 'dorsum' autem hoc loco non absurde ait, quia Graece arae ipsae hippou nota dicuntur, ut Sinnius Capito tradidit, secundum Homerum.
+> 110. DORSUM INMANE eminens, altum, secundum Homerum. vel certe eminens planities aut superficies durior. aut sic ait hic poeta 'dorsum' de saxo, ut Homerus "nota thalasses'', sicut alibi ipse "dorso dum pendet iniquo''. quidam 'inmane' pro malo accipiunt positum propter naufragia, quae ibi solent fieri; nam 'manum' bonum dicunt, ergo quod bono contrarium inmane; non enim potest pro magno accipi, \<ut> alibi "posuitque inmania templa'', quia non facile apparent haec saxa, nisi cum mare ventis movetur. 'dorsum' autem hoc loco non absurde ait, quia Graece arae ipsae hippou nota dicuntur, ut Sinnius Capito tradidit, secundum Homerum.
 
 110.　【DORSUM INMANE（巨大な背）】ホメロスに従って、突き出た、高い、である。あるいは確かに、突き出た平らな面、あるいはより固い表面である。あるいはここで詩人は岩について dorsum（背）と言っているのであり、ホメロスが「海の背（nota thalasses）」と言うのと同じである。彼自身ほかの箇所でも「険しい背に引っかかっている間に」と言っている。ある者たちは inmane を、そこでよく起こる難破のために「悪い」の代わりに置かれたものと受け取る。というのも manum は「良い」と言われるので、良いものに反するものが inmane だというのである。というのも、ほかの箇所の「そして巨大な（inmania）神殿を建てた」のように「大きい」と受け取ることはできない。これらの岩は、海が風に動かされる時でなければ容易には現れないからである。またこの箇所で dorsum と言ったのは不合理ではない。シンニウス・カピトが伝えるように、ホメロスに従って、ギリシア語でこの祭壇そのものが「馬の背（hippou nota）」と呼ばれているからである。
 
@@ -1890,7 +1890,7 @@
 【SAEPE（しばしば）】よくあるように、である。
 
 
-> 149. SEDITIO 'seditio' est <dissensio civium>, sicut Cicero ait in de re publica "eaque dissensio civium, quod seorsum eunt alii ad alios, seditio dicitur''.
+> 149. SEDITIO 'seditio' est \<dissensio civium>, sicut Cicero ait in de re publica "eaque dissensio civium, quod seorsum eunt alii ad alios, seditio dicitur''.
 
 149.　【SEDITIO（騒擾）】「騒擾」とは〈市民の不和〉である。キケロが『国家について』で「そして市民のこの不和は、ある者たちが別の者たちのもとへと離れて（seorsum）行くことから、騒擾（seditio）と呼ばれる」と言っているとおりである。
 

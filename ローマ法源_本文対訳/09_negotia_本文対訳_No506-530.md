@@ -210,7 +210,7 @@ Kenyon, Greek Papyri in the British Museum, III, London, 1907, n. 948 r ; Ashbur
 第1葉。ペルペトゥウスとコルネリアヌスが執政官の年、［皇帝カエサル・ガイウス・ユリウス・ウェルス・マクシミヌス］・ピウス・［フェリクス？］・アウグストゥス・［ゲルマニクス・マクシムス・ダキクス・マクシムス・サルマ］ティクス・［マクシムス、およびアウグストゥスの子、最も高貴なるカエサル・アウグストゥス、ガイウス・ユリウス・ウェルス・マクシムス・ゲルマニクス・マクシムス］・ダキクス・マ［クシムス・サルマティクス・マクシムス］の［第3年］……。……管理官（procurator）職の……ゲミニウス・ウァレ［ンス／リアヌス］のもとで。
 
 
-> Marcus Aurelius Saras fa[ctus] gymnas[iarchus decurio ciu]itat[i]s O[xyri]nchitarum | filius Marci Aureli Diogenis q(ui) e(t) Hel[iodori facti euthe]n[ia]rchae [decur(ionis) claris]s[im]ae | ciuitatis Alexandrinorum prof[iteor obuenisse] filiabus me[i]s Aureliabus Stra|tonice q(uae) e(t) Sosipatrae et Apolloniae [q(uae) e(t) Dieuti] h[er]editatem seu bonorum posses||sionem Aureliae Ap[o]lloniae filiae Marci Aurel[i] Apolloni Demetri q(ui) e(t) Psammi|dis facti gymnasiarchi decurionis ciuitatis Oxyrinchitarum, matris earum uxoris | autem suae, intestatae defunctae ciuitat<<a>>e Oxyrinchitarum prid(ie) non(as) Iul(ias) q(uae) p(roximae) f(uerunt) | hora diei tertia secundum testation[e]m de hac re factam cuius exemplum subieci, | eamque hereditatem esse ducena[ri]am et immunem a uicensima. || Exemplum testationis : | II.a manus. ( Greek text )
+> Marcus Aurelius Saras fa[ctus] gymnas[iarchus decurio ciu]itat[i]s O[xyri]nchitarum | filius Marci Aureli Diogenis q(ui) e(t) Hel[iodori facti euthe]n[ia]rchae [decur(ionis) claris]s[im]ae | ciuitatis Alexandrinorum prof[iteor obuenisse] filiabus me[i]s Aureliabus Stra|tonice q(uae) e(t) Sosipatrae et Apolloniae [q(uae) e(t) Dieuti] h[er]editatem seu bonorum posses||sionem Aureliae Ap[o]lloniae filiae Marci Aurel[i] Apolloni Demetri q(ui) e(t) Psammi|dis facti gymnasiarchi decurionis ciuitatis Oxyrinchitarum, matris earum uxoris | autem suae, intestatae defunctae ciuitat<\<a>>e Oxyrinchitarum prid(ie) non(as) Iul(ias) q(uae) p(roximae) f(uerunt) | hora diei tertia secundum testation[e]m de hac re factam cuius exemplum subieci, | eamque hereditatem esse ducena[ri]am et immunem a uicensima. || Exemplum testationis : | II.a manus. ( Greek text )
 
 元ギュムナシアルコスでオクシュリュンコス市参事会員、元エウテニアルケスで最も輝かしきアレクサンドリア市参事会員のヘリオドロスとも呼ばれるマルクス・アウレリウス・ディオゲネスの子、私マルクス・アウレリウス・サラスは、元ギュムナシアルコスでオクシュリュンコス市参事会員のプサンミスとも呼ばれるマルクス・アウレリウス・アポッロニウス・デメトリウスの娘で、彼女たちの母であり私の妻であるアウレリア・アポッロニアが、さきの7月ノナエの前日（7月6日）、昼の第3時に、オクシュリュンコス市において遺言なくして死亡したので、その相続財産すなわち遺産占有（bonorum possessio）が、私の娘たち、ソシパトラとも呼ばれるアウレリア・ストラトニケおよびディエウスとも呼ばれるアウレリア・アポッロニアに［帰属した］ことを、この件について作成された証言書——その写しを以下に付す——に従って申告する。またその相続財産は20万〔セステルティウス〕級であり、20分の1税を免除されることを申告する。証言書の写し：  
 第2の筆跡。（ギリシア語本文）
@@ -735,7 +735,7 @@ Hunt & Grenfell, New Classical Fragments and Other Greek and Latin Papyri, Oxfor
 （V. アランジオ＝ルイス『ユスティニアヌス前ローマ法源』第3巻、フィレンツェ、1943年、66-67頁、第24番）。
 
 
-> I.a manus. [C]l(audio) Valerio Firm[o praef(ecto) Aeg(ypti)] | ab Aurelia<<e>> Ammo[nario]. | Rogo, domine, des mi[hi] | auctorem Aurel(ium) P̣[lutammonem] | e lege Iulia <et> Titia et [ex s(enatus) c(onsulto)]. || Dat(um) do(minis) no(stris) Philippo Aug(usto) II e[t] | Philippo Caesarib(us) c[o(n)s(ulibus)]. | II.a manus. ( Greek text )
+> I.a manus. [C]l(audio) Valerio Firm[o praef(ecto) Aeg(ypti)] | ab Aurelia<\<e>> Ammo[nario]. | Rogo, domine, des mi[hi] | auctorem Aurel(ium) P̣[lutammonem] | e lege Iulia \<et> Titia et [ex s(enatus) c(onsulto)]. || Dat(um) do(minis) no(stris) Philippo Aug(usto) II e[t] | Philippo Caesarib(us) c[o(n)s(ulibus)]. | II.a manus. ( Greek text )
 
 第1の筆跡。エジプト長官クラウディウス（ガイウス）・ウァレリウス・フィルムスへ、アウレリア・アンモナリオンより。主よ、ユリウス・ティティウス法および元老院議決に基づき、アウレリウス・プルタンモンを私の後見人（auctor）として与えられるよう求めます。我らの主たちフィリップス・アウグストゥスが2度目、カエサルのフィリップスが執政官の年（247年）に提出。  
 第2の筆跡。（ギリシア語本文）
@@ -778,7 +778,7 @@ Grenfell & Hunt, The Oxyrhynchus Papyri, IV, London, 1904, n. 720 ; Mitteis, ZSS
 （C. G. ブルンス『古代ローマ法源』第1巻、テュービンゲン、1909年、421頁、第195番）。
 
 
-> I Scriba partium. [C]l. Valerio Firm[o praef. Aeg.] | ab Aurelia<<e>> Ammo[nario. | Rogo domine des mi[hi | auctorem Aurel. P[lutammonem | e lege Iulia et Titia et . . . . [. . | dat. dd. nn. Philippo Aug. II e[t | Philippo Caesarib c[os.] | II Mulier. ( Latin translation of the Greek text : ‘ libellote adidi ’ )
+> I Scriba partium. [C]l. Valerio Firm[o praef. Aeg.] | ab Aurelia<\<e>> Ammo[nario. | Rogo domine des mi[hi | auctorem Aurel. P[lutammonem | e lege Iulia et Titia et . . . . [. . | dat. dd. nn. Philippo Aug. II e[t | Philippo Caesarib c[os.] | II Mulier. ( Latin translation of the Greek text : ‘ libellote adidi ’ )
 
 I　部局の書記。エジプト長官クラウディウス（ガイウス）・ウァレリウス・フィルムスへ、アウレリア・アンモナリオンより。主よ、ユリウス・ティティウス法および元老院議決に基づき、アウレリウス・プルタンモンを私の後見人（auctor）として与えられるよう求めます。我らの主たちフィリップス・アウグストゥスが2度目、カエサルのフィリップスが執政官の年（247年）に提出。  
 II　女性。（ギリシア語本文のラテン語訳：「私は申請書を提出した。」）
@@ -885,7 +885,7 @@ Vitelli, Papiri greco-egizii, Papiri Fiorentini, I, Milano, 1906, n. 19 ; Schneb
 注：下線を付した文字は損傷した文字を示す。
 
 
-> [Au]relio Appio Sabino u(iro) p(erfectissimo) praef(ecto) Aegypti | [a M.] Aurelio Chaeremone q(ui) e(t) Didymo inpub(ere) t(utore) a(uctore) patre | [suo] M. Aurelio Chaeremone q(ui) e(t) Zoilo hieronica | [An]tinoense. Rogo, domine, des mihi bonorum possessi|[o]nem matris meae Aureliae Hammonillae Heracla | [fil(iae)] ciuitatis Oxyrhynchitarum ex ea parte edicti qua<<e>> | [legi]timis heredibus b(onorum) p(ossessionem) daturum te polliceris. Dat(um) XVIII kal(endas) | [Oct(obres)] Aemiliano II et Aquilino cos.
+> [Au]relio Appio Sabino u(iro) p(erfectissimo) praef(ecto) Aegypti | [a M.] Aurelio Chaeremone q(ui) e(t) Didymo inpub(ere) t(utore) a(uctore) patre | [suo] M. Aurelio Chaeremone q(ui) e(t) Zoilo hieronica | [An]tinoense. Rogo, domine, des mihi bonorum possessi|[o]nem matris meae Aureliae Hammonillae Heracla | [fil(iae)] ciuitatis Oxyrhynchitarum ex ea parte edicti qua<\<e>> | [legi]timis heredibus b(onorum) p(ossessionem) daturum te polliceris. Dat(um) XVIII kal(endas) | [Oct(obres)] Aemiliano II et Aquilino cos.
 
 最も完全なる人（vir perfectissimus）、エジプト長官アウレリウス・アッピウス・サビヌスへ、アンティノエ市民で聖なる競技の勝者であるゾイロスとも呼ばれるマルクス・アウレリウス・カイレモンを父とし、その父を後見人（auctor）とする未成年者、ディデュモスとも呼ばれる［マルクス・］アウレリウス・カイレモンより。主よ、閣下が法定相続人に遺産占有を与えると約束する告示の部分に基づき、オクシュリュンコス市の、ヘラクラスの［娘］である私の母アウレリア・ハンモニッラの遺産占有（bonorum possessio）を私に与えられるよう求めます。アエミリアヌスが2度目、アクィリヌスが執政官の年（249年）、［10月］カレンダエの18日前（9月14日）に提出。
 

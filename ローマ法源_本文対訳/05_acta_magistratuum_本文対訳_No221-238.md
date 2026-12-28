@@ -459,7 +459,7 @@ Wilhelm, BCH, 16, 1892, p. 102 ; Dittenberger et al., Sylloge inscriptionum grae
 ［第五］に、序列に従った官吏。
 
 
-> Item | qu[a]mt[a com]moda consequi debeat prin|ceps : Ad off[icia]lem intra ciuitatem dan||dum Italic[os] tritici modios quinque | aut pretium frumenti ; intra p[r]i|mum modios septem aut pretium mo|diorum septem ; etiam per dena mi|lia bini modi uel eorum praetia || subcrescant ; s<i> mitte<n>dus sit tra|ns mare, centum modi uel modio|rum centum praetium sufficiet. | Cornicularius et conmentarien|sis medietatem huius summae com||modi nomine consequentur.
+> Item | qu[a]mt[a com]moda consequi debeat prin|ceps : Ad off[icia]lem intra ciuitatem dan||dum Italic[os] tritici modios quinque | aut pretium frumenti ; intra p[r]i|mum modios septem aut pretium mo|diorum septem ; etiam per dena mi|lia bini modi uel eorum praetia || subcrescant ; s\<i> mitte\<n>dus sit tra|ns mare, centum modi uel modio|rum centum praetium sufficiet. | Cornicularius et conmentarien|sis medietatem huius summae com||modi nomine consequentur.
 
 また、首席官吏（プリンケプス）が受け取るべき手数料の額。市内で官吏を付与する場合は、イタリア枡で小麦5モディウスまたは穀物の代価。第1マイル標石以内では7モディウスまたは7モディウスの代価。さらに1万歩（10マイル）ごとに2モディウスまたはその代価を加算する。海外に派遣されるべき場合は、100モディウスまたは100モディウスの代価で足りるものとする。副官（コルニクラリウス）と記録官（コンメンタリエンシス）は、この額の半分を手数料の名目で受け取るものとする。
 
@@ -469,7 +469,7 @@ Wilhelm, BCH, 16, 1892, p. 102 ; Dittenberger et al., Sylloge inscriptionum grae
 弁護人（スコラスティキ）は、単純な申し立てにおいては小麦5モディウスまたは5モディウスの代価を受け取る。反論（争訟）においては小麦10モディウスまたは10モディウスの代価を受け取る。終結させるべき急を要する事件においては、15モディウスまたは15モディウスの代価を受け取る。
 
 
-> Exceptores in postulatio||ne quinque modios tritici uel quin|que modiorum praetium consequan|tur ; in contradictione duodeci m<o>|dios tritici uel duodeci modiorum | praetium consequantur ; <i>n definita cau||sa uiginti modios trittici uel uiginti | modiorum praetia consequantur.
+> Exceptores in postulatio||ne quinque modios tritici uel quin|que modiorum praetium consequan|tur ; in contradictione duodeci m\<o>|dios tritici uel duodeci modiorum | praetium consequantur ; \<i>n definita cau||sa uiginti modios trittici uel uiginti | modiorum praetia consequantur.
 
 速記者（エクスケプトレス）は、申し立てにおいては小麦5モディウスまたは5モディウスの代価を受け取る。反論においては小麦12モディウスまたは12モディウスの代価を受け取る。判決が下された事件においては小麦20モディウスまたは20モディウスの代価を受け取る。
 

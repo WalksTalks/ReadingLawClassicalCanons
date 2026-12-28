@@ -180,7 +180,7 @@
 第22法文
 
 
-> [ID(EM) AA. PA]TROINO C(OMITI) S(ACRARUM) L(ARGITIONUM). A conlatione glebalis auri vel i**n [*******] ii tituli ne domum quidem nostram immu[nem] [*******] esse praecepimus. P(RO)P(OSITA) IIII KAL. MART. MED(IOLANO) VINCEN[TIO ET FR]AVITO VV. CC. CONSS.
+> [ID(EM) AA. PA]TROINO C(OMITI) S(ACRARUM) L(ARGITIONUM). A conlatione glebalis auri vel i**n [\*\*\*\*\*\*\*] ii tituli ne domum quidem nostram immu[nem] [*******] esse praecepimus. P(RO)P(OSITA) IIII KAL. MART. MED(IOLANO) VINCEN[TIO ET FR]AVITO VV. CC. CONSS.
 
 同両アウグストゥスより聖財務長官パトロイヌスへ。 土地税の金の納付から……の名目……われらは、わが帝室さえも免除されないことを命じた。 2月26日（3月の朔日の4日前）、メディオラヌムにて掲示。ウィンケンティウスとフラウィッタ（クラリッシムス級）が執政官の年（401年2月26日）。
 
@@ -190,7 +190,7 @@
 第23法文
 
 
-> [IMPP. HONO]RIUS ET THEOD(OSIUS) AA. AD MONAXIUM P(RAEFECTUM) U(RBI). Si quis [***********is*i*s] tota impleta militia ad proximatum [et comitivam] dispositionum vel magisterium ad[missionum pervenerit,] nulla penitus functione vel [glebatione senatoria tum] primum ob dignitatem vi[cariam fatigetur sitque in]munis a septem quoque solido[rum praestatione, qua]e tenuissimos senatorum adso[let obligare. DAT. VI ID.] MAI. CONST(ANTINO)P(OLI) CONSTANTIO ET CONSTANTE CONSS.
+> [IMPP. HONO]RIUS ET THEOD(OSIUS) AA. AD MONAXIUM P(RAEFECTUM) U(RBI). Si quis [***********is\*i*s] tota impleta militia ad proximatum [et comitivam] dispositionum vel magisterium ad[missionum pervenerit,] nulla penitus functione vel [glebatione senatoria tum] primum ob dignitatem vi[cariam fatigetur sitque in]munis a septem quoque solido[rum praestatione, qua]e tenuissimos senatorum adso[let obligare. DAT. VI ID.] MAI. CONST(ANTINO)P(OLI) CONSTANTIO ET CONSTANTE CONSS.
 
 皇帝ホノリウスとテオドシウス両アウグストゥスより首都長官モナクシウスへ。 もしある者が……全勤務を果たして次官職（プロクシマトゥス）、配置担当の伯職、あるいは謁見長官職に達したならば、管区代官相当の顕職のゆえに、そのとき初めて元老院議員のいかなる義務あるいは土地税によっても全く疲弊させられてはならず、最も貧しい元老院議員を拘束するのが常である7ソリドゥスの納付からも免除されるべきである。 5月10日（5月のイドゥスの6日前）、コンスタンティノポリスにて発布。コンスタンティウスとコンスタンスが執政官の年（414年5月10日）。
 
@@ -1185,7 +1185,7 @@
 第9法文
 
 
-> IDEM AA. MONAXIO P(RAEFECTO) P(RAETORI)O. Devotissimos protectores, qui ar(ma)tam militiam subeuntes non solum defendendi (cor)poris sui, verum etiam protegendi lateris nostri sol(lici)tudinem patiuntur, unde etiam protectorum nom[en] sortiti sunt, inglorios esse non patimur, sed ut devo(tis)simis nuper protectoribus domesticis, ita his quoque (hono)rem congruum condonamus, ut praeter primicer(i)[u](m) decem primi eorum clarissimatus dignitate f(ulcian)tur et per ordinem primis exeuntibus qui ad decem pr(i)morum numerum vocante gradu subierint, conti(nuo) cum ipsa loci accessione clarissimatus sibimet (vin)dicent dignitatem et in amplissimo ordine inter all(ec)tos velut ex consularibus habeantur, nullis senatoriis muneribus adstringendi. DAT. XV KAL. IAN. CONST(ANTINO)P(OLI) THEOD(OSI)O A. VII ET PALLADIO CONSS.
+> IDEM AA. MONAXIO P(RAEFECTO) P(RAETORI)O. Devotissimos protectores, qui ar(ma)tam militiam subeuntes non solum defendendi (cor)poris sui, verum etiam protegendi lateris nostri sol(lici)tudinem patiuntur, unde etiam protectorum nom[en] sortiti sunt, inglorios esse non patimur, sed ut devo(tis)simis nuper protectoribus domesticis, ita his quoque (hono)rem congruum condonamus, ut praeter primicer(i)[u]\(m) decem primi eorum clarissimatus dignitate f(ulcian)tur et per ordinem primis exeuntibus qui ad decem pr(i)morum numerum vocante gradu subierint, conti(nuo) cum ipsa loci accessione clarissimatus sibimet (vin)dicent dignitatem et in amplissimo ordine inter all(ec)tos velut ex consularibus habeantur, nullis senatoriis muneribus adstringendi. DAT. XV KAL. IAN. CONST(ANTINO)P(OLI) THEOD(OSI)O A. VII ET PALLADIO CONSS.
 
 同両アウグストゥスより道長官モナクシウスへ。武装した軍務に就き、自らの身体を守るのみならず、われらの側を護衛する配慮をも担い、そのために護衛兵の名を得た最も忠実な護衛兵が、栄誉なき者であることをわれらは許さない。むしろ最近最も忠実な近衛護衛兵に与えたのと同様に、彼らにも相応の官位を与える。すなわち首席を除いてその最初の十人は最も輝かしい者の位階によって支えられ、最初の者が順次出ていくにつれて、段階に呼ばれて十人首席の数に入った者は、その地位への到達とともに直ちに最も輝かしい者の位階を自らに主張し、最も輝かしい身分において選任された者の間でいわば元執政官格の者としてみなされるべきであり、いかなる元老院議員の負担にも拘束されない。〔416年〕12月18日（1月の朔日の15日前）、コンスタンティノープルにて発布。テオドシウス・アウグストゥス（7度目）とパッラディウスが執政官の年。
 
@@ -1255,7 +1255,7 @@
 第3法文
 
 
-> (IDEM AAA. A)D HYPATIUM P(RAEFECTUM) P(RAETORI)O. Obsecundatoribus sacrorum scri[ni](or)um, quorum mentibus ingeniisque committimus, quid(qui)d in alios quoque perennium saepe proferimus sanc(tio)num, equorum ad militare subsidium ab honoratis proxime venire iussorum missam facimus. Nullis igitur vel aetate praesenti vel in relicum tale si quicquam emerserit, aut equorum oblationibus aut quibuscumque praeterea de collativo omnium postulatis parere cogantur. DAT. XVIII KAL. IAN. PATAVI ANTONIO ET SYAGRIO CONSS.
+> (IDEM AAA. A)D HYPATIUM P(RAEFECTUM) P(RAETORI)O. Obsecundatoribus sacrorum scri[ni]\(or)um, quorum mentibus ingeniisque committimus, quid(qui)d in alios quoque perennium saepe proferimus sanc(tio)num, equorum ad militare subsidium ab honoratis proxime venire iussorum missam facimus. Nullis igitur vel aetate praesenti vel in relicum tale si quicquam emerserit, aut equorum oblationibus aut quibuscumque praeterea de collativo omnium postulatis parere cogantur. DAT. XVIII KAL. IAN. PATAVI ANTONIO ET SYAGRIO CONSS.
 
 同三アウグストゥスより道長官ヒュパティウスへ。 聖文書局の補佐官は、彼らの精神と才能に、他の者たちにもしばしば発する永続的な定めのすべてをわれらは委ねるのであるが、最近栄誉ある者から軍の補給のために来るよう命じられた馬〔の供出〕を、われらは彼らに免除する。それゆえ、現在においても、将来そのようなことが生じた場合にも、何人も馬の献納にも、そのほかすべての者の納付に関する要求にも従うことを強いられない。 12月15日（1月の朔日の18日前）、パタウィウムにて発布。アントニウスとシュアグリウスが執政官の年（382年12月［？］15日）。
 

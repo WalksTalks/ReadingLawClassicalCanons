@@ -96,27 +96,27 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 2. ―〔被告が〕言い逃れをし、あるいは逃亡を企てるならば、〔原告は〕彼に手をかけるべし。
 
 
-> 3. – SI MORBUS AEVITASVE <<VITIUM>> ESCIT <QUI IN IUS VOCABIT> IUMENTUM DATO. <<SI NOLET>> ARCERAM NE STERNITO (Gell., 20, 1, 24. 25 ; 20, 1, 11 ; 20, 1, 30 ; Fest., P. 77 ; D., 50, 16, 101, 2 ; Non., 7, 2 ; 55, 3 ; Varr., l. L., 5, 140).
+> 3. – SI MORBUS AEVITASVE <\<VITIUM>> ESCIT \<QUI IN IUS VOCABIT> IUMENTUM DATO. <\<SI NOLET>> ARCERAM NE STERNITO (Gell., 20, 1, 24. 25 ; 20, 1, 11 ; 20, 1, 30 ; Fest., P. 77 ; D., 50, 16, 101, 2 ; Non., 7, 2 ; 55, 3 ; Varr., l. L., 5, 140).
 
 3. ―病気または高齢が支障となるならば、［法廷に呼び出す者は］駄獣を与えるべし。〔被告が〕望まないなら、屋根付きの車を用意する必要はない。
 
 
-> 4. – ADSIDUO VINDEX ADSIDU[US] ESTO. PROLETARIO <IAM CIVI> <<CUI>> QUI<<S>> VOLET VINDEX ESTO (Gell., 16, 10, 5 ; Cic., top., 2, 10 ; Gai., 1 ad XII tab., D., 2, 4, 22, 1 ; Cic., de rep., 2, 22, 40 ; Fest., P. 9, L. 376 ; Gell., 16, 10, 15 ; Non., 67, 18 ; 155, 19 ; lex coloniae genitivae, c. 61).
+> 4. – ADSIDUO VINDEX ADSIDU[US] ESTO. PROLETARIO \<IAM CIVI> <\<CUI>> QUI<\<S>> VOLET VINDEX ESTO (Gell., 16, 10, 5 ; Cic., top., 2, 10 ; Gai., 1 ad XII tab., D., 2, 4, 22, 1 ; Cic., de rep., 2, 22, 40 ; Fest., P. 9, L. 376 ; Gell., 16, 10, 15 ; Non., 67, 18 ; 155, 19 ; lex coloniae genitivae, c. 61).
 
 4. ―資産家（アッシドゥウス）には資産家が保証人（ウィンデクス）となるべし。無産者（プロレタリウス）の市民には、望む者が誰でも保証人となるべし。
 
 
-> 5. – NEX[I MANCIPIIQUE – –] FOR<C>TI SANATI[SQUE – – IUS ESTO] (Fest., F. 321 ; Varr., l. L., 7, 105 ; Cic., top., 5, 28 ; de or., 3, 40, 159 ; Liv., 8, 28 ; Fest., F. 165, 348 ; P. 84, 102 ; Gaius, 1, 119 ; Gell., 16, 10, 18).
+> 5. – NEX[I MANCIPIIQUE – –] FOR\<C>TI SANATI[SQUE – – IUS ESTO] (Fest., F. 321 ; Varr., l. L., 7, 105 ; Cic., top., 5, 28 ; de or., 3, 40, 159 ; Liv., 8, 28 ; Fest., F. 165, 348 ; P. 84, 102 ; Gaius, 1, 119 ; Gell., 16, 10, 18).
 
 5. ―ネクスム［と握取行為（マンキピウム）について……］忠実な者（フォルクテス）と回帰した者（サナテス）［にも……同じ権利があるべし］（※断片。語義に諸説あり、定訳未確認）
 
 
-> 6. – RE[M] UBI PA<<N>>[C]UNT, ORAT[O] (Auct., Her., 2, 13, 20 ; Scaur., Orthogr., p. 2253 ; Prisc., Inst. gramm., 10, 5, 32).
+> 6. – RE[M] UBI PA<\<N>>[C]UNT, ORAT[O] (Auct., Her., 2, 13, 20 ; Scaur., Orthogr., p. 2253 ; Prisc., Inst. gramm., 10, 5, 32).
 
 6. ―〔当事者が〕事について和解するならば、〔政務官は〕それを宣告すべし。
 
 
-> 7. – NI <<ITA>> PA<<N>>[C]UNT, IN COMITIO AUT IN FORO ANTE MERIDIE<<M>> CAU<<S>>AM C[O]<<N>>ICI[UN]T[O.] [CO]MPERORANT<<O>> AMBO PRAESENTES (Auct., Her., 2, 13, 20 ; Gell., 17, 2, 10 ; Quint., 1, 6 ; Scaur., Orthogr., p. 2253).
+> 7. – NI <\<ITA>> PA<\<N>>[C]UNT, IN COMITIO AUT IN FORO ANTE MERIDIE<\<M>> CAU<\<S>>AM C[O]<\<N>>ICI[UN]T[O.] [CO]MPERORANT<\<O>> AMBO PRAESENTES (Auct., Her., 2, 13, 20 ; Gell., 17, 2, 10 ; Quint., 1, 6 ; Scaur., Orthogr., p. 2253).
 
 7. ―和解しないならば、〔当事者は〕正午前に民会場（コミティウム）または広場で訴えを提示すべし。双方出席のうえ、ともに弁論を尽くすべし。
 
@@ -126,7 +126,7 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 8. ―正午を過ぎたら、〔政務官は〕出席している者に争訟物を認容すべし。
 
 
-> 9. – SI AMBO PRAESENTES SOL<I>S OCCASUS SUPREMA TEMPESTAS ESTO (Gell., 17, 2, 10 ; Varr., l. L., 6, 5 ; 7, 51 ; Macr., Sat., 1, 3, 14 ; Fest., F. 305, P. 362 ; Plin., N. H., 7, 60, 122 ; Censorin., de die nat., 24, 3).
+> 9. – SI AMBO PRAESENTES SOL\<I>S OCCASUS SUPREMA TEMPESTAS ESTO (Gell., 17, 2, 10 ; Varr., l. L., 6, 5 ; 7, 51 ; Macr., Sat., 1, 3, 14 ; Fest., F. 305, P. 362 ; Plin., N. H., 7, 60, 122 ; Censorin., de die nat., 24, 3).
 
 9. ―双方が出席しているならば、日没をもって最終期限とすべし。
 
@@ -146,7 +146,7 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 1. b. ―ある事柄についてそのように訴えるべきことを法律が命じていた場合には、審判人申請（ユディキス・ポストゥラティオ）によって訴えが行われた。たとえば十二表法が、問答契約に基づいて請求されるものについて〔そう命じていた〕ように。
 
 
-> 2. – ‘Hostis’... apud maiores nostros is dicebatur quem nunc peregrinum dicimus. Iudicant XII tab. ut — [MORBUS SONTICUS] AUT STATUS DIES CUM HOSTE (Cic., de off., 1, 12, 37). — ‘Reus’... vir secunda tabula lege ... — [SI] QUID HORUM FU[I]T [VITIUM] IUDICI ARBITROVE REOVE, EO DIES DIFF[I]<S>US ESTO ( Fest., F. 273).
+> 2. – ‘Hostis’... apud maiores nostros is dicebatur quem nunc peregrinum dicimus. Iudicant XII tab. ut — [MORBUS SONTICUS] AUT STATUS DIES CUM HOSTE (Cic., de off., 1, 12, 37). — ‘Reus’... vir secunda tabula lege ... — [SI] QUID HORUM FU[I]T [VITIUM] IUDICI ARBITROVE REOVE, EO DIES DIFF[I]\<S>US ESTO ( Fest., F. 273).
 
 2. ―「ホスティス（hostis）」とは、われらの祖先のもとでは、今日われらが外国人（ペレグリヌス）と呼ぶ者を指していた。十二表法がそれを示している。たとえば「［重い病気（モルブス・ソンティクス）］または外国人との約定の期日」（キケロ『義務について』第1巻第12章37節）。――「レウス（被告）」……第2表の法に……「これらのいずれかが審判人・仲裁人または被告に［支障として］生じたならば、その日は延期されるべし」（フェストゥス273頁）。
 
@@ -216,17 +216,17 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 4. b. ―十二表法により、「母の胎内にあった者は、生まれたならば、法定相続に認められる」……「死後10か月を過ぎて生まれた者は、法定相続に認められない」（ウルピアヌス『サビヌス註解』第14巻、『学説彙纂』第38巻第16章第3法文第9・11項）。
 
 
-> Tabula V 1. – Veteres ... voluerunt FEMINAS, ET<IAM>SI PERFECTAE AETATIS SINT, propter animi levitatem IN TUTELA ESSE ... EXCEPTIS VIRGINIBUS VESTALIBUS QUAS etiam veteres in honorem sacerdotii LIBERAS ESSE voluerunt : itaque etiam lege XII tab. cautum est (Gaius, 1, 144. 145).
+> Tabula V 1. – Veteres ... voluerunt FEMINAS, ET\<IAM>SI PERFECTAE AETATIS SINT, propter animi levitatem IN TUTELA ESSE ... EXCEPTIS VIRGINIBUS VESTALIBUS QUAS etiam veteres in honorem sacerdotii LIBERAS ESSE voluerunt : itaque etiam lege XII tab. cautum est (Gaius, 1, 144. 145).
 
 **第5表** 1. ―古人は……女性は成年に達していても、精神の軽さのゆえに後見のもとにあるべきだとした……。ただしウェスタの巫女は除き、古人は神官職への敬意から、彼女たちも自由であるべきだとした。それゆえ十二表法でもそう定められている（ガイウス『法学提要』第1巻144・145節）。
 
 
-> 2. – Item olim MULIERIS QU[AE IN] AGNATORUM TUTELA ER[AT] RES MANCIPI<<I>> USUCAPI NON POTERANT PRAETERQUAM SI AB IPSA TUTORE [AUCTORE] TRADITAE ESSENT ; id [que] ita leg[e] XII tab. cautum erat (Gaius, 2, 47).
+> 2. – Item olim MULIERIS QU[AE IN] AGNATORUM TUTELA ER[AT] RES MANCIPI<\<I>> USUCAPI NON POTERANT PRAETERQUAM SI AB IPSA TUTORE [AUCTORE] TRADITAE ESSENT ; id [que] ita leg[e] XII tab. cautum erat (Gaius, 2, 47).
 
 2. ―宗族の後見のもとにある女性の手中物（レス・マンキピ）は、後見人の承認のもとで彼女自身が引き渡した場合を除き、使用取得されえなかった。十二表法がそう定めていたのである。
 
 
-> 3. – Testamento ... nominatim tutores dati confirmantur eadem lege XII tab. his verbis - UTI LEGASSIT SUPER <FAMILIA> PECUNIA TUTELAE SUAE REI, ITA IUS ESTO (Ulp., Reg., 11, 14).
+> 3. – Testamento ... nominatim tutores dati confirmantur eadem lege XII tab. his verbis - UTI LEGASSIT SUPER \<FAMILIA> PECUNIA TUTELAE SUAE REI, ITA IUS ESTO (Ulp., Reg., 11, 14).
 
 3. ―遺言によって……名指しで指定された後見人は、同じ十二表法の次の文言によって確認される。「自分の［家産・］財産または自分の物の後見について遺贈（指定）したとおりに、法となるべし」（ウルピアヌス『抄録』第11章14節）。
 
@@ -331,7 +331,7 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 6. ―1年間継続して婚姻にとどまった女性は、使用によって夫の手権に入った。いわば1年の占有によって使用取得され、夫の家族に移り、娘の地位を得たからである。それゆえ十二表法では、「そのような方法（使用）によって夫の手権に入ることを望まない女性は、毎年3夜家を離れ、そのようにして各年の使用を中断すべし」と定められていた。しかしこの法はすべて、一部は法律によって廃止され、一部は不使用そのものによって忘れられた（ガイウス『法学提要』第1巻111節）。
 
 
-> 7. a. – ‘Manum conserere’ <est rem> [e]am de qua discepatur in iure [in re] praesenti sive ager sive quid alius est, cum adversario simul manu prendere, et in ea re <soll>[e]mnibus verbis vindicare, id est vindicia. <<correptio>> <consertio> manus in re atque in loco praesenti apud praetorem ex XII tab. fiebat, in quibus ita scriptum est : — SI [QUI] IN IURE MANUM CONSUERUNT (Gell., 20, 10, 6-8).
+> 7. a. – ‘Manum conserere’ \<est rem> [e]am de qua discepatur in iure [in re] praesenti sive ager sive quid alius est, cum adversario simul manu prendere, et in ea re \<soll>[e]mnibus verbis vindicare, id est vindicia. <\<correptio>> \<consertio> manus in re atque in loco praesenti apud praetorem ex XII tab. fiebat, in quibus ita scriptum est : — SI [QUI] IN IURE MANUM CONSUERUNT (Gell., 20, 10, 6-8).
 
 7. a. ―「手を合わせる（manum conserere）」とは、法廷で争われている物を、それが土地であれ他の物であれ、その物の面前で相手方とともに手でつかみ、その物について厳粛な文言で取戻しを主張すること、すなわちウィンディキアである。物とその場所の面前で法務官のもとで行う手の合わせは、十二表法に基づいて行われ、そこには次のように書かれている。「もし法廷で手を合わせたならば」（ゲッリウス第20巻第10章6〜8節）。
 
@@ -346,7 +346,7 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 8. ―（ウェルギニアの）弁護人たちは、（アッピウス・クラウディウスが）自ら制定した法によって、自由の側に有利に係争物の仮の占有（ウィンディキアエ）を与えるよう求めた。
 
 
-> 9. a. – ‘Tignum’ non solum in aedificiis quo utuntur appellatur, sed etiam in vineis, ut est in XII — TIGNUM IUNCTUM AEDIBUS VINEA<E><<Q>>UE E<<T>> CONCAP[IT]UM (Fest., L. 364).
+> 9. a. – ‘Tignum’ non solum in aedificiis quo utuntur appellatur, sed etiam in vineis, ut est in XII — TIGNUM IUNCTUM AEDIBUS VINEA\<E><\<Q>>UE E<\<T>> CONCAP[IT]UM (Fest., L. 364).
 
 9. a. ―「ティグヌム（梁材）」とは、建物で用いられるものだけでなく、ぶどう畑で用いられるものも指す。十二表法に「家屋またはぶどう畑に組み込まれ取り込まれた梁材」とあるように（フェストゥス、リンゼイ版364頁）。
 
@@ -356,7 +356,7 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 9. b. ―十二表法は、建物やぶどう畑に組み込まれた盗品の梁材を取り外すことも返還請求することも認めない。この口実のもとに建物が取り壊されたり、ぶどう畑の耕作が乱されたりしないよう、法は先見の明をもってそうしたのである。――しかし「組み込んだと証明された者に対しては、2倍額の訴権」を与えている（ウルピアヌス『告示註解』第37巻、『学説彙纂』第47巻第3章第1法文首項）。〔※底本「pignum furtium」は「tignum furtivum」の誤り。〕
 
 
-> 10. – ‘Sarpuntur’ vineae, id est putantur, ut in XII - <NEQUE VINEA> QUANDOQUE SARPTA, DONEC DEMPTA ERUNT <TIGNA VINDICITO> (Fest., F. 348).
+> 10. – ‘Sarpuntur’ vineae, id est putantur, ut in XII - \<NEQUE VINEA> QUANDOQUE SARPTA, DONEC DEMPTA ERUNT \<TIGNA VINDICITO> (Fest., F. 348).
 
 10. ―ぶどう畑が「剪定される（sarpuntur）」とは、刈り込まれることである。十二表法に「〈ぶどう畑が〉剪定されたときはいつでも、取り去られるまで〈梁材を取り戻してはならない〉」とあるように（フェストゥス348頁）。
 
@@ -386,7 +386,7 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 4. a. ―「イウルギウム（口論）」はより軽い事柄である。好意を持つ者どうしや近親のあいだの不和や争いはイウルギウムと呼ばれ、敵どうしのあいだの不和はリス（訴訟）と呼ばれるからである。マルクス・トゥッリウス『国家について』第4巻：「私は事柄だけでなく言葉の優雅さにも感嘆する。『もし彼らが口論するならば（SI IURGANT）』と言う。好意を持つ者どうしの争いはリスではなく、敵どうしの争いはイウルギウムと言われる」。また続く箇所で「それゆえ法律は、隣人どうしが互いに口論するのであって、訴訟をするのではないと考える」（キケロ『国家について』第4巻第8章、ノニウス「Jurgium」の項所引）。
 
 
-> 4. b. – Ex hac autem non rerum sed verborum discordia, controversia est nata de finibus in qua quoniam usus capionem XII Tab. intra V pedes esse [n]oluerunt, depasci veterem possessionem Academiae ab hoc acuto homine non sinemus, nec Ma[m]ilia lege singuli, sed e<<x>> [XII T]RES ARBITRI FINES REGEMVS (Cic., de leg., 1, 21, 55).
+> 4. b. – Ex hac autem non rerum sed verborum discordia, controversia est nata de finibus in qua quoniam usus capionem XII Tab. intra V pedes esse [n]oluerunt, depasci veterem possessionem Academiae ab hoc acuto homine non sinemus, nec Ma[m]ilia lege singuli, sed e<\<x>> [XII T]RES ARBITRI FINES REGEMVS (Cic., de leg., 1, 21, 55).
 
 4. b. ―さて、事柄ではなく言葉のこの不一致から、境界についての争いが生じた。十二表法は5フィート以内での使用取得を認めなかったのであるから、われらはこの鋭い人物によってアカデメイア派の古い占有が食い荒らされることを許さず、またマミリウス法によって一人でではなく、［十二表法に］基づいて「3人の仲裁人によって境界を画定する」であろう（キケロ『法律について』第1巻第21章55節）。
 
@@ -396,7 +396,7 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 5. ―十二表法によれば、道の幅は直線部分で8フィート、曲がり角すなわち屈曲するところで16フィートである。
 
 
-> 6. – [Praeterea] lex iubet XVI [in anfracto fle]xuque pedes [latas] esse vias, ut [adiciat : — VI]A[M] MUNIUNT<O><<D>> <EO> [N]<I> SA[M] D[E]LAPID[A]SS[I]NT, QUA VOLET IUMENTO AGITO (Fest., L. 371).
+> 6. – [Praeterea] lex iubet XVI [in anfracto fle]xuque pedes [latas] esse vias, ut [adiciat : — VI]A[M] MUNIUNT\<O><\<D>> \<EO> [N]\<I> SA[M] D[E]LAPID[A]SS[I]NT, QUA VOLET IUMENTO AGITO (Fest., L. 371).
 
 6. ―［さらに］法律は、道路の幅を［曲がり角では］16フィートとするよう命じ、［次のように付け加えている。］「〔沿道の者は〕道を整備せよ。もし石を敷いていないならば、望むところを駄獣で通行してよい」（フェストゥス、リンゼイ版371頁）。
 
@@ -406,7 +406,7 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 7. a. ―古人は十二表法の文言「もし雨水が害を与えるならば」を、そのように、すなわち「害を与えうるならば」と解釈した（ポンポニウス『プラウティウス註解』第7巻、『学説彙纂』第40巻第7章第21法文首項）。「害を与える雨水」は……「仲裁人によって抑止される」よう命じられている（キケロ『トピカ』第9章39節）。
 
 
-> 7. b. — SI PER PUBLICUM LOCUM RIVUS ATQUE DUCTUS PRIVATO NOCE<BI>T, ERIT ACTIO PRIVATO — ex lege XII Tab. — UT NOXA<<E>> DOMINO [S]A<R>[CI]TATUR (Paul., 16 ad Sab., D., 43, 8, 5).
+> 7. b. — SI PER PUBLICUM LOCUM RIVUS ATQUE DUCTUS PRIVATO NOCE\<BI>T, ERIT ACTIO PRIVATO — ex lege XII Tab. — UT NOXA<\<E>> DOMINO [S]A\<R>[CI]TATUR (Paul., 16 ad Sab., D., 43, 8, 5).
 
 8b. ―公の場所を通って引かれた水路が私人に損害を与えるならば、損害が所有者に填補されるよう、十二表法により私人に訴権が与えられる。
 
@@ -436,22 +436,22 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 1. b. ―「もし誰かが他人に恥辱をもたらすような歌を歌ったならば」。――われらの十二表法は、死刑で罰する事柄をごくわずかしか定めなかったが、そのなかに次のものも罰すべきだと考えた。すなわち、もし誰かが他人に「不名誉」または恥辱をもたらすような歌を歌い、あるいは詩を作ったならば……（キケロ『国家について』第4巻第12章、アウグスティヌス『神の国』第2巻第9章所引）。――公然と攻撃した者は「棍棒で打たれる」よう定められた（コルヌトゥス『ペルシウス風刺詩註解』第1歌137行）。
 
 
-> 2. – ‘Talionis’ mentionem fieri in XII ait Verrius hoc modo — SI MEMBRUM R[U]PS<<ER>>IT, NI CUM EO PA[C]IT, TALIO ESTO (Fest., L. 363).
+> 2. – ‘Talionis’ mentionem fieri in XII ait Verrius hoc modo — SI MEMBRUM R[U]PS<\<ER>>IT, NI CUM EO PA[C]IT, TALIO ESTO (Fest., L. 363).
 
 2. ―ウェッリウスは、十二表法に「同害報復（タリオ）」への言及が次のようにあると言う。「もし肢体を損なったならば、その者と和解しないかぎり、同害報復があるべし」（フェストゥス、リンゼイ版363頁）。
 
 
-> 3. – INIURIARUM ACTIO - aut legitima est aut honoraria. Legitima ex lege XII Tab. : ‘qui iniuriam alteri facit, V et XX sesterciorum poenam subit<o>. Quae lex generalis fuit ; fuerunt et speciales velut illa : — ’ MANU FUSTIVE SI <<MANIFEST>>OS FREGIT <COLLISITUE> LIBERO CCC, (SI) SERVO, CL POENA<<M>> <SUNTO> SUBIT<<O>> SE[S]TERTIORUM (Paul., Coll., 2, 5, 5).
+> 3. – INIURIARUM ACTIO - aut legitima est aut honoraria. Legitima ex lege XII Tab. : ‘qui iniuriam alteri facit, V et XX sesterciorum poenam subit\<o>. Quae lex generalis fuit ; fuerunt et speciales velut illa : — ’ MANU FUSTIVE SI <\<MANIFEST>>OS FREGIT \<COLLISITUE> LIBERO CCC, (SI) SERVO, CL POENA<\<M>> \<SUNTO> SUBIT<\<O>> SE[S]TERTIORUM (Paul., Coll., 2, 5, 5).
 
 3. ―侮辱訴権は法定のものであるか……。法定のものは十二表法に基づく。「他人に侮辱を加えた者は、25セステルティウスの罰金を受けるべし」。この法は一般的なものであった。特別なものもあり、たとえば次のものである。「手または棒で自由人の骨を折ったならば300、奴隷ならば150セステルティウスの罰金を受ける」。
 
 
-> 4. – Ita de iniuria poenienda (in XII) scriptum est — SI INIURIA <<ALTERI>> FAXSIT, <ALTERI> VIGINTI QUINQUE <<AERIS>> PO[E]NA[E] SUNTO (Gell., 20, 1, 12).
+> 4. – Ita de iniuria poenienda (in XII) scriptum est — SI INIURIA <\<ALTERI>> FAXSIT, \<ALTERI> VIGINTI QUINQUE <\<AERIS>> PO[E]NA[E] SUNTO (Gell., 20, 1, 12).
 
 4. ―（十二表法には）侮辱の処罰について次のように書かれている。「もし侮辱を加えたならば、〈他人に対して〉25〈アス〉の罰金があるべし」（ゲッリウス第20巻第1章12節）。
 
 
-> 5. – RUP<S><<I>>T<<IAS>> ... SARCITO (Fest., F. 265, 322).
+> 5. – RUP\<S><\<I>>T<\<IAS>> ... SARCITO (Fest., F. 265, 322).
 
 5. ―……損壊した……填補すべし。
 
@@ -476,12 +476,12 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 8. b. ―「また私は、蒔かれた作物を別の場所へ『移す』のを見た」。これはある種の魔術によって行われた。それゆえ十二表法に「他人の作物を誘い出してはならない」とある（セルウィウス『ウェルギリウス牧歌註解』第8歌99行）。
 
 
-> 9. — FRUGEM — quidem — ARATRO QUAESITAM FURTIM NOCTU PAVISSE AC SECUISSE PUBERI — XII Tab. capital erat, — SUSPENSUMque CERERI NECARI — iubebant, gravius quam homicidio convictum ; — IMPUBEM — praetoris — ARBITRATU VERBERARI NOXIAM[VE] DUPLIONE<<MUE>> DEC[ID]I — (Plin., N.H., 18, 3, 12).
+> 9. — FRUGEM — quidem — ARATRO QUAESITAM FURTIM NOCTU PAVISSE AC SECUISSE PUBERI — XII Tab. capital erat, — SUSPENSUMque CERERI NECARI — iubebant, gravius quam homicidio convictum ; — IMPUBEM — praetoris — ARBITRATU VERBERARI NOXIAM[VE] DUPLIONE<\<MUE>> DEC[ID]I — (Plin., N.H., 18, 3, 12).
 
 9. ―鋤で耕して得た作物を夜間に〔家畜に〕食ませ、あるいは刈り取ることは、成熟者については十二表法で死罪とされ、〔その者を〕吊るしてケレスに捧げ殺すよう命じた。未成熟者については、法務官の裁量で鞭打つか、損害の賠償または2倍額の賠償を命じた。
 
 
-> 10. – QUI AEDES ACERVUMVE FRUMENTI IUXTA DOMUM POSITUM COMBUSSERIT, VINCTUS VERBERATUS IGNI NECARI IUBETUR, SI MODO SCIENS PRUDENSQUE ID COMMISERIT ; SI VERO CASU, ID EST NEGLEGENTIA, AUT NOX<<I>>AM SARCI[TO] <DAMNUM SOLVITO> <<IUBETUR>> AUT, SI MINUS IDONEUS SIT, LEVIUS CASTIGATUR.
+> 10. – QUI AEDES ACERVUMVE FRUMENTI IUXTA DOMUM POSITUM COMBUSSERIT, VINCTUS VERBERATUS IGNI NECARI IUBETUR, SI MODO SCIENS PRUDENSQUE ID COMMISERIT ; SI VERO CASU, ID EST NEGLEGENTIA, AUT NOX<\<I>>AM SARCI[TO] \<DAMNUM SOLVITO> <\<IUBETUR>> AUT, SI MINUS IDONEUS SIT, LEVIUS CASTIGATUR.
 
 10. ―建物または家の傍らに置かれた穀物の山を焼いた者は、それを故意かつ承知のうえで行ったのであれば、縛られ、鞭打たれ、火で殺されるよう（十二表法によって）命じられる。しかし偶然、すなわち過失によって行ったのであれば、損害の填補を命じられ、あるいは資力が十分でなければより軽く懲らしめられる。
 
@@ -496,12 +496,12 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 11. ―古い法律には「木」についての配慮もあり、十二表法では、「他人の〔木〕を不法に切った者は、1本ごとに銅25〔アス〕を支払うべし」と定められた（プリニウス『博物誌』第17巻第1章17節）。
 
 
-> 12. – Non esse ab re puto hoc in loco id quoque admonere, quod Xviri in XII Tab. inusitatissime ‘nox’ pro ‘noctu’ dixerunt. Verba haec sunt — SI NOX FURTUM FA[X]<<TVM>> SIT, SI IM OCCISIT, IURE CAESUS ESTO. — In quibus verbis id etiam notandum quod ab eo quod est ‘is’ non ‘eum’ casu accusativo, sed ‘im’ dixerunt (Macr., Sat., 1, 4, 19).
+> 12. – Non esse ab re puto hoc in loco id quoque admonere, quod Xviri in XII Tab. inusitatissime ‘nox’ pro ‘noctu’ dixerunt. Verba haec sunt — SI NOX FURTUM FA[X]<\<TVM>> SIT, SI IM OCCISIT, IURE CAESUS ESTO. — In quibus verbis id etiam notandum quod ab eo quod est ‘is’ non ‘eum’ casu accusativo, sed ‘im’ dixerunt (Macr., Sat., 1, 4, 19).
 
 12. ―ここで次のことも注意しておくのは無駄ではないと思う。すなわち十人委員は十二表法において、きわめて異例なことに「noctu（夜に）」の代わりに「nox」と言った。その文言は次のとおりである。「もし夜に盗みが行われ、もし〔家人が〕その者を殺したならば、正当に殺されたものとすべし」。この文言では、「is」から対格で「eum」ではなく「im」と言ったことも注意すべきである（マクロビウス『サトゥルナリア』第1巻第4章19節）。
 
 
-> 13. — FUREM, — hoc est praedonem et latronem, — LUCI OCCIDI — vetant XII Tab. .... — NISI SE TELO DEFENDIT, — inquit ; — ETIAMSI CUM TELO VENERIT, NISI UTETUR TELO AC REPUGNABIT, NON OCCIDES. QUOD SI REPUGNAT, ENDO<QUE> PLORATO, — hoc est, conclamato, ut aliqui audiant et conveniant. Quid ad hanc clementiam addi potest, qui ne hoc quidem permiserint, ut domi suae caput suum sine testibus et arbitris ferro defendere liceret ? (Cic., p. Tull., 21, 50).
+> 13. — FUREM, — hoc est praedonem et latronem, — LUCI OCCIDI — vetant XII Tab. .... — NISI SE TELO DEFENDIT, — inquit ; — ETIAMSI CUM TELO VENERIT, NISI UTETUR TELO AC REPUGNABIT, NON OCCIDES. QUOD SI REPUGNAT, ENDO\<QUE> PLORATO, — hoc est, conclamato, ut aliqui audiant et conveniant. Quid ad hanc clementiam addi potest, qui ne hoc quidem permiserint, ut domi suae caput suum sine testibus et arbitris ferro defendere liceret ? (Cic., p. Tull., 21, 50).
 
 13. ―十二表法は「盗人」、すなわち強盗や追剥を「昼間に殺す」ことを禁じている……「武器で身を守るのでなければ」と言う。「たとえ武器を持って来ても、武器を用いて抵抗しないならば、殺してはならない。もし抵抗するならば、叫び声をあげよ」――すなわち、誰かが聞きつけて集まるよう大声で叫べ、ということである。自分の家で自分の命を、証人や立会人なしに剣で守ることさえ許さなかった人々の、この寛大さに何を付け加えられようか（キケロ『トゥッリウス弁護』第21章50節）。
 
@@ -521,7 +521,7 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 15. b. ―「発見盗および持込盗の罰」は、十二表法により「3倍額であり」、法務官によっても同様に守られている（ガイウス『法学提要』第3巻191節）。
 
 
-> 16. – ‘Nec’ coniunctionem ... positam esse ab antiquis pro ‘non’ ut et in XII est ... item : — SI ADORAT FURTO, QUOD NEC MANIFESTUM ERIT ..., <DUPLIONE DAMNUM DECIDITO> (Fest., F. 162).
+> 16. – ‘Nec’ coniunctionem ... positam esse ab antiquis pro ‘non’ ut et in XII est ... item : — SI ADORAT FURTO, QUOD NEC MANIFESTUM ERIT ..., \<DUPLIONE DAMNUM DECIDITO> (Fest., F. 162).
 
 16. ―接続詞「nec」は……古人によって「non」の代わりに置かれた。十二表法にもあるように……同様に「もし非現行の盗みについて訴えるならば……〈2倍額で損害を和解せよ〉」（フェストゥス162頁）。
 
@@ -556,7 +556,7 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 20. b. ―後見人たちが被後見人の物を盗んだ場合、十二表法に基づいて後見人に対して設けられる2倍額の訴権によって、各後見人が全額について責任を負うかどうかを検討しよう。
 
 
-> 21. – ... ‘[Fraus innexa clienti]’. Ex lege XII Tab. venit, in quibus scriptum est : — ‘PATRONUS SI CLIENTI FRAUDEM F[AX ]<<ER>>IT, SACER ESTO <DITI PATRI> (Serv., ad Aen., 6, 609).
+> 21. – ... ‘[Fraus innexa clienti]’. Ex lege XII Tab. venit, in quibus scriptum est : — ‘PATRONUS SI CLIENTI FRAUDEM F[AX ]<\<ER>>IT, SACER ESTO \<DITI PATRI> (Serv., ad Aen., 6, 609).
 
 21. ―……「［庇護民に欺瞞を仕組んだ者］」。これは十二表法に由来し、そこには次のように書かれている。「保護者が庇護民に欺瞞を働いたならば、〈冥府の父に〉捧げられた者（サケル）となれ」（セルウィウス『アエネーイス註解』第6巻609行）。
 
@@ -566,7 +566,7 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 22. ―自認された金銭、すなわち自認がなされた金銭については、十二表法に書かれている……。同じ表には次のこともある。「証人となり、または秤持ちとなることを許した者が、証言をしないならば、不正直で証言能力のない者（インテスタビリス）となれ」（ゲッリウス第15巻第13章11節）。
 
 
-> 23. – An putas, Favorine, si non illa etiam ex XII Tab. — DE TESTIMONIIS FALSIS POENA — abolevisset et si nunc quoque, ut antea, — QUI FALSUM TESTIMONIUM DIXISSE CONVICTUS ESSET, E SAXO TARPEIO DE<<I>>ICERETUR, — mentituros fuisse pro testimonio tam multos quam videmus ? (Gell., 15, 13, 11).
+> 23. – An putas, Favorine, si non illa etiam ex XII Tab. — DE TESTIMONIIS FALSIS POENA — abolevisset et si nunc quoque, ut antea, — QUI FALSUM TESTIMONIUM DIXISSE CONVICTUS ESSET, E SAXO TARPEIO DE<\<I>>ICERETUR, — mentituros fuisse pro testimonio tam multos quam videmus ? (Gell., 15, 13, 11).
 
 23. ―ファウォリヌスよ、もし十二表法の偽証に関する刑罰も廃れず、今も以前のように、偽証したと証明された者がタルペイアの岩から突き落とされるとしたら、われわれが目にしているほど多くの者が証言において偽りを述べたと思うか（ゲッリウス『アッティカの夜』第15巻第13章11節）。
 
@@ -646,7 +646,7 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 2. ―十二表法のその他の規定は、葬儀の費用と哀悼を減らすためのもので、ほぼソロンの法律から移されたものである。「これ以上のことをしてはならない。火葬の薪を斧で削ってはならない」（キケロ『法律について』第2巻第23章59節）。
 
 
-> 3. – Nostis quae sequuntur ; discebamus enim pueri XII ut carmen necessarium quas iam nemo discit. Extenuato igitur sumptu — TRIBUS R[I]CINIIS ET [TU]N<I>C<U>LA PURPUREA ET DECEM TICINIBUS — (Cic., de leg., 2, 23, 59).
+> 3. – Nostis quae sequuntur ; discebamus enim pueri XII ut carmen necessarium quas iam nemo discit. Extenuato igitur sumptu — TRIBUS R[I]CINIIS ET [TU]N\<I>C\<U>LA PURPUREA ET DECEM TICINIBUS — (Cic., de leg., 2, 23, 59).
 
 3. ―その後に続くことはあなたがたも知っているだろう。われらは少年の頃、十二表法を必修の歌として学んだものだが、今では誰も学ばない。こうして費用を切り詰めて、「3枚の頭被り（リキニウム）と紫の短衣1枚と10人の笛吹きまで」とした（キケロ『法律について』第2巻第23章59節）。
 
@@ -666,22 +666,22 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 5b. ―〔ただし〕戦死や外地での死は例外とする。
 
 
-> 6. a. – Haec praeterea sunt in legibus de unctura ... — SERVILIS UNCTURA TOLLITUR OMNISQUE CIRCUMPO<<R>>TATIO — ; quae et recte tolluntur neque tollerentur nisi fuissent — NE<C> SUMPTUOSA <VINI> RESPERSIO <SIT> ... (Cic., de leg., 2, 24, 60).
+> 6. a. – Haec praeterea sunt in legibus de unctura ... — SERVILIS UNCTURA TOLLITUR OMNISQUE CIRCUMPO<\<R>>TATIO — ; quae et recte tolluntur neque tollerentur nisi fuissent — NE\<C> SUMPTUOSA \<VINI> RESPERSIO \<SIT> ... (Cic., de leg., 2, 24, 60).
 
 6. a. ―さらに法には塗油について次のこともある……「奴隷による〔遺体への〕塗油と、すべての回し飲みは廃される」。これらは正当に廃されているし、行われていなかったならば廃されることもなかったであろう。――「〈葡萄酒の〉贅沢な散水があっては〈ならない〉」……（キケロ『法律について』第2巻第24章60節）。
 
 
-> 6. b. – ... — <NE> MURRATA POTIO<<NE>> — ... (Fest., F. 158).
+> 6. b. – ... — \<NE> MURRATA POTIO<\<NE>> — ... (Fest., F. 158).
 
 6. b. ―……「没薬入りの飲み物〈を供えてはならない〉」……（フェストゥス158頁）。
 
 
-> 6. c. – ... — NE<C> LONGAE CORONAE .... NE<<C>> ACERRAE — prae[t]er<<e>>[a]ntur. Illa iam significatio est laudis ornamenta ad mortuos pertinere, quod coronam virtute partam .... (Cic., de leg., 2, 24, 60 ; Cf. Tab. X, n. 7 b).
+> 6. c. – ... — NE\<C> LONGAE CORONAE .... NE<\<C>> ACERRAE — prae[t]er<\<e>>[a]ntur. Illa iam significatio est laudis ornamenta ad mortuos pertinere, quod coronam virtute partam .... (Cic., de leg., 2, 24, 60 ; Cf. Tab. X, n. 7 b).
 
 6. c. ―……「長い花冠も……香炉も」用いられてはならない。このことはすでに、称賛の飾りが死者に属するという意味を持っている。武勇によって得た花冠を……（キケロ『法律について』第2巻第24章60節）。
 
 
-> 7. a. – Ad certamina in circum per ludos et ipsi descendebant et servos suos equosque mittebant. Inde illa XII Tab. lex — QUI CORONAM PARIT IPSE PECUNIAVE EIUS <HONORIS> VIRTUTIS<VE> <<SUAE>> ERGO <SI> <AR>D<U>UIT[U]R EI <AST EI PARENTIVE EIUS MORTUO DOMI FORISVE IMPONETUR, SE FRAUDE ESTO>. — Quam servi equive meruissent, ‘pecuniam partam’ lege dici, nemo dubitavit (Plin., N.H., 21, 7).
+> 7. a. – Ad certamina in circum per ludos et ipsi descendebant et servos suos equosque mittebant. Inde illa XII Tab. lex — QUI CORONAM PARIT IPSE PECUNIAVE EIUS \<HONORIS> VIRTUTIS\<VE> <\<SUAE>> ERGO \<SI> \<AR>D\<U>UIT[U]R EI <AST EI PARENTIVE EIUS MORTUO DOMI FORISVE IMPONETUR, SE FRAUDE ESTO>. — Quam servi equive meruissent, ‘pecuniam partam’ lege dici, nemo dubitavit (Plin., N.H., 21, 7).
 
 7. a. ―競技の際には彼ら自身も戦車競技場での競争に下りて行き、また自分の奴隷や馬を送り出した。それゆえ十二表法の次の法がある。「自ら、あるいはその財産によって、〈名誉〉または武勇〈のゆえに〉花冠を得た者は、〈もし〉それが与えられたならば、〈彼またはその親の遺体に、家においてであれ外においてであれ、それが置かれても、罪とはならない〉」。奴隷または馬が得たものは、法において「財産によって得た」と言われることを、誰も疑わなかった（プリニウス『博物誌』第21巻7節）。
 
@@ -726,12 +726,12 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 3. ―あなたは（『国家について』の中の）ある史実、アンニウスの子グナエウス・フラウィウスについて尋ねている。――彼は十人委員より前の人ではない。――では彼が暦（ファスティ）を公表したことは何の役に立ったのか。訴訟を行える日がごく少数の者に尋ねられるよう、その表はある時期隠されていたと考えられている。
 
 
-> Tabula XII 1. – Lege ... introducta est PIGNORIS CAPIO veluti lege XII tab. ADVERSUS EUM QUI HOSTIAM EMISSET NEC PRETIUM REDDERET ; ITEM ADVERSUS EUM QUI MERCEDEM NON REDDERET PRO EO IUMENTO QUOD QUIS IDEO LOCASSET, UT INDE PECUNIAM ACCEPTAM IN DUPLEM, id est sacrificium, IMPENDERET (Gaius, 4, 28). — Item in foedere Latino ... : si quid pignoris na[n]ci<<sci>>tur (Fest., F. 106).
+> Tabula XII 1. – Lege ... introducta est PIGNORIS CAPIO veluti lege XII tab. ADVERSUS EUM QUI HOSTIAM EMISSET NEC PRETIUM REDDERET ; ITEM ADVERSUS EUM QUI MERCEDEM NON REDDERET PRO EO IUMENTO QUOD QUIS IDEO LOCASSET, UT INDE PECUNIAM ACCEPTAM IN DUPLEM, id est sacrificium, IMPENDERET (Gaius, 4, 28). — Item in foedere Latino ... : si quid pignoris na[n]ci<\<sci>>tur (Fest., F. 106).
 
 **第12表** 1. ―法によって導入されたのは差押え（ピグノリス・カピオ）である。たとえば十二表法により、犠牲獣を買って代金を払わない者に対して、また、得た金を祭宴すなわち犠牲に費やすために駄獣を賃貸したのに、その賃料を払わない者に対して〔認められた〕（ガイウス『法学提要』第4巻28節）。―同様にラテン同盟条約にも……「もし何らかの質物を取得したならば」（フェストゥス106頁）。
 
 
-> 2. a. – Celsus tamen differentiam facit inter legem Aquiliam et legem XII tab. Nam in lege antiqua, si servus — SCIENTO DOMINO — furtum fecit vel aliam noxam commissit — SERVI NOMINE ACTIO EST NOXALIS — nec dominus non suo nomine tenetur. at in lege Aquilia, inquit, dominus suo nomine tenetur, non serui. Utriusque legis reddit rationem, duodecim tabularum, quasi voluerit servos dominis in hac re non obtemperare. Aquiliae, quasi ignoverit servo, qui domino parvit, periturus si non fecisset. Sed si placeat, quod Iulianus scribit — ‘SI SERVUS FURTUM FAX<<S>>IT NOXIAMVE NO[X]<<V>>IT, etiam ad posteriores leges pertinere, poterit dici, etiam servi nomine cum domino agi posse noxali iudicio (Ulp., 8 ad ed., D., 9, 4, 2, 1).
+> 2. a. – Celsus tamen differentiam facit inter legem Aquiliam et legem XII tab. Nam in lege antiqua, si servus — SCIENTO DOMINO — furtum fecit vel aliam noxam commissit — SERVI NOMINE ACTIO EST NOXALIS — nec dominus non suo nomine tenetur. at in lege Aquilia, inquit, dominus suo nomine tenetur, non serui. Utriusque legis reddit rationem, duodecim tabularum, quasi voluerit servos dominis in hac re non obtemperare. Aquiliae, quasi ignoverit servo, qui domino parvit, periturus si non fecisset. Sed si placeat, quod Iulianus scribit — ‘SI SERVUS FURTUM FAX<\<S>>IT NOXIAMVE NO[X]<\<V>>IT, etiam ad posteriores leges pertinere, poterit dici, etiam servi nomine cum domino agi posse noxali iudicio (Ulp., 8 ad ed., D., 9, 4, 2, 1).
 
 2. a. ―しかしケルススは、アクィリウス法と十二表法とのあいだに区別を設けている。古い法では、奴隷が「主人の知るところで」盗みを犯し、またはその他の加害をしたならば、「奴隷の名において加害者訴権があり」、主人は自分の名においては責任を負わない。しかしアクィリウス法では、主人は奴隷の名においてではなく自分の名において責任を負う、と彼は言う。彼はそれぞれの法の理由を示している。十二表法については、この事柄において奴隷が主人に従わないことを望んだかのように、アクィリウス法については、従わなければ自分が死ぬことになるので主人に従った奴隷を赦したかのように、である。しかし、ユリアヌスが書いているように「もし奴隷が盗みを犯し、または加害をしたならば」という規定が後の法律にも関わるとするならば、奴隷の名においても主人に対して加害者訴訟で訴えうると言うことができよう（ウルピアヌス『告示註解』第8巻、『学説彙纂』第9巻第4章第2法文第1項）。
 
@@ -741,7 +741,7 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 2. b. ―家息や奴隷の不法行為からは加害者委付訴権（ノクサ訴権）が定められ、父または主人は訴訟物の評価額を負担するか、加害者を委付することが許される。――これらは法または法務官告示によって定められた。法によるものとしては、たとえば十二表法の盗みの訴権などである。
 
 
-> 3. – Vindiciae ... si<n>g[ula]<r>i<<ca>>t[e]r ... <et in> XII <<tabul>> : — SI VINDICIAM FALSAM TULIT <REI> SI VELIT IS <QUI VICIT> [PRAE]TOR ARBITROS TR[E]S DATO, EORUM ARBITRI[O RE.] FRUCTUS DUPLIONE DAMNUM DECIDITO (Fest., L. 376).
+> 3. – Vindiciae ... si\<n>g[ula]\<r>i<\<ca>>t[e]r ... \<et in> XII <\<tabul>> : — SI VINDICIAM FALSAM TULIT \<REI> SI VELIT IS \<QUI VICIT> [PRAE]TOR ARBITROS TR[E]S DATO, EORUM ARBITRI[O RE.] FRUCTUS DUPLIONE DAMNUM DECIDITO (Fest., L. 376).
 
 3. ―ウィンディキアエ（仮の占有）は……単数形で……また十二表法に「もし偽りの仮の占有を得たならば、〈勝訴した者が〉望むならば、法務官は3人の仲裁人を与えよ。彼らの裁定によって、〈物と〉果実の2倍額で損害を和解せよ」とある（フェストゥス、リンゼイ版376頁）。
 
@@ -771,12 +771,12 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 3. ―二つの否定語によって、法（十二表法）は禁じたというよりむしろ許しているかのようである。このことはセルウィウス（・スルピキウス）も指摘している。
 
 
-> 4. – ‘DETESTA<N>TUM’ est testatione denuntiatum (Gai., 6 ad XII tab., D., 50, 16, 238, 1).
+> 4. – ‘DETESTA\<N>TUM’ est testatione denuntiatum (Gai., 6 ad XII tab., D., 50, 16, 238, 1).
 
 4. ―'detestatum'（証人の前で宣告された）とは、証言によって通告されたことである。
 
 
-> 5. – XII tab. <SOL> ORTUS TAMTUM et occasus nominantur (Plin., N.H., 7, 60, 212).
+> 5. – XII tab. \<SOL> ORTUS TAMTUM et occasus nominantur (Plin., N.H., 7, 60, 212).
 
 5. ―十二表法では日の出と日の入りが名指しされている。
 
@@ -791,7 +791,7 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 7. ―'dolo malo'（悪意によって）――'malo' を付け加えたのは古語法である。古人によって十二表法にそう書かれていたからである。
 
 
-> 8. a. – DUICENSUS «διταβ» <XII tabulis> δεύτερον ἀπογεγραμμένος (Philox., Gloss.).
+> 8. a. – DUICENSUS «διταβ» \<XII tabulis> δεύτερον ἀπογεγραμμένος (Philox., Gloss.).
 
 8. a. ―Duicensus〔二重に申告された者〕：διταβ.〈十二表法に〉、「二度目に登録された者」（フィロクセノス『語彙集』）。
 
@@ -801,7 +801,7 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 8. b. ―Duicensus とは、他の者、すなわち息子とともに戸口調査で申告された者のことを言った（フェストゥス、パウルス抄本66頁）。
 
 
-> 9. – NAN[C]IT[O]R in XII nactus erit pr<a>enderit ... Item in foedere Latino : ‘Pecuniam quis nancitor habeto’ (Fest., F. 166).
+> 9. – NAN[C]IT[O]R in XII nactus erit pr\<a>enderit ... Item in foedere Latino : ‘Pecuniam quis nancitor habeto’ (Fest., F. 166).
 
 9. ―十二表法の nancitor は「手に入れる、捕らえる」の意……同様にラテン同盟条約にも「金銭を手に入れた者はそれを保持すべし」とある（フェストゥス166頁）。
 
@@ -811,7 +811,7 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 10. ―quando（いつ）は、十二表法では最後の文字を c で書く。
 
 
-> 11. – SUB VOS PLACO in precibus fere cum dicitur, significat id quod ‘supplic<<i>>o’ ut in legibus TRANSQUE DATO <et> <<ED>>ENDOQU«A»E PLORATO (Fest., F. 309).
+> 11. – SUB VOS PLACO in precibus fere cum dicitur, significat id quod ‘supplic<\<i>>o’ ut in legibus TRANSQUE DATO \<et> <\<ED>>ENDOQU«A»E PLORATO (Fest., F. 309).
 
 11. ―祈りの中で 'sub vos placo' と言われるときは、ほぼ 'supplico'（嘆願する）を意味する。法の中の 'transque dato'、'endoque plorato' と同様である。
 

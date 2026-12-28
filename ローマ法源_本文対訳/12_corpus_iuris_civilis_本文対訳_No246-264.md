@@ -212,7 +212,7 @@ III．しかし朕らは次のことが行われ効力を有することを欲�
 同アウグストゥスより道長官エウゲニウスへ。
 
 
-> <Praefatio> Nos quidem sufficere civiles ordinationes circa Ponticam dioecesin provinciis constituentes, desuper per ipsa loca vicarium in medio hoc consensimus tempore, nemini eorum, quae postea facta sunt ab eis, delinquere sperantes. Sed mox ut ab ipsis cognovimus rerum, quod viri habitant provincias has latrociniis et homicidiis dediti et viros armis utentes semper colligentes, et adversus invicem utentibus his diffugiunt quae pro his sunt poenas, ut provincias mutent, in quibus delinquunt, nemine provincialium iudicum traditam sibi provinciam exire praesumente, ut multotiens quidem nos viros destinemus ad provinciam et gravare expensis publicum, ..... vero plus nihil, non praesente ordinatione de praeparato iuvante et huiusmodi inlicita auferente.
+> \<Praefatio> Nos quidem sufficere civiles ordinationes circa Ponticam dioecesin provinciis constituentes, desuper per ipsa loca vicarium in medio hoc consensimus tempore, nemini eorum, quae postea facta sunt ab eis, delinquere sperantes. Sed mox ut ab ipsis cognovimus rerum, quod viri habitant provincias has latrociniis et homicidiis dediti et viros armis utentes semper colligentes, et adversus invicem utentibus his diffugiunt quae pro his sunt poenas, ut provincias mutent, in quibus delinquunt, nemine provincialium iudicum traditam sibi provinciam exire praesumente, ut multotiens quidem nos viros destinemus ad provinciam et gravare expensis publicum, ..... vero plus nihil, non praesente ordinatione de praeparato iuvante et huiusmodi inlicita auferente.
 
 〔序文〕朕らは、ポントゥス管区の諸属州に十分な民政上の秩序を設けるにあたり、この中間の時期に、かの地における代官職を廃することに同意した。その後彼らによってなされることについて、誰も過ちを犯さないと期待したからである。しかしまもなく朕らは事態そのものから、これらの属州に住む者が強盗と殺人に身を委ね、常に武器を用いる者を集め、相互に武器を用いて、自らに科されるべき刑罰を逃れるため、罪を犯した属州を変えること、そして属州の裁判官は誰も自らに委ねられた属州の外に出ることを敢えてしないことを知った。そのため朕らはしばしば属州に人を派遣し、公費に負担をかけるが、……しかしそれ以上何の成果もない。準備のうえで助け、このような不法を除く秩序が現地にないからである。
 
@@ -222,7 +222,7 @@ III．しかし朕らは次のことが行われ効力を有することを欲�
 第1章
 
 
-> Praevidimus revocare vicarii iterum dignitatem, et eum quidem, qui primae Galatiae princeps est, nihil aliud nisi civilem tantummodo iudicem esse, secundum quod pridem erat, priusquam nos vicarii auferremus administrationem, dignam et annonis plurimis ille, qui primae Galatiae honoratus est iudex, vicarium vero iterum instituere omnibus Ponticae dioeceseos provinciis, ut ipsum locum ..... non praefecturae solius, sed etiam gloriosissimi magistri sacrorum nostrorum officiorum, sed et gloriosissimorum magistrorum militum, adhuc verum etiam ..... insuper domesticis et protectoribus praesunt, ac talem habere licentiam et potestatem, [et] qualem ipsos iudices per se factos in locis habere contigerit, ut neque dignitas neque sacerdotium neque cingulum neque militia neque cuidam ex omnibus alteri iurisdictionis huius exceptari aliquem, sed omnem subiacere secundum similem modum, sive privati sint, sive quodam circumdati sint cingulo aut dignitate aut militia aut sacerdotio, ..... in solis criminalibus (non enim solum militarem iudicem hunc facimus), sed et si quis super civilibus voluerit agere. Commune <enim> cingulum hunc omnibus personis et omnibus rebus facimus.
+> Praevidimus revocare vicarii iterum dignitatem, et eum quidem, qui primae Galatiae princeps est, nihil aliud nisi civilem tantummodo iudicem esse, secundum quod pridem erat, priusquam nos vicarii auferremus administrationem, dignam et annonis plurimis ille, qui primae Galatiae honoratus est iudex, vicarium vero iterum instituere omnibus Ponticae dioeceseos provinciis, ut ipsum locum ..... non praefecturae solius, sed etiam gloriosissimi magistri sacrorum nostrorum officiorum, sed et gloriosissimorum magistrorum militum, adhuc verum etiam ..... insuper domesticis et protectoribus praesunt, ac talem habere licentiam et potestatem, [et] qualem ipsos iudices per se factos in locis habere contigerit, ut neque dignitas neque sacerdotium neque cingulum neque militia neque cuidam ex omnibus alteri iurisdictionis huius exceptari aliquem, sed omnem subiacere secundum similem modum, sive privati sint, sive quodam circumdati sint cingulo aut dignitate aut militia aut sacerdotio, ..... in solis criminalibus (non enim solum militarem iudicem hunc facimus), sed et si quis super civilibus voluerit agere. Commune \<enim> cingulum hunc omnibus personis et omnibus rebus facimus.
 
 朕らは代官の地位を再び復活させることを予定した。そしてガラティア第一属州の長である者は、朕らが代官の行政を廃する以前にそうであったとおり、民事の裁判官のみであるものとし、ガラティア第一属州の裁判官として顕彰された者は多くの俸給に値する。他方、ポントゥス管区のすべての属州に再び代官を置き、彼自身が……の地位を、道長官職のみならず、朕らの神聖なる宮廷の最も栄光ある総務長官、さらに最も栄光ある軍司令官ら、加えて……さらに近衛兵（domestici）と護衛兵（protectores）を統率する者らの地位を占め、それらの裁判官自身が現地に赴いた場合に有するであろうと同様の許可と権限を有するものとする。すなわち、地位も聖職も官帯も軍務も、その他何人も、この裁判権から誰かを除外することはなく、私人であれ、何らかの官帯・地位・軍務・聖職をまとう者であれ、すべての者が同様の方法で服するものとする。……刑事事件においてのみではなく（朕らは彼を軍事の裁判官のみとするのではないからである）、民事について訴えを起こそうとする者がある場合にもである。すなわち朕らは彼を、すべての人とすべての事柄に対する共通の官帯とする。
 
@@ -272,12 +272,12 @@ III．しかし朕らは次のことが行われ効力を有することを欲�
 4．また彼は、伝令の声、4本の松明、そのために朕らが定めた費用、および民事と軍事の地位に属するその他の標章を用いるものとする。それゆえ朕らは、最も栄光ある朕らの軍司令官に倣い、彼に答申官（adresponsum）が仕えることを命じる。それによって彼は、時が求めるときは兵士に規律を与え、事柄に必要な奉仕のために彼らを集めることができる。朕らが彼、彼の顧問、彼の官房に割り当てた俸給の額、またガラティア第一属州の裁判官が今後自身、顧問、服従する官房のために有すべき額、さらに彼が地位の任命状（codicilli）のために朕らの神聖なる宮殿または最も栄光ある道長官らの官庁に納めるべき額は、下に付した記載（＊）によってすべての者に明らかになる。朕らはこの地位をかの地に返還する。それは害された者に迅速な援助があるためであり、またこれらの地に住むすべての者を、これまで彼らを捉えてきた困難から解放し、すべてが平穏と静穏を享受するためである。今後すべての不公正と不正に対処しうる行政を立てるのである。
 
 
-> <Epilogus> Haec igitur manifesta tuae gloriae constituere praevidimus, ut ea cognoscens, quae de hoc nunc nobis placuerunt, observare in deinceps tempus et annonas ei ministrare, secundum quod quae subiecta est a nobis descriptio praebebit.
+> \<Epilogus> Haec igitur manifesta tuae gloriae constituere praevidimus, ut ea cognoscens, quae de hoc nunc nobis placuerunt, observare in deinceps tempus et annonas ei ministrare, secundum quod quae subiecta est a nobis descriptio praebebit.
 
 〔結語〕それゆえ朕らは、これらを貴官の栄光に明らかにすることを予定した。それは、貴官がこれについて今朕らの意にかなったことを知り、今後これを遵守し、朕らが下に付した記載が示すところに従って彼に俸給を供するためである。
 
 
-> Dat. XVII. kal. Oct. CP. imp. dn. Iustiniani pp. Aug. anno XXII. pc.<post Basilii vc. cons. anno VII.>
+> Dat. XVII. kal. Oct. CP. imp. dn. Iustiniani pp. Aug. anno XXII. pc.\<post Basilii vc. cons. anno VII.>
 
 548年、9月15日（10月の朔日前17日）、コンスタンティノープルにて発布。朕らの主ユスティニアヌス、永遠のアウグストゥスの治世第22年、［最も著名なる者バシリウスの執政官職の後7年目］。
 
@@ -416,7 +416,7 @@ II．また朕らは主教らにも許す。属州総督が怠慢で、国事詔
 皇帝ユスティニアヌス・アウグストゥスより長官ドミニクスへ。
 
 
-> <Praefatio> Adierunt nostram serenitatem Lugdunensium habitatores et hoc nos docuerunt: quia ante proposuimus legem, per quam iussimus adscripticios vel colonos commiscentes se liberia mulieribus procreare filios ad similitudinem liberorum, [et] ex hoc detrimentari fundos et eorum functiones, recedentibus agricolis velut ex utero libero procedentibus.
+> \<Praefatio> Adierunt nostram serenitatem Lugdunensium habitatores et hoc nos docuerunt: quia ante proposuimus legem, per quam iussimus adscripticios vel colonos commiscentes se liberia mulieribus procreare filios ad similitudinem liberorum, [et] ex hoc detrimentari fundos et eorum functiones, recedentibus agricolis velut ex utero libero procedentibus.
 
 〔序文〕ルグドゥヌム（※定訳未確認）の住民が朕らの静謐のもとに来て、次のことを朕らに知らせた。すなわち、朕らが以前に法律を公布し、それによって、自由人の女性と交わる登録農民（adscripticii）またはコロヌスが自由人と同様の子をもうけることを命じたが、そのために土地とその負担が損なわれている、農民らが自由な母胎から生まれた者として［土地を］去っていくからである、というのである。
 
@@ -431,7 +431,7 @@ II．また朕らは主教らにも許す。属州総督が怠慢で、国事詔
 そして朕らはこれを修正して次のように定める。登録農民およびコロヌスとして定められた農民に関する古い法律に従い、生まれる者は登録農民およびコロヌスとなる。しかし女性のみが自由人とされていて子をもうけた場合には、そのような男性、すなわち登録農民にもコロヌスにも結びついたそのような女性について、朕らはこれによって自由な母胎が根本から害されることを決して許さない。この場合においてのみ［従前の］法律が効力を有する［のではない］。それゆえ朕らは一般的な法律を定める。登録農民およびコロヌスから生まれた者は父の身分に従う、と。こうして、最も親愛なる親よ、納税者には国庫の損害なきことが保たれるであろう。それゆえこれを癒すために朕らは現在の規定を設けたのであり、貴官の高位がこれをイリュリクムのすべての地域において遵守するよう朕らは定める。それによって主人らに何らの減損ももたらされないようにするためである。
 
 
-> <Epilogus> Tua igitur gloria quae nobis visa sunt et per hanc legem divinam significantur effectui mancipare festinet, multa imminente decem librarum auri qui eam violaverit aut concesserit violandam.
+> \<Epilogus> Tua igitur gloria quae nobis visa sunt et per hanc legem divinam significantur effectui mancipare festinet, multa imminente decem librarum auri qui eam violaverit aut concesserit violandam.
 
 〔結語〕それゆえ貴官の栄光は、朕らに良しと見え、この神聖なる法律によって示されたことを実行に移すよう急ぐべきである。これに違反し、あるいは違反を許した者には金10リブラの罰金が迫るものとする。
 
@@ -455,7 +455,7 @@ II．また朕らは主教らにも許す。属州総督が怠慢で、国事詔
 （シェル＝クロル版のラテン語本文に基づく）。
 
 
-> ~ Text submitted by Dr. Ingo Maier ~ Imperator Iustinianus Alamannicus Gothicus Francicus Germanicus Anticus Alanicus Uuandalicus Africanus <pius> felix inclitus victor ac triumphator semper Augustus Daciano metropolitano Byzacii et omni concilio Byzaceno.
+> ~ Text submitted by Dr. Ingo Maier ~ Imperator Iustinianus Alamannicus Gothicus Francicus Germanicus Anticus Alanicus Uuandalicus Africanus \<pius> felix inclitus victor ac triumphator semper Augustus Daciano metropolitano Byzacii et omni concilio Byzaceno.
 
 〔テキスト提供：インゴ・マイアー博士〕
 
@@ -486,7 +486,7 @@ II．また朕らは主教らにも許す。属州総督が怠慢で、国事詔
 （シェル＝クロル版のラテン語本文に基づく）。
 
 
-> ~ Text submitted by Dr. Ingo Maier ~ Imperator Flavius Iustinianus Alamannicus Gothicus Francicus Germanicus Anticus <Alanicus> Uuandalicus Africanus <pius> felix inclitus victor ac triumphator semper Augustus Daciano metropolitano Byzacii.
+> ~ Text submitted by Dr. Ingo Maier ~ Imperator Flavius Iustinianus Alamannicus Gothicus Francicus Germanicus Anticus \<Alanicus> Uuandalicus Africanus \<pius> felix inclitus victor ac triumphator semper Augustus Daciano metropolitano Byzacii.
 
 〔テキスト提供：インゴ・マイアー博士〕
 
@@ -589,7 +589,7 @@ II．また朕らは主教らにも許す。属州総督が怠慢で、国事詔
 （シェル＝クロル版のラテン語本文に基づく）。
 
 
-> ~ Text submitted by Dr. Ingo Maier ~ (Imp.) Flavius Iustinianus Alamannicus Gothicus Francicus <Germanicus> Anticus <Alanicus> Uuandalicus Africanus pius felix inclitus victor ac triumphator semper Augustus Paulo pp. Africae.
+> ~ Text submitted by Dr. Ingo Maier ~ (Imp.) Flavius Iustinianus Alamannicus Gothicus Francicus \<Germanicus> Anticus \<Alanicus> Uuandalicus Africanus pius felix inclitus victor ac triumphator semper Augustus Paulo pp. Africae.
 
 〔テキスト提供：インゴ・マイアー博士〕
 
@@ -601,7 +601,7 @@ II．また朕らは主教らにも許す。属州総督が怠慢で、国事詔
 朕らは貴官の偉大さに書き送ることを予定した。すなわち、ヴァンダル人の時代に所領を離れ、自由人の間に住んでいたコロヌスのうちの誰も、再び連れ戻され、再びコロヌスの身分に戻されてはならない。朕らは、彼らがヴァンダル人の時代にそうであったとおりに、今もそうであることを欲するからである。しかしさらに、今後自分の土地を見捨てて他人の土地に移ろうとする者は誰でも、これを連れ戻すよう朕らは命じる。
 
 
-> Dat. VIII. id. Septembris Constantinopoli imp. dn. Iustiniani <pp.> Aug. <anno XXVI.> post cons. Fl. Basilii anno XI. indictione prima.
+> Dat. VIII. id. Septembris Constantinopoli imp. dn. Iustiniani <pp.> Aug. \<anno XXVI.> post cons. Fl. Basilii anno XI. indictione prima.
 
 552年、9月6日（9月のイドゥスの8日前）、コンスタンティノープルにて発布。朕らの主ユスティニアヌス、［敬虔なる］アウグストゥスの［治世第26年］、フラウィウス・バシリウスの執政官職の後11年目、第1小紀。
 
@@ -637,7 +637,7 @@ II．また朕らは主教らにも許す。属州総督が怠慢で、国事詔
 # 1．アマラスンタ、アタラリクスまたはテオダトゥスが認めたことはすべて有効であること
 
 
-> Pro petitione Vigilii venerabilis antiquioris Romae <episcopi> quaedam disponenda esse censuimus ad utilitatem omnium pertinentia, qui per occidentales partes habitare noscuntur. Inprimis itaque iubemus, ut omnia quae Atalaricus vel Amalasuinta regia mater eius vel etiam Theodatus Romanis vel senatu poscente concesserunt, inviolabiliter conserventur. Sed et ea quae a nobis vel a piae memoriae Theodora Augusta quondam coniuge nostra conlata sunt, volumus illibata servari, nulla cuicumque danda licentia contra ea venire, quae a praedictis personis pro quibuscumque rebus vel titulis data vel concessa esse noscuntur; excepta videlicet donatione a Theodato in Maximum pro rebus habita Marciani, ex quibus dimidiam portionem Liberio viro gloriosissimo dedisse meminimus, reliqua dimidia Maximo viro magnifico relicta; quas apud utrumque firmiter manere censemus.
+> Pro petitione Vigilii venerabilis antiquioris Romae \<episcopi> quaedam disponenda esse censuimus ad utilitatem omnium pertinentia, qui per occidentales partes habitare noscuntur. Inprimis itaque iubemus, ut omnia quae Atalaricus vel Amalasuinta regia mater eius vel etiam Theodatus Romanis vel senatu poscente concesserunt, inviolabiliter conserventur. Sed et ea quae a nobis vel a piae memoriae Theodora Augusta quondam coniuge nostra conlata sunt, volumus illibata servari, nulla cuicumque danda licentia contra ea venire, quae a praedictis personis pro quibuscumque rebus vel titulis data vel concessa esse noscuntur; excepta videlicet donatione a Theodato in Maximum pro rebus habita Marciani, ex quibus dimidiam portionem Liberio viro gloriosissimo dedisse meminimus, reliqua dimidia Maximo viro magnifico relicta; quas apud utrumque firmiter manere censemus.
 
 古きローマの尊敬すべき［主教］ウィギリウスの請願により、朕らは、西方の地域に住むことが知られるすべての者の利益に関わるいくつかの事項を定めるべきであると考えた。それゆえまず第一に朕らは、アタラリクス、その母たる王妃アマラスンタ、あるいはテオダトゥスがローマ人に、あるいは元老院の求めにより認めたことはすべて、侵されることなく保持されるよう命じる。また朕らにより、あるいは敬虔なる記憶のテオドラ・アウグスタ、かつての朕らの妻により授けられたことも、損なわれずに保持されることを朕らは欲し、前述の者らによっていかなる事物または名義のためであれ与えられ、または認められたことが知られるものに反して来る許可は、何人にも与えられない。ただし、マルキアヌスの財産についてテオダトゥスがマクシムスに対してなした贈与は除く。朕らはその半分を最も栄光ある者リベリウスに与え、残りの半分は高貴なる者マクシムスに残したことを記憶している。これらは両者のもとに確固として留まるものと朕らは考える。
 
@@ -667,7 +667,7 @@ II．また朕らは主教らにも許す。属州総督が怠慢で、国事詔
 <small>Nemini noceat in captivitate degentium amissio instrumentorum.</small>
 
 
-> Licet enim generali lege prospectum est, ne instrumentorum amissio dominis, pro quibus instrumenta conscripta sunt, quodcumque praeiudicium rerum possit inferre, tamen specialiter etiam per illa loca hoc renovare censuimus, cum sciamus per diversas calamitates et hostiles pervasiones tam in ipsa civitate Romana quam in aliis locis hominibus instrumenta perisse. Ne quam igitur ex hoc quicumque patiantur calumniam aut aliquod sustineant detrimentum, sancimus ut instrumentorum quidem amissionem vel corruptionem nullum praeiudicium pro domino vel possessione <vel> pro credito domnis rerum vel possessoribus aut creditoribus, pro quibus instrumenta conscripta fuissent, inferre.
+> Licet enim generali lege prospectum est, ne instrumentorum amissio dominis, pro quibus instrumenta conscripta sunt, quodcumque praeiudicium rerum possit inferre, tamen specialiter etiam per illa loca hoc renovare censuimus, cum sciamus per diversas calamitates et hostiles pervasiones tam in ipsa civitate Romana quam in aliis locis hominibus instrumenta perisse. Ne quam igitur ex hoc quicumque patiantur calumniam aut aliquod sustineant detrimentum, sancimus ut instrumentorum quidem amissionem vel corruptionem nullum praeiudicium pro domino vel possessione \<vel> pro credito domnis rerum vel possessoribus aut creditoribus, pro quibus instrumenta conscripta fuissent, inferre.
 
 すなわち、証書の喪失が、証書が作成された対象である所有者らに、物について何らの不利益ももたらしえないことは一般法律によって配慮されているが、それでも朕らはかの地においても特にこれを更新すべきであると考えた。様々な災厄と敵の侵入によって、ローマの都自体においても他の場所においても、人々の証書が失われたことを朕らは知っているからである。それゆえ、誰もこれによって何らの不当な訴えを被り、あるいは何らかの損害を受けることのないよう、朕らは次のように定める。証書の喪失または毀損は、証書が作成された対象である物の所有者、占有者、または債権者に対し、所有権、占有［または］債権について何らの不利益ももたらさない。
 
@@ -687,7 +687,7 @@ II．また朕らは主教らにも許す。属州総督が怠慢で、国事詔
 第4頁。
 
 
-> Sed et si quis res absentis vel etiam capti, forsitan greges, per suam aut cuiuslibet auctoritatem invasit vel petendo eas tenuit, reverso eo vel liberato sine ulla dilatione iubemus restitui ipsi vel etiam heredibus eius. Et si forte ille fatale munus subiit, etiam heredibus eius restituatur, <ut> legum auctoritas suggerit.
+> Sed et si quis res absentis vel etiam capti, forsitan greges, per suam aut cuiuslibet auctoritatem invasit vel petendo eas tenuit, reverso eo vel liberato sine ulla dilatione iubemus restitui ipsi vel etiam heredibus eius. Et si forte ille fatale munus subiit, etiam heredibus eius restituatur, \<ut> legum auctoritas suggerit.
 
 またもし誰かが、不在者あるいは捕虜となった者の物、たとえば家畜の群れを、自らのまたは誰かの権威によって侵奪し、あるいはそれを請求して保持したときは、その者が帰還し、あるいは解放されたときは、遅滞なく本人に、あるいはその相続人にも返還されるよう朕らは命じる。そしてもしその者が死の定めを受けたときは、法律の権威が示すとおり、その相続人にも返還されるものとする。
 
@@ -749,10 +749,10 @@ II．また朕らは主教らにも許す。属州総督が怠慢で、国事詔
 
 ### 証書が無効として取り消されてはならないこと
 
-<small>Ut instrumenta inrita <non> revocentur.</small>
+<small>Ut instrumenta inrita \<non> revocentur.</small>
 
 
-> <Cum autem> cognovimus, dum hostilis ferocitas Romanam civitatem vel alias obsideret, diversos contractus esse factos inter Romanos qui obsidebantur vel etiam instrumenta conscripta, in praesenti vero quosdam praedictos contractus rescindere vel etiam instrumenta irrita revocare, sancimus, etsi postea per hostilem incursionem huiusmodi documenta perierunt, nullam esse licentiam quae facta sunt infirmandi, sed omnes contractus obsidionis tempore factos in sua firmitate durare, instrumentis etiam competentem vim habituris et nullo per eorum amissionem dominis praeiudicio generando. Quod enim rite perfectum est, per fortuitos belli casus subverti subtilitatis non patitur ratio.
+> \<Cum autem> cognovimus, dum hostilis ferocitas Romanam civitatem vel alias obsideret, diversos contractus esse factos inter Romanos qui obsidebantur vel etiam instrumenta conscripta, in praesenti vero quosdam praedictos contractus rescindere vel etiam instrumenta irrita revocare, sancimus, etsi postea per hostilem incursionem huiusmodi documenta perierunt, nullam esse licentiam quae facta sunt infirmandi, sed omnes contractus obsidionis tempore factos in sua firmitate durare, instrumentis etiam competentem vim habituris et nullo per eorum amissionem dominis praeiudicio generando. Quod enim rite perfectum est, per fortuitos belli casus subverti subtilitatis non patitur ratio.
 
 ［さらに］朕らは、敵の凶暴さがローマの都その他を包囲していた間に、包囲されていたローマ人の間で様々な契約がなされ、あるいは証書が作成されたが、現在ある者らが前述の契約を取り消し、あるいは証書を無効として取り消そうとしていることを知ったので、次のように定める。たとえその後、敵の侵入によってそのような文書が失われたとしても、なされたことを無効にする許可は一切なく、包囲の時期になされたすべての契約はその効力のうちに存続し、証書も適切な効力を有し、その喪失によって所有者らに何らの不利益も生じない。適法に完成されたことが偶然の戦禍によって覆されることを、精緻なる理は許さないからである。
 
@@ -832,7 +832,7 @@ II．また朕らは主教らにも許す。属州総督が怠慢で、国事詔
 <small>Ut leges imperatorum per provincias ipsorum dilatentur.</small>
 
 
-> Iura insuper vel leges codicibus nostris insertas, quas iam sub edictali programmate in Italiam dudum misimus, obtinere sancimus. Sed et eas, quae postea promulgavimus constitutiones, iubemus sub edictali propositione vulgari, <et> ex eo tempore, quo sub edictali programmate vulgatae fuerint, etiam per partes Italiae obtinere, ut una deo volente facta, republica legum etiam nostrarum ubique prolatetur auctoritas.
+> Iura insuper vel leges codicibus nostris insertas, quas iam sub edictali programmate in Italiam dudum misimus, obtinere sancimus. Sed et eas, quae postea promulgavimus constitutiones, iubemus sub edictali propositione vulgari, \<et> ex eo tempore, quo sub edictali programmate vulgatae fuerint, etiam per partes Italiae obtinere, ut una deo volente facta, republica legum etiam nostrarum ubique prolatetur auctoritas.
 
 さらに朕らは、朕らの法典に挿入された法（iura）と法律（leges）、すなわちかつて告示の掲示によってすでにイタリアに送付したものが効力を有することを定める。また朕らがその後公布した勅法も、告示の掲示によって公にされるよう命じ、告示の掲示によって公にされた時からイタリアの地域においても効力を有するものとする。それは、神の意志によって国家が一つとなったように、朕らの法律の権威もまた至るところに広められるためである。
 
@@ -987,7 +987,7 @@ II．また朕らは主教らにも許す。属州総督が怠慢で、国事詔
 <small>Ne per comparationes specierum collatores graventur.</small>
 
 
-> Ne vero per coemptiones etiam quodcumque collatores detrimentum sustinere inveniantur, sancimus per unamquamque provinciam illarum fieri specierum coemptionem, quae per eandem provinciam abundare noscuntur; neque enim eius, quod ibi non abunde nascitur, coemptionem fieri patimur; pretiis videlicet pro specierum venalitate, quae tunc temporis in foro rerum venalium obtinere noscuntur, statuendis, ipsis tamen pretiis specierum unicuique collatorum in tributorum imputandis exactionem. Commerciis videlicet navium nullo modo prohibendis, ut et noster felicissimus exercitus possit nutriri et collatores aurarias functiones ex abundantium specierum commercio infundere valeant; distributione coemptionis pro arbitrio tam locorum antistitis quam primatum uniuscuiusque <regionis> celebranda, ne collatores ex officiorum avaritia per quemcumque modum opprimi videantur.
+> Ne vero per coemptiones etiam quodcumque collatores detrimentum sustinere inveniantur, sancimus per unamquamque provinciam illarum fieri specierum coemptionem, quae per eandem provinciam abundare noscuntur; neque enim eius, quod ibi non abunde nascitur, coemptionem fieri patimur; pretiis videlicet pro specierum venalitate, quae tunc temporis in foro rerum venalium obtinere noscuntur, statuendis, ipsis tamen pretiis specierum unicuique collatorum in tributorum imputandis exactionem. Commerciis videlicet navium nullo modo prohibendis, ut et noster felicissimus exercitus possit nutriri et collatores aurarias functiones ex abundantium specierum commercio infundere valeant; distributione coemptionis pro arbitrio tam locorum antistitis quam primatum uniuscuiusque \<regionis> celebranda, ne collatores ex officiorum avaritia per quemcumque modum opprimi videantur.
 
 また強制買上げ（coemptio）によっても納税者がいかなる損害を被ることのないよう、朕らは次のように定める。各属州においては、その属州に豊富にあることが知られる現物の買上げのみを行うものとする。すなわち、そこに豊富に産しないものの買上げが行われることを朕らは許さない。代価は、その時に市場において現物の売値として通用していることが知られる価格に従って定められ、その代価は各納税者について租税の徴収に算入される。船舶による交易は決して禁じられてはならない。それは朕らの最も幸いなる軍隊が養われ、また納税者が豊富な現物の交易によって金納の税を納入できるためである。買上げの割当ては、各［地域の］主教と有力者の判断によって行われ、納税者が官房の貪欲によっていかなる方法でも圧迫されることのないようにするためである。
 
@@ -1211,14 +1211,14 @@ II．また朕らは主教らにも許す。属州総督が怠慢で、国事詔
 （シェル＝クロル版のラテン語本文に基づく）。
 
 
-> ~ Text submitted by Dr. Ingo Maier ~ In nomine domini nostri Iesu Christi Imperator Caesar Flavius Iustinianus Alamannicus Gothicus Francicus Germanicus <Anticus Alanicus> Uuandalicus Africanus pius felix inclytus victor ac triumphator <semper> Augustus Narsi Panfronio et senatui.
+> ~ Text submitted by Dr. Ingo Maier ~ In nomine domini nostri Iesu Christi Imperator Caesar Flavius Iustinianus Alamannicus Gothicus Francicus Germanicus \<Anticus Alanicus> Uuandalicus Africanus pius felix inclytus victor ac triumphator \<semper> Augustus Narsi Panfronio et senatui.
 
 〔テキスト提供：インゴ・マイアー博士〕
 
 朕らの主イエス・キリストの名において。アラマンニクス、ゴティクス、フランキクス、ゲルマニクス、［アンティクス、アラニクス］、ヴァンダリクス、アフリカヌス、敬虔にして幸いなる、名高き勝利者にして凱旋者、［永遠の］アウグストゥスたる皇帝カエサル・フラウィウス・ユスティニアヌスより、ナルセス、パンフロニウスおよび元老院へ。
 
 
-> Cum semper decursio barbarici temporis in novarum rerum ..... et veteribus legibus occasionem praebeat promulgandis, generalibus hominum difficultatibus communi remedio subvenire necesse est. Universae quidem Italiae nos oblatae preces generaliter commoverunt, feneraticiis pecuniis reddendis aliquod tam annonae postulantes remedium, ne per communes calamitates et reditibus propriis fraudentur et debiti inpossibili solutioni succumbant. Talibus itaque precibus annuentes <per> praesentem legem sancimus, ut per universam Italiam atque Siciliam pro mutuis pecuniis, quae usque ad nuper factam incursionem Francorum datae noscuntur, post redditam perfectam pacem Italiae expleto quinquennio, tunc aut media pars creditae sortis creditoribus offeratur, aut medietatem suae substantiae, si hoc elegerit debitor, offerat creditori, usura videlicet a die crediti usque ad completum quinquennium <in> istis contractibus omni modo cessante. Si quae autem pignora pro debito data per clades Italiae perierunt, rei communem eventum tam debitor quam creditor sentiat, ut nec creditor pro mutuis pecuniis convenire nec debitor possit actiones exercere pigneraticias. Si vero pignora exstant, debitae etiam sortis pro integris pignoribus solutio celebretur. Quodsi pars pignorum salva inveniatur, pro rata portione sortis etiam pars creditorem sequatur. Si quis vero datorum pignorum magnitudinem occasione barbarici <temporis> lucri causa supprimere aut celare voluerit et hoc a debitore comprobari potuerit, amisso debito pignora reddere compellatur. Hi vero, qui necessitatem debiti facientem beneficia vel usuras in capite debiti redigunt, quod etiam bonis temporibus fieri leges minime patiuntur, per hanc sanctionem huiusmodi fraudentur augmento, ita videlicet, ut, quidquid etiam de usuris et beneficiis confert ......
+> Cum semper decursio barbarici temporis in novarum rerum ..... et veteribus legibus occasionem praebeat promulgandis, generalibus hominum difficultatibus communi remedio subvenire necesse est. Universae quidem Italiae nos oblatae preces generaliter commoverunt, feneraticiis pecuniis reddendis aliquod tam annonae postulantes remedium, ne per communes calamitates et reditibus propriis fraudentur et debiti inpossibili solutioni succumbant. Talibus itaque precibus annuentes \<per> praesentem legem sancimus, ut per universam Italiam atque Siciliam pro mutuis pecuniis, quae usque ad nuper factam incursionem Francorum datae noscuntur, post redditam perfectam pacem Italiae expleto quinquennio, tunc aut media pars creditae sortis creditoribus offeratur, aut medietatem suae substantiae, si hoc elegerit debitor, offerat creditori, usura videlicet a die crediti usque ad completum quinquennium \<in> istis contractibus omni modo cessante. Si quae autem pignora pro debito data per clades Italiae perierunt, rei communem eventum tam debitor quam creditor sentiat, ut nec creditor pro mutuis pecuniis convenire nec debitor possit actiones exercere pigneraticias. Si vero pignora exstant, debitae etiam sortis pro integris pignoribus solutio celebretur. Quodsi pars pignorum salva inveniatur, pro rata portione sortis etiam pars creditorem sequatur. Si quis vero datorum pignorum magnitudinem occasione barbarici \<temporis> lucri causa supprimere aut celare voluerit et hoc a debitore comprobari potuerit, amisso debito pignora reddere compellatur. Hi vero, qui necessitatem debiti facientem beneficia vel usuras in capite debiti redigunt, quod etiam bonis temporibus fieri leges minime patiuntur, per hanc sanctionem huiusmodi fraudentur augmento, ita videlicet, ut, quidquid etiam de usuris et beneficiis confert ......
 
 蛮族の時代の侵寇は常に新たな事態……を生じ、古い法律にも公布の機会を与えるのであるから、人々の一般的な困難には共通の救済をもって援助することが必要である。実にイタリア全土から朕らに差し出された請願が全般的に朕らを動かした。それは利息付きの金銭の返済について何らかの年次の救済を求め、共通の災厄によって自らの収入を奪われ、不可能な債務の弁済に屈することのないように、というものである。それゆえ朕らはこのような請願に応じ、現行の法律によって次のように定める。イタリア全土およびシキリアにおいて、最近なされたフランク人の侵入までに与えられたことが知られる消費貸借の金銭については、イタリアに完全な平和が回復された後、五年が満了したときに、貸し付けた元本の半分が債権者に提供されるか、あるいは債務者がこれを選ぶならば、自己の財産の半分を債権者に提供するものとする。その際、これらの契約においては貸付の日から五年の満了まで、利息はあらゆる方法で停止する。しかし債務のために与えられた質物がイタリアの災禍によって滅失した場合には、債務者も債権者もその事柄の共通の結果を負い、債権者は貸金のために訴えることができず、債務者は質訴権を行使することができない。しかし質物が現存するときは、質物が完全であるかぎり負っている元本の弁済も行われる。もし質物の一部が無事に見出されるなら、元本の割合に応じてその一部も債権者に帰する。しかしもし誰かが、蛮族の［時代］を機として、利得のために与えられた質物の大きさを隠匿または秘匿しようとし、それが債務者によって証明されうるときは、その者は債権を失い、質物を返還するよう強制される。また債務の窮状に乗じて謝礼（beneficia）または利息を債務の元本に組み入れる者――これは良き時代においてさえ法律が決して許さないことであるが――は、この裁可によってこのような増加分を奪われる。すなわち、利息と謝礼についてさえ支払ったものは何であれ……
 
@@ -1244,7 +1244,7 @@ II．また朕らは主教らにも許す。属州総督が怠慢で、国事詔
 アラマンニクス、ゴティクス、フランキクス、ゲルマニクス、アンティクス、アラニクス、ヴァンダリクス、アフリカヌス、敬虔にして幸いなる、名高き勝利者にして凱旋者、永遠のアウグストゥスたる皇帝フラウィウス・ユスティニアヌスより、アフリカ道長官ヨハネスへ。
 
 
-> Cognitum nobis est quod quidam in provincia Africana non adtendentes iussiones nostras, quae pro repetitione fecimus rusticorum, calumniam exercere non cessant, repetentes colonos vel rusticos vel filios eorum, qui ex propriis rebus ante adventum felicissimi exercitus exisse monstrantur; sed et clericos in officiis ecclesiasticis constitutos ex iure colonatus sollicitare non cessant. Scimus enim nos pro hac causa sacros apices promulgasse quibus definivimus, tempore ex quo deberent repetitiones fieri rusticorum sive rusticarum. Iubemus ergo magnitudinem tuam has calumnias repetitionis modis omnibus in Africanis regionibus amputare et nullum permittimus colonorum statum <tam> in viris quam in mulieribus vel filiis eorum sibimet vindicare nisi ex tempore, quo sicut diximus felicissimus noster exercitus Africanam provinciam auxiliante deo nostro imperio vindicavit; clericorum autem repetitiones quo a tempore nostris apicibus statuimus fieri iubemus nec ulterius dilatari; veternosas enim lites et contentiones non patimur protelari. Quoniam autem cognovimus viros eloquentissimos supradictas iussiones nostras generalibus legibus non praeferre, iubemus tam praeteritas iussiones quas pro hac causa promulgavimus quam hanc praesentem iussionem in Africanis regionibus legis vicem obtinere et nulla praescriptione legum generalium submoveri; sed edictis a tua magnitudine propositis innotescere, ut sciant omnes Africani populi, sub qua temporis cautela suas debeant pro repetitione colonorum vel colonarum sive clericorum exercere actiones, poena quinque librarum auri qui contra hanc iussionem venire temptaverint feriendis. Divinitas te servet per multos annos.
+> Cognitum nobis est quod quidam in provincia Africana non adtendentes iussiones nostras, quae pro repetitione fecimus rusticorum, calumniam exercere non cessant, repetentes colonos vel rusticos vel filios eorum, qui ex propriis rebus ante adventum felicissimi exercitus exisse monstrantur; sed et clericos in officiis ecclesiasticis constitutos ex iure colonatus sollicitare non cessant. Scimus enim nos pro hac causa sacros apices promulgasse quibus definivimus, tempore ex quo deberent repetitiones fieri rusticorum sive rusticarum. Iubemus ergo magnitudinem tuam has calumnias repetitionis modis omnibus in Africanis regionibus amputare et nullum permittimus colonorum statum \<tam> in viris quam in mulieribus vel filiis eorum sibimet vindicare nisi ex tempore, quo sicut diximus felicissimus noster exercitus Africanam provinciam auxiliante deo nostro imperio vindicavit; clericorum autem repetitiones quo a tempore nostris apicibus statuimus fieri iubemus nec ulterius dilatari; veternosas enim lites et contentiones non patimur protelari. Quoniam autem cognovimus viros eloquentissimos supradictas iussiones nostras generalibus legibus non praeferre, iubemus tam praeteritas iussiones quas pro hac causa promulgavimus quam hanc praesentem iussionem in Africanis regionibus legis vicem obtinere et nulla praescriptione legum generalium submoveri; sed edictis a tua magnitudine propositis innotescere, ut sciant omnes Africani populi, sub qua temporis cautela suas debeant pro repetitione colonorum vel colonarum sive clericorum exercere actiones, poena quinque librarum auri qui contra hanc iussionem venire temptaverint feriendis. Divinitas te servet per multos annos.
 
 朕らの知るところとなったのは、アフリカ属州のある者らが、農民の取り戻しについて朕らが発した命令に注意を払わず、最も幸いなる軍隊の到来以前に自らの土地を出たことが示されるコロヌスや農民、あるいはその子らを取り戻そうとして、不当な訴え（calumnia）を止めないということである。さらに彼らは、教会の職務に就いている聖職者をもコロヌス身分の権利に基づいて煩わせることを止めない。すなわち朕らは、この件のために神聖なる詔書を公布し、それによって、男女の農民の取り戻しが行われるべき時点を定めたことを知っている。それゆえ朕らは貴官の偉大さに、アフリカの地域におけるこのような取り戻しの不当な訴えをあらゆる方法で断ち切るよう命じる。そして朕らは、男性についても女性についても、またその子らについても、何人もコロヌスの身分を自らに主張することを許さない。ただし前述のとおり、朕らの最も幸いなる軍隊が、神の助けにより、アフリカ属州を朕らの帝国のために取り戻した時以後のものはこの限りでない。また聖職者の取り戻しは、朕らの詔書で定めた時点から行われるよう命じ、それ以上延ばしてはならない。朕らは古びた訴訟と争いが長引くことを許さないからである。また朕らは、最も雄弁なる者ら［弁護人］が前述の朕らの命令を一般法律に優先させないことを知ったので、この件のために朕らが公布した過去の命令も、この現在の命令も、アフリカの地域において法律の効力を有し、一般法律のいかなる時効によっても排除されないことを命じる。そして貴官の偉大さによって掲示される告示によって周知させよ。それはアフリカのすべての人民が、いかなる時の制限のもとに、コロヌスもしくは女性のコロヌス、または聖職者の取り戻しのための訴えを行使すべきかを知るためである。この命令に反して来ようと試みる者には、金5リブラの罰が科される。神性が貴官を多年にわたり守られんことを。
 

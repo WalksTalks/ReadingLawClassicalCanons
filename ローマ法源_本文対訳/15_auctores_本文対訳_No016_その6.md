@@ -983,7 +983,7 @@
 218.　【EXTREMO VENIENS（最果てから来つつ）】 すなわち「最初の〔天〕から」の意。さもなければ「veniens（来つつ）」ではなく「rediens（戻りつつ）」と言ったであろうから。
 
 
-> 220. <IOVE> DARDANA PUBES GAVDET AVO generis origine: nam avus non est Troianorum Iuppiter, sed Aeneae solius per Venerem.
+> 220. \<IOVE> DARDANA PUBES GAVDET AVO generis origine: nam avus non est Troianorum Iuppiter, sed Aeneae solius per Venerem.
 
 220.　【〈IOVE〉 DARDANA PUBES GAUDET AVO（〈ユッピテルを〉ダルダヌスの若者たちは祖として喜ぶ）】 血筋の起源について、の意。ユッピテルはトロイア人の祖父ではなく、ウェヌスを通じてアエネアス一人の〔祖父〕だからである。
 
@@ -2783,7 +2783,7 @@
 697.　【ET CIMINI CUM MONTE LACUM（そしてキミヌスの山とともに湖を）】 湖も山もこの名で呼ばれる。もちろん作り話は次のとおりである。あるときヘルクレスがヒスパニアから戻るときこれらの民のもとに来た。一人一人から勇気を示すよう挑まれたので、鍛錬に用いていた鉄の棒を打ち込んだと言われる。それが地に固定されて誰も取り除くことができなかったので、彼は請われてそれを引き抜いた。そこから膨大な量の水が続き、それがキミヌスの湖を作った。
 
 
-> LUCOSQUE CAPENOS hos dicit Cato Veientum <iuvenes> condidisse auxilio regis Propertii, qui eos Capenam cum adolevissent, miserat. unde et porta Capena, quae iuxta Camenas est, nomen accepit.
+> LUCOSQUE CAPENOS hos dicit Cato Veientum \<iuvenes> condidisse auxilio regis Propertii, qui eos Capenam cum adolevissent, miserat. unde et porta Capena, quae iuxta Camenas est, nomen accepit.
 
 【LUCOSQUE CAPENOS（そしてカペナの森を）】 カトーは、ウェイイの〈若者たち〉がプロペルティウス王の助けでこれを建てたと言う。王は彼らが成長したときカペナへ送ったのである。それゆえカメナエのそばにあるカペナ門も名を受けた。
 

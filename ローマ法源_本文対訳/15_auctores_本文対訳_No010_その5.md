@@ -30,12 +30,12 @@
 第1章　贅沢と情欲について
 
 
-> INITIUM. Blandum etiam malum luxuria, quam accusare aliquanto facilius est quam uitare, operi nostro inseratur, non quidem ut ullum honorem recipiat, sed ut se ipsa recognoscens ad paenitentiam inpelli possit. iungatur illi libido, quoniam ex isdem uitiorum principiis oritur, neque aut a reprehensione aut ab emendatione separentur, gemino mentis errore co<ne>xae.
+> INITIUM. Blandum etiam malum luxuria, quam accusare aliquanto facilius est quam uitare, operi nostro inseratur, non quidem ut ullum honorem recipiat, sed ut se ipsa recognoscens ad paenitentiam inpelli possit. iungatur illi libido, quoniam ex isdem uitiorum principiis oritur, neque aut a reprehensione aut ab emendatione separentur, gemino mentis errore co\<ne>xae.
 
 【はじめに】甘い顔をした悪である贅沢も、われわれの著作に差し入れよう。贅沢は避けるよりも非難するほうがかなり容易であるが、それに何らかの栄誉を与えるためではなく、自らを省みて悔恨へと駆り立てられうるようにするためである。これに情欲を結びつけよう。それは悪徳の同じ源から生じるからであり、心の双子の過ちによって結ばれたこの二つを、非難においても矯正においても切り離さないことにしよう。
 
 
-> EXEMPLUM 1. C. Sergius Orata pensilia balinea primus facere instituit. quae inpensa <a> leuibus initiis coepta ad suspensa caldae aquae tantum non aequora penetrauit. idem, uidelicet ne gulam Neptuni arbitrio subiectam haberet, peculiaria sibi maria excogitauit, aestuariis intercipiendo fluctus pisciumque diuersos greges separatim molibus includendo, ut nulla tam saeua tempestas inciderit, qua non Oratae mensae uarietate ferculorum abundarent. aedificiis etiam spatiosis et excelsis deserta ad id tempus ora Lucrini lacus pressit, quo recentiore usu conchyliorum frueretur: ubi <dum> se publicae aquae cupidius inmergit, cum Considio publicano iudicium nanctus est. in quo L. Crassus aduersus illum causam agens errare amicum suum Considium dixit, quod putaret Oratam remotum a lacu cariturum ostreis: namque ea, si inde petere non licuisset, in tegulis reperturum.
+> EXEMPLUM 1. C. Sergius Orata pensilia balinea primus facere instituit. quae inpensa \<a> leuibus initiis coepta ad suspensa caldae aquae tantum non aequora penetrauit. idem, uidelicet ne gulam Neptuni arbitrio subiectam haberet, peculiaria sibi maria excogitauit, aestuariis intercipiendo fluctus pisciumque diuersos greges separatim molibus includendo, ut nulla tam saeua tempestas inciderit, qua non Oratae mensae uarietate ferculorum abundarent. aedificiis etiam spatiosis et excelsis deserta ad id tempus ora Lucrini lacus pressit, quo recentiore usu conchyliorum frueretur: ubi \<dum> se publicae aquae cupidius inmergit, cum Considio publicano iudicium nanctus est. in quo L. Crassus aduersus illum causam agens errare amicum suum Considium dixit, quod putaret Oratam remotum a lacu cariturum ostreis: namque ea, si inde petere non licuisset, in tegulis reperturum.
 
 【例1】ガイウス・セルギウス・オラタは、床下に空洞を設けた浴場を初めて造り始めた。わずかな始まりから起こったその出費は、宙に浮いた温水のほとんど海と言うべきものにまで及んだ。同じ人は、自らの食道楽をネプトゥヌスの裁量に委ねることのないよう、自分専用の海を考え出した。入江によって波をせき止め、様々な魚の群れを別々に堤で囲い込んで、どれほど激しい嵐が起きようとも、オラタの食卓が料理の多様さに溢れないことはないようにしたのである。またその時まで人けのなかったルクリヌス湖の岸辺を、広く高い建物で圧した。貝類をより新鮮なうちに味わうためである。そこで公の水域にあまりに貪欲に身を沈めているうちに、彼は徴税請負人コンシディウスと訴訟になった。その訴訟でオラタに対抗して弁じたルキウス・クラッススは、友人コンシディウスは、オラタを湖から遠ざければ牡蠣を失うと考えているが、それは誤りであると言った。オラタはそこから得ることが許されなければ、屋根瓦の上にそれを見つけるであろうから、と。
 
@@ -50,7 +50,7 @@
 【例3】さてわが都に、より放縦な生活への自信を与えたのは、第二次ポエニ戦争の終結とマケドニア王ピリッポスの敗北であった。その頃、既婚婦人たちは、オッピウス法の廃止に拒否権を行使しようとしていたブルトゥス家の人々の家をあえて包囲した。女たちがその法の撤廃を望んだのは、それが色とりどりの衣服を用いることも、半ウンキアより多くの金を持つことも、供犠のため以外に都から一マイル以内で二頭立ての車に乗ることも許さなかったからである。そして彼女たちは、二十年間続けて守られてきたその法が廃止されることに成功した。その時代の男たちは、異例の集まりの執拗な熱意がどのような装いを目指していたのか、法に打ち勝った大胆さがどこまで溢れ出ていくのかを見通さなかったのである。もし女の心の装備を見通すことができていたならば――それには日々何かしらより贅沢な新しいものが加えられていった――、押し寄せる贅沢にその入口で立ちはだかったであろう。しかし、心の弱さと、より重い仕事に就くことを拒まれていることとが、あらゆる熱意を自らのより念入りな装いに注ぐよう促している女たちについて、私がこれ以上何を言おうか。かつての時代の、名においても心においても卓越した男たちが、古の節制の知らなかったこの脇道に滑り落ちたのを見るのだから。そのことは彼ら自身の口論から明らかになるであろう。
 
 
-> EXEMPLUM 4. Cn. Domitius L. Crasso collegae suo altercatione orta obiecit, quod columnas Hymettias in porticu domus haberet. quem continuo Crassus quanti ipse domum suam aestimaret interrogauit, atque ut respondit 'sexagies sestertio', 'qu<ant>o ergo eam' inquit, 'minoris fore existimas, si decem arbusculas inde succidero?' 'ipso tricies sestertio' Domitius. tunc Crassus: 'uter igitur luxuriosior est, egone, qui decem columnas centum milibus nummum emi, an tu, qui decem arbuscularum umbram tricies sestertii summa conpensas?' sermonem oblitum Pyrri, inmemorem Hannibalis iamque transmarinorum stipendiorum abundantia oscitantem! et quanto tamen insequentium saeculorum aedificiis et nemoribus angustiorem + quam introduxerunt atque inchoatam a se lautitiam posteris relinquere quam a maioribus acceptam continentiam retinere maluerunt.
+> EXEMPLUM 4. Cn. Domitius L. Crasso collegae suo altercatione orta obiecit, quod columnas Hymettias in porticu domus haberet. quem continuo Crassus quanti ipse domum suam aestimaret interrogauit, atque ut respondit 'sexagies sestertio', 'qu\<ant>o ergo eam' inquit, 'minoris fore existimas, si decem arbusculas inde succidero?' 'ipso tricies sestertio' Domitius. tunc Crassus: 'uter igitur luxuriosior est, egone, qui decem columnas centum milibus nummum emi, an tu, qui decem arbuscularum umbram tricies sestertii summa conpensas?' sermonem oblitum Pyrri, inmemorem Hannibalis iamque transmarinorum stipendiorum abundantia oscitantem! et quanto tamen insequentium saeculorum aedificiis et nemoribus angustiorem + quam introduxerunt atque inchoatam a se lautitiam posteris relinquere quam a maioribus acceptam continentiam retinere maluerunt.
 
 【例4】グナエウス・ドミティウスは、同僚ルキウス・クラッススとの言い争いが起こったとき、彼が自宅の柱廊にヒュメットス産の大理石の円柱を持っていることを責めた。クラッススはすぐに、ドミティウス自身は自分の家をいくらと評価するかと尋ねた。ドミティウスが「六百万セステルティウス」と答えると、クラッススは言った。「それでは、私がそこから十本の小さな木を切り倒したら、その家はどれだけ安くなると思うか」。ドミティウスは「ちょうど三百万セステルティウスだ」。そこでクラッススは言った。「では、どちらがより贅沢か。十本の円柱を十万セステルティウスで買った私か、それとも十本の小さな木の陰を三百万セステルティウスの額で埋め合わせるあなたか」。ピュロスを忘れ、ハンニバルを忘れ、すでに海外の兵役の豊かさにあくびをしている会話よ。それでも、のちの時代の建物と林に比べれば、なんと慎ましいことか。〔†〕彼らは祖先から受け継いだ節制を保つよりも、自らが始めた贅沢を子孫に残すほうを選んだのである。
 
@@ -80,7 +80,7 @@
 【例9】しかし、とりわけカティリナの情欲は罪深いものであった。彼はアウレリア・オレスティッラへの狂った愛にとらわれ、二人が結婚によって結ばれるのに一つの障害があると見ると、自分のただ一人の、すでに成年に達していた息子を毒殺し、ただちにその火葬の薪から婚礼の松明に火を灯し、新しい妻に自らの子のない境遇を贈り物の代わりとして与えた。その後、父としてふるまったのと同じ心で市民としてふるまい、息子の霊と、邪悪にも攻撃しようとした祖国とに、等しく罰を支払ったのである。
 
 
-> EXEMPLUM EXTERNUM 1. At Campana luxuria perquam utilis nostrae ciuitati fuit: inuictum enim armis Hannibalem inlecebris suis conplexa uincendum Romano militi tradidit. illa uigilantissimum ducem, illa exercitum acerrimum dapibus largis, abundanti uino, unguentorum fragrantia, ueneris usu lasciuiore ad somnum et delicias euocauit. ac tum demum fracta et contusa Punica feritas est, cum Seplasia ei <et> Albana castra esse coeperunt. quid iis ergo uitiis foedius, quid etiam damnosius, quibus uirtus atteritur, uictoriae relanguescunt, sopita gloria in infamiam conuertitur animique pariter et corporis uires expugnantur, adeo ut nescias ab hostibusne <an> ab illis capi perniciosius habendum sit?
+> EXEMPLUM EXTERNUM 1. At Campana luxuria perquam utilis nostrae ciuitati fuit: inuictum enim armis Hannibalem inlecebris suis conplexa uincendum Romano militi tradidit. illa uigilantissimum ducem, illa exercitum acerrimum dapibus largis, abundanti uino, unguentorum fragrantia, ueneris usu lasciuiore ad somnum et delicias euocauit. ac tum demum fracta et contusa Punica feritas est, cum Seplasia ei \<et> Albana castra esse coeperunt. quid iis ergo uitiis foedius, quid etiam damnosius, quibus uirtus atteritur, uictoriae relanguescunt, sopita gloria in infamiam conuertitur animique pariter et corporis uires expugnantur, adeo ut nescias ab hostibusne \<an> ab illis capi perniciosius habendum sit?
 
 【外国の例1】しかしカンパニアの贅沢は、わが国にとってきわめて有益であった。それは武器によっては無敵であったハンニバルを、その誘惑で抱きしめて、ローマの兵士に打ち負かされるよう引き渡したのである。それは最も油断のない将軍を、最も激しい軍を、豊かな料理、溢れる葡萄酒、香油の芳香、より淫らな性愛によって、眠りと享楽へと誘い出した。そしてカルタゴの獰猛さは、セプラシアとアルバナとがその陣営となり始めたとき、ついに打ち砕かれ打ちのめされたのである。それゆえ、武勇がすり減らされ、勝利が萎え、眠らされた栄光が汚名へと変わり、心の力と身体の力とが等しく攻め落とされる、これらの悪徳ほど醜いもの、また損害の大きいものがあろうか。敵に捕らえられるのと、これらに捕らえられるのと、どちらをより破滅的と見なすべきかわからないほどである。
 
@@ -95,7 +95,7 @@
 【外国の例3】さて、クセルクセスは王の富の並外れた誇示によって贅沢を喜ぶあまり、新しい種類の快楽を見つけた者に布告によって褒賞を約束するほどであったが、過度の享楽にとらわれているあいだに、最も大きな支配のなんと大きな没落へと至ったことか。
 
 
-> EXEMPLUM EXTERNUM 4. Antiochus quoque Syriae rex nihilo cont<in>entioris exempli. cuius caecam et amentem luxuriam exercitus imitatus magna ex parte aureos clauos crepidis subiectos habuit argenteaque uasa ad usum culinae conparauit et tabernacula textilibus sigillis adornata statuit, auaro potius hosti praeda optabilis quam ulla ad uincendum strenuo mora.
+> EXEMPLUM EXTERNUM 4. Antiochus quoque Syriae rex nihilo cont\<in>entioris exempli. cuius caecam et amentem luxuriam exercitus imitatus magna ex parte aureos clauos crepidis subiectos habuit argenteaque uasa ad usum culinae conparauit et tabernacula textilibus sigillis adornata statuit, auaro potius hosti praeda optabilis quam ulla ad uincendum strenuo mora.
 
 【外国の例4】シリア王アンティオコスもまた、これに少しも劣らない手本である。彼の盲目で狂気じみた贅沢を見倣った軍は、その大部分がサンダルの裏に金の鋲を打ち、台所用に銀の器を揃え、織物の小像で飾った天幕を立てた。勇猛な者にとって勝利を遅らせるいかなる障害であるよりも、むしろ貪欲な敵にとって望ましい獲物であった。
 
@@ -120,7 +120,7 @@
 第2章　残酷さについて
 
 
-> INITIUM. Haec societas uitiorum lasciui uultus et nouae cupiditati inhaerentium oculorum ac delicato cultu affluentis perque uarios inlecebrarum motus uolitantis animi: crudelitatis uero horridus habitus, truculenta species, uiolenti spiritus, uox terribilis, omnia minis et cruentis imperiis referta. cui silentium donare crementum est adicere: <et>enim quem modum sibi ipsa statuet, si ne suggillationis quidem frenis fuerit reuocata? ad summam, cum penes illam sit timeri, penes nos sit odisse.
+> INITIUM. Haec societas uitiorum lasciui uultus et nouae cupiditati inhaerentium oculorum ac delicato cultu affluentis perque uarios inlecebrarum motus uolitantis animi: crudelitatis uero horridus habitus, truculenta species, uiolenti spiritus, uox terribilis, omnia minis et cruentis imperiis referta. cui silentium donare crementum est adicere: \<et>enim quem modum sibi ipsa statuet, si ne suggillationis quidem frenis fuerit reuocata? ad summam, cum penes illam sit timeri, penes nos sit odisse.
 
 【はじめに】以上は、淫らな顔つき、新しい欲望に吸いつく目、享楽的な装いに溢れ、様々な誘惑の動きの間を飛び回る心の、悪徳の結びつきであった。しかし残酷さの姿は恐ろしく、その容貌は猛々しく、その気性は荒々しく、その声は恐ろしく、すべてが威嚇と血なまぐさい命令に満ちている。これに沈黙を与えることは、その増大を助けることである。もし非難の手綱によってさえ引き戻されないならば、残酷さは自らにどのような限度を定めるであろうか。要するに、恐れられることが残酷さの手中にあるならば、憎むことはわれわれの手中にあるのである。
 
@@ -130,7 +130,7 @@
 【例1】ルキウス・スッラは、誰も十分にふさわしく称賛することも非難することもできない人である。勝利を求めるときにはローマ国民にスキピオを、勝利を行使するときにはハンニバルを示したからである。彼は高貴な身分の権威を見事に守りながら、残酷にも都全体とイタリアのあらゆる地域を市民の血の川で溢れさせた。彼は、自らの信義に従って降った敵方の四個軍団を、マルスの野にあった公の館で、欺瞞的な右手の憐れみを空しく乞う中、斬殺するよう命じた。その嘆きの叫びを震える都の耳が聞き、剣で切り裂かれた身体を、かくも重い荷に耐えかねたティベリス川が、血に染まった水で運ぶことを強いられた。プブリウス・ケテグスを通じて助命の望みを与えられて自治市の城壁の外へ呼び出された五千人のプラエネステ人を、彼らが武器を捨てて地面に身を伏せていたのに、殺してただちに野に撒き散らすよう手配した。忌まわしい公敵宣告の布告によって喉を切られた四千七百人を、公の記録に記した。かくも輝かしい事柄の記憶が洗い流されることのないようにというわけである。そして武器をもって自分と意見を異にした者たちに荒れ狂うだけでは満足せず、穏やかな心の市民たちでさえ、財産の大きさのゆえに名告げ奴隷を通じて探し出し、公敵宣告者の数に加えた。また男たちの殺戮では満足しなかったかのように、女たちに対しても剣を抜いた。次のこともまた飽くことのない獰猛さの証である。彼は、哀れな者たちの切り落とされた首を、ほとんどまだ顔つきと息を保っているうちに、自分の目の前に持って来させることを望んだ。口でそれを食らうことは罪であったので、目でそれを貪るためである。さらに法務官マルクス・マリウスに対しては、なんと残酷にふるまったことか。彼を民衆の目の前でルタティウス氏の墓まで引きずって行き、哀れな目をえぐり出し、身体の部分を一つ一つ砕くまで、命を奪わなかったのである。私は本当らしくないことを語っているように思われるほどである。しかし彼はさらに、マルクス・プラエトリウスが、その処刑を見て気を失って倒れたという理由で、ただちにその場で彼を殺した。憐れみに対する新しい処罰者である。彼のもとでは、罪を嫌な気持ちで眺めることが、罪を犯すことであった。だが少なくとも死者の霊は容赦したか。決してそうではない。のちに敵となったとはいえ、かつてはその財務官であったガイウス・マリウスの遺灰を掘り出して、アニオ川の流れに撒き散らしたのである。見よ、このような行いによって、彼は幸運という名を自らのものと主張すべきだと考えたのである。
 
 
-> EXEMPLUM 2. Cuius tamen crudelitatis C. Marius inuidiam leuat: nam et ille nimia cupiditate persequendi inimicos iram suam nefarie destrinxit, C. Caesaris consularis et censorii nobilissimum corpus ignobili saeuitia trucidando, et quidem apud seditiosissimi et abiectissimi hominis bustum: id enim malorum miserrimae tunc rei publicae deerat, ut Vario Caesar piaculo caderet. paene tanti uictoriae eius non fuerunt, quarum oblitus plus criminis domi quam laudis in militia meruit. idem caput M. Antoni abscisum laetis manibus inter epulas per summam animi ac uerborum insolentiam aliquamdiu tenuit clarissimique et ciuis et oratoris sanguine contaminari mensae sacra passus <est> atque etiam P. Annium, qui id attulerat, in sinum suum recentis caedis uestigiis aspersum recepit.
+> EXEMPLUM 2. Cuius tamen crudelitatis C. Marius inuidiam leuat: nam et ille nimia cupiditate persequendi inimicos iram suam nefarie destrinxit, C. Caesaris consularis et censorii nobilissimum corpus ignobili saeuitia trucidando, et quidem apud seditiosissimi et abiectissimi hominis bustum: id enim malorum miserrimae tunc rei publicae deerat, ut Vario Caesar piaculo caderet. paene tanti uictoriae eius non fuerunt, quarum oblitus plus criminis domi quam laudis in militia meruit. idem caput M. Antoni abscisum laetis manibus inter epulas per summam animi ac uerborum insolentiam aliquamdiu tenuit clarissimique et ciuis et oratoris sanguine contaminari mensae sacra passus \<est> atque etiam P. Annium, qui id attulerat, in sinum suum recentis caedis uestigiis aspersum recepit.
 
 【例2】しかしガイウス・マリウスは、スッラの残酷さへの非難を和らげる。彼もまた、敵を追及する過度の欲望によって怒りの剣を邪悪にも抜き、執政官経験者で監察官経験者であったガイウス・カエサルの最も高貴な身体を、卑しい残忍さによって斬殺した。しかも最も騒乱好きで最も卑しい男の墓のそばで。最も悲惨であった当時の国家にとって、カエサルがウァリウスへの償いの生贄として倒れることが、禍の中でまだ欠けていたのである。彼の勝利はほとんどこれほどの値打ちもなかった。それを忘れた彼は、戦場で得た称賛よりも多くの罪を都で得たのである。同じ人は、切り落とされたマルクス・アントニウスの首を、宴の最中に、心と言葉の最大の傲慢さをもって、喜ぶ手でしばらくのあいだ持ち続け、最も名高い市民であり弁論家であった人の血によって食卓の聖なるものが汚されるのを許し、さらにそれを持って来たプブリウス・アンニウスを、殺したばかりの血の跡を浴びたまま懐に抱き入れたのである。
 
@@ -140,17 +140,17 @@
 【例3】ダマシップスには損なうべき称賛が何もなかった。それゆえ彼の記憶は、より遠慮のない非難によって打たれる。彼の命令によって、国家の第一人者たちの首が生贄の頭と混ぜ合わされ、カルボ・アルウィナの首のない身体が十字架にかけられて運ばれた。最も恥ずべき人間の法務官職がそれほど大きな力を持ったか、あるいは国家の威厳がそれほど何の力も持たなかったのである。
 
 
-> EXEMPLUM 4. Munatius etiam Flaccus, Pompeiani nominis acrior quam probabilior defensor, cum ab imperatore Caesare in Hispania inclusus moenibus Ateguensium obsideretur, efferatam crudelitatem suam truculentissimo genere uaesaniae exercuit: omnes enim eius oppidi ciues, quos studiosiores Caesaris senserat, iugulatos muris praecipitauit. feminas quoque citatis nominibus uirorum, qui in contrariis castris erant, ut caedes coniugum suarum cernerent, maternis<que> gremiis superpositos liberos trucidauit. infantes alios in conspectu parentum humo infligi, alios superiactatos pilis excipi iussit. quae auditu etiam intolerabilia Romano iussu Lusitanis manibus administrata sunt, cuius gentis praesidio Flaccus uallatus diuinis opibus uaecordi pertinacia resistebat.
+> EXEMPLUM 4. Munatius etiam Flaccus, Pompeiani nominis acrior quam probabilior defensor, cum ab imperatore Caesare in Hispania inclusus moenibus Ateguensium obsideretur, efferatam crudelitatem suam truculentissimo genere uaesaniae exercuit: omnes enim eius oppidi ciues, quos studiosiores Caesaris senserat, iugulatos muris praecipitauit. feminas quoque citatis nominibus uirorum, qui in contrariis castris erant, ut caedes coniugum suarum cernerent, maternis\<que> gremiis superpositos liberos trucidauit. infantes alios in conspectu parentum humo infligi, alios superiactatos pilis excipi iussit. quae auditu etiam intolerabilia Romano iussu Lusitanis manibus administrata sunt, cuius gentis praesidio Flaccus uallatus diuinis opibus uaecordi pertinacia resistebat.
 
 【例4】またムナティウス・フラックスは、ポンペイウスの名の擁護者として、是とされるよりもむしろ激烈であったが、ヒスパニアでアテグアの城壁に閉じ込められて将軍カエサルに包囲されたとき、野蛮になった残酷さを最も残忍な種類の狂気によって振るった。すなわち、その町の市民のうちカエサルに好意的であると感じた者をすべて、喉を切って城壁から投げ落とした。また女たちを、敵陣にいる夫たちの名を呼んで、妻たちが殺されるのを夫たちに見せつけ、母親の膝の上に置いた子どもたちを殺した。幼子たちを、ある者は親の目の前で地面に叩きつけ、ある者は放り上げて投げ槍で受け止めるよう命じた。聞くだけでも耐えがたいこれらのことが、ローマ人の命令によってルシタニア人の手で行われた。フラックスはこの民族の守備兵に囲まれて、狂った頑固さで神のごとき力に抵抗していたのである。
 
 
-> EXEMPLUM EXTERNUM 1. Transgrediemur nunc ad illa, quibus ut par dolor, ita nullus nostrae ciuitatis rubor inest. Karthaginienses Atilium Regulum palpebris resectis machinae, in qua undique praeacuti stimuli eminebant, inclusum uigilantia pariter et continuo tractu doloris necauerunt, tormenti genus haud dignum passo, auctoribus dignissimum. eadem usi crudelitate milites nostros quo<dam> mar<i>ti<mo> certamine in suam potestatem redactos nauibus substrauerunt, ut earum carinis ac pondere elisi inusitata ratione mortis barbaram feritatem satiarent, taetro facinore pollutis classibus ipsum mare uiolaturi.
+> EXEMPLUM EXTERNUM 1. Transgrediemur nunc ad illa, quibus ut par dolor, ita nullus nostrae ciuitatis rubor inest. Karthaginienses Atilium Regulum palpebris resectis machinae, in qua undique praeacuti stimuli eminebant, inclusum uigilantia pariter et continuo tractu doloris necauerunt, tormenti genus haud dignum passo, auctoribus dignissimum. eadem usi crudelitate milites nostros quo\<dam> mar\<i>ti\<mo> certamine in suam potestatem redactos nauibus substrauerunt, ut earum carinis ac pondere elisi inusitata ratione mortis barbaram feritatem satiarent, taetro facinore pollutis classibus ipsum mare uiolaturi.
 
 【外国の例1】今度は、同じく痛ましくはあるが、わが国にとって何の赤面も含まない例に移ろう。カルタゴ人はアティリウス・レグルスのまぶたを切り取り、四方に鋭い針が突き出た機械に閉じ込めて、不眠と絶え間なく続く苦痛とによって殺した。苦しんだ者にはふさわしくなく、考え出した者たちには最もふさわしい種類の拷問である。同じ残酷さを用いて、彼らはある海戦で捕らえたわが兵士たちを船の下に横たえ、その竜骨と重みで押しつぶして、例のない死に方によって異民族の獰猛さを満たした。忌まわしい悪行で艦隊を汚し、海そのものを冒瀆しようとしたのである。
 
 
-> EXEMPLUM EXTERNUM 2. Eorum dux Hannibal, cuius maiore ex parte uirtus saeuitia constabat, in flumine <Ver>gello corporibus Romanis ponte facto exercitum transduxit, ut aeque terrestrium scelestum Karthaginiensium copiarum ingressum terra quam maritimarum Neptunus experiretur. idem captiuos nostros oneribus et itinere fessos iam prima pedum parte succisa relinquebat. quos uero in castra perduxerat, paria fere fratrum et propinquorum iungens ferro decernere cogebat neque ante sanguine explebatur quam ad unum uictorem omnes redegisset. iusto ergo illum odio, uerum tamen tardo supplicio senatus Prusiae regis factum supplicem ad uoluntariam mortem conpulit.
+> EXEMPLUM EXTERNUM 2. Eorum dux Hannibal, cuius maiore ex parte uirtus saeuitia constabat, in flumine \<Ver>gello corporibus Romanis ponte facto exercitum transduxit, ut aeque terrestrium scelestum Karthaginiensium copiarum ingressum terra quam maritimarum Neptunus experiretur. idem captiuos nostros oneribus et itinere fessos iam prima pedum parte succisa relinquebat. quos uero in castra perduxerat, paria fere fratrum et propinquorum iungens ferro decernere cogebat neque ante sanguine explebatur quam ad unum uictorem omnes redegisset. iusto ergo illum odio, uerum tamen tardo supplicio senatus Prusiae regis factum supplicem ad uoluntariam mortem conpulit.
 
 【外国の例2】彼らの将軍ハンニバルは、その武勇の大部分が残忍さから成っていた人であるが、ウェルゲッルス川にローマ人の身体で橋を架けて軍を渡らせた。罪深いカルタゴ人の陸軍の進軍を、ネプトゥヌスが海軍の進軍と同じく、大地も経験するようにというわけである。同じ人は、荷と行軍に疲れたわが捕虜たちを、足の前部を切り落としたうえで置き去りにした。また陣営に連れて来た捕虜たちは、たいてい兄弟や親族を組にして剣で決着をつけるよう強い、全員をただ一人の勝者になるまで減らすまで、血に満ち足りることがなかった。それゆえ元老院は、正当な憎しみによって、しかし遅すぎた処罰として、プルシアス王の嘆願者となっていた彼を自ら死を選ぶよう追い込んだのである。
 
@@ -160,7 +160,7 @@
 【外国の例3】まことに同様に、ミトリダテス王をも追い込んだ。彼はただ一通の書簡によって、商売のためにアシアの諸都市に散らばっていた五万人のローマ市民を殺し、かくも大きな属州の客人の守り神を、不正な、しかし報いを受けずには済まなかった血で汚したのである。すなわち彼は、毒に抵抗する自らの命を最大の苦しみのうちについに屈服させることを余儀なくされ、同時に、宦官ガウルスの唆しにより、色欲には従順に、命令においては罪深く、自分の友人たちにかけたあの十字架への償いをしたのである。
 
 
-> EXEMPLUM EXTERNUM 4. + Zisemis, Diogyridis filii, Thraciae regis, etsi minus admirabilem crudelitatem gentis ipsius feritas, narrandam tamen rabies saeuitiae facit, cui neque uiuos homines medios secare neque parentes liberorum uesci <cogere> corporibus nefas fuit.
+> EXEMPLUM EXTERNUM 4. + Zisemis, Diogyridis filii, Thraciae regis, etsi minus admirabilem crudelitatem gentis ipsius feritas, narrandam tamen rabies saeuitiae facit, cui neque uiuos homines medios secare neque parentes liberorum uesci \<cogere> corporibus nefas fuit.
 
 【外国の例4】〔†〕トラキア王ディオギュリスの息子ジセミスの残酷さは、その民族自体の獰猛さのためにさほど驚くべきものではないにせよ、その残忍さの狂気のゆえに語るべきものとなっている。彼にとっては、生きている人間を真二つに切ることも、親に子どもの身体を食べさせることも、罪ではなかったのである。
 
@@ -205,7 +205,7 @@
 第3章　怒りまたは憎しみについて
 
 
-> INITIUM. Ira quoque et odium in pectoribus humanis magnos fluctus excitant, procursu celerior illa, nocendi cupidine hoc pertinacius, uterque consternationis plenus affectus ac numquam sine tormento sui uiolentus, quia dolorem, cum inferre uult, patitur, amara sollicitudine ne non contingat ultio anxius. sed proprietatis eorum certissimae sunt imagines, quas <di> ipsi in claris personis aut dicto aliquo aut facto uehementiore conspici uoluerunt.
+> INITIUM. Ira quoque et odium in pectoribus humanis magnos fluctus excitant, procursu celerior illa, nocendi cupidine hoc pertinacius, uterque consternationis plenus affectus ac numquam sine tormento sui uiolentus, quia dolorem, cum inferre uult, patitur, amara sollicitudine ne non contingat ultio anxius. sed proprietatis eorum certissimae sunt imagines, quas \<di> ipsi in claris personis aut dicto aliquo aut facto uehementiore conspici uoluerunt.
 
 【はじめに】怒りと憎しみもまた、人間の胸に大きな波を起こす。前者は突進においてより速く、後者は害を加えようとする欲望においてより執拗であり、どちらも動揺に満ちた感情で、自らを苦しめることなしには決して荒れ狂わない。苦痛を加えようとするときに苦痛を被り、報復がかなわないのではないかという苦い不安に悩まされるからである。しかしその特性の最も確かな姿は、神々自身が、高名な人物において、ある言葉やより激しい行為によって見られるよう望んだものである。
 
@@ -240,7 +240,7 @@
 【例6】さて、怒りがローマ国民全体の胸の中でいかに激しくふるまったかは、国民の投票によってメルクリウス神殿の奉献が首位百人隊長マルクス・プラエトリウスに与えられ、執政官たちが見送られた時に見られる。アッピウスは国民の負債を救済することに反対したため、セルウィリウスは引き受けた国民の訴えを生ぬるい弁護で守ったためであった。一兵士がその勧めによって最高の命令権の持ち主より上に置かれたのであるから、怒りが効力をもたないと言えようか。
 
 
-> EXEMPLUM 7. Quae quidem non proculcauit tantum imperia, sed etiam gessit inpotenter: nam Q. Metellus, cum utramque Hispaniam consul prius, deinde pro consule paene <to>tam subegisset, postquam cognouit Q. Pompeium consulem inimicum suum successorem sibi mitti, omnes, qui modo militiam suam uoluerunt finiri, dimisit, commeatus petentibus neque causis excussis neque constituto tempore dedit, horrea custodibus remotis opportuna rapinae praebuit, arcus sagittasque Cretensium frangi atque in amnem abici iussit, elephantis cibaria dari uetuit. quibus factis ut cupiditati suae indulsit, ita magnifice gestarum rerum gloriam corrupit meritumque honorem triumphi hostium quam irae fortior uictor amisit.
+> EXEMPLUM 7. Quae quidem non proculcauit tantum imperia, sed etiam gessit inpotenter: nam Q. Metellus, cum utramque Hispaniam consul prius, deinde pro consule paene \<to>tam subegisset, postquam cognouit Q. Pompeium consulem inimicum suum successorem sibi mitti, omnes, qui modo militiam suam uoluerunt finiri, dimisit, commeatus petentibus neque causis excussis neque constituto tempore dedit, horrea custodibus remotis opportuna rapinae praebuit, arcus sagittasque Cretensium frangi atque in amnem abici iussit, elephantis cibaria dari uetuit. quibus factis ut cupiditati suae indulsit, ita magnifice gestarum rerum gloriam corrupit meritumque honorem triumphi hostium quam irae fortior uictor amisit.
 
 【例7】怒りは命令権を踏みにじっただけでなく、命令権を抑えもなく振るいもした。すなわちクィントゥス・メテッルスは、まず執政官として、次いで前執政官として、両ヒスパニアをほとんど完全に征服したが、自分の敵である執政官クィントゥス・ポンペイウスが後任として送られて来ると知ると、兵役を終えたいと望む者を全員除隊させ、休暇を求める者には理由を調べもせず期限も定めずに与え、穀物倉から番人を退けて略奪にさらし、クレタ人の弓と矢を折って川に投げ捨てるよう命じ、象に餌を与えることを禁じた。これらの行為によって、彼は自らの欲望に身を任せたが、見事に成し遂げた事績の栄光を損ない、怒りよりも敵に対してより強い勝者として、当然受けるべき凱旋の栄誉を失ったのである。
 
@@ -265,12 +265,12 @@
 【外国の例2】次に、ローマ国民に対するハミルカルの憎しみはなんと激しかったことか。彼は幼い年頃の四人の息子を眺めて、わが支配を滅ぼすために同じ数の獅子の子を育てていると公言していた。実際にそうなったように、自らの祖国の破滅へと転じるにふさわしい養い子たちであった。
 
 
-> EXEMPLUM EXTERNUM 3. E quibus Hannibal mature adeo patria uestigia subsecutus est, ut eo exercitum in Hispaniam traiecturo et ob id sacrificante viiii annorum natu altaria tenens iuraret se, cum primum per aetatem potuisset, acerrimum hostem populi Romani futurum, <et> pertinacissimis precibus instantis belli commilitium exprimeret. idem significare cupiens quanto inter se odio Karthago et Roma dissiderent, inflicto in terram pede suscitatoque puluere, tunc inter eas finem fore belli dixit, cum alterutra [pars] in habitum pulueris esset redacta.
+> EXEMPLUM EXTERNUM 3. E quibus Hannibal mature adeo patria uestigia subsecutus est, ut eo exercitum in Hispaniam traiecturo et ob id sacrificante viiii annorum natu altaria tenens iuraret se, cum primum per aetatem potuisset, acerrimum hostem populi Romani futurum, \<et> pertinacissimis precibus instantis belli commilitium exprimeret. idem significare cupiens quanto inter se odio Karthago et Roma dissiderent, inflicto in terram pede suscitatoque puluere, tunc inter eas finem fore belli dixit, cum alterutra [pars] in habitum pulueris esset redacta.
 
 【外国の例3】そのうちハンニバルは、かくも早くから父の足跡に従ったので、父がヒスパニアへ軍を渡らせようとしてそのために供犠をしていたとき、九歳の身で祭壇をつかんで、年齢的にできるようになり次第、ローマ国民の最も激しい敵となると誓い、最も執拗な懇願によって、差し迫った戦争に従軍する許しをもぎ取った。同じ人は、カルタゴとローマがいかに大きな憎しみによって互いに対立しているかを示そうとして、足で地面を踏みつけて砂塵を巻き上げ、両者のうちいずれかが砂塵の姿に変えられたとき、そのとき初めて両者の間の戦争は終わるであろうと言った。
 
 
-> EXEMPLUM EXTERNUM 4. In puerili pectore tantum uis odii potuit, sed in muliebri quoque aeque multum ualuit: namque Samiramis Assyriorum regina, cum ei circa cultum capitis sui occupatae nuntiatum esset Babylona defecisse, altera parte crinium adhuc soluta protinus ad eam expugnandam cucurrit nec prius decorem capillorum in ordinem quam urbem in potestatem suam redegit. quocirca statua eius Babylone posita est illo habitu, quo ad ultionem exigendam celeritate praecipi<ti> tetendit.
+> EXEMPLUM EXTERNUM 4. In puerili pectore tantum uis odii potuit, sed in muliebri quoque aeque multum ualuit: namque Samiramis Assyriorum regina, cum ei circa cultum capitis sui occupatae nuntiatum esset Babylona defecisse, altera parte crinium adhuc soluta protinus ad eam expugnandam cucurrit nec prius decorem capillorum in ordinem quam urbem in potestatem suam redegit. quocirca statua eius Babylone posita est illo habitu, quo ad ultionem exigendam celeritate praecipi\<ti> tetendit.
 
 【外国の例4】少年の胸において憎しみの力はかくも大きかったが、女の胸においても同じく大きな力をもった。アッシリア人の女王セミラミスは、髪の手入れに忙しくしていたとき、バビロンが離反したとの知らせを受けると、髪の片側がまだ解けたままの姿で、ただちにそれを攻め落とすために駆けつけ、都市を自らの支配下に収めるまでは髪の美しさを整えなかった。それゆえバビロンには、彼女が真っ逆さまの速さで報復に向かったときのその姿で、彼女の像が立てられたのである。
 
@@ -310,7 +310,7 @@
 第5章　傲慢と横暴について
 
 
-> EXEMPLUM 1. Atque ut superbia quoque et inpotentia in conspicuo ponatur, M. Fuluius Flaccus consul M. Plautii Hypsaei collega, cum perniciosissimas rei publicae leges introduceret de ciuitate <Italiae> danda et de prouocatione ad populum eorum, qui ciuitatem mutare noluissent, aegre conpulsus est ut in curiam ueniret: deinde partim monenti, partim oranti senatui ut incepto desisteret, responsum non dedit. tyrannici spiritus consul haberetur, si aduersus unum senatorem hoc modo se gessisset, quo Flaccus in totius amplissimi ordinis contemnenda maiestate uersatus est.
+> EXEMPLUM 1. Atque ut superbia quoque et inpotentia in conspicuo ponatur, M. Fuluius Flaccus consul M. Plautii Hypsaei collega, cum perniciosissimas rei publicae leges introduceret de ciuitate \<Italiae> danda et de prouocatione ad populum eorum, qui ciuitatem mutare noluissent, aegre conpulsus est ut in curiam ueniret: deinde partim monenti, partim oranti senatui ut incepto desisteret, responsum non dedit. tyrannici spiritus consul haberetur, si aduersus unum senatorem hoc modo se gessisset, quo Flaccus in totius amplissimi ordinis contemnenda maiestate uersatus est.
 
 【例1】そして傲慢と横暴もまた目に見える所に置くとすれば、マルクス・プラウティウス・ヒュプサエウスの同僚であった執政官マルクス・フルウィウス・フラックスは、イタリアに市民権を与えることと、市民権を変えることを望まなかった者たちに民会への上訴権を与えることとについて、国家にとって最も有害な法を提出していたとき、やっとのことで元老院議場に来るよう強いられた。そして、企てをやめるよう一部は忠告し一部は懇願する元老院に、何の返答も与えなかった。もし一人の元老院議員に対して、フラックスが最も高貴な身分全体の威厳を軽んじるにあたってふるまったようにふるまったならば、その執政官は僭主の気性の持ち主と見なされたであろう。
 
@@ -320,7 +320,7 @@
 【例2】元老院の威厳は護民官マルクス・ドルススによっても最大の侮辱をもって痛めつけられた。すなわち彼は、自分の演説を遮ることをあえてした執政官ルキウス・ピリップスの首を締め上げ、しかも廷吏によってではなく自分の被護民によって、鼻から大量の血が流れ出すほど乱暴に真っ逆さまに牢獄へ追い立てただけでは足りず、元老院が議場に来るよう使いを送ってきたときにも、「なぜむしろ元老院自身が、演壇の近くにあるホスティリウス議場に、すなわち私のもとへ来ないのか」と言ったのである。続くことを付け加えるのは気が重い。護民官は元老院の命令を軽蔑し、元老院は護民官の言葉に従ったのである。
 
 
-> EXEMPLUM 3. Cn. autem Pompeius quam insolenter! qui balineo egressus ante pedes suos prostratum Hypsaeum ambitus reum, et nobilem uirum et sibi amicum, iacentem reliquit contumeliosa uoce proculcatum: nihil enim eum aliud agere quam ut conuiuium suum moraretur respondit, et huius dicti conscius securo animo cenare potuit. ille uero etiam in foro non erubuit P. Scipionem socerum suum legibus <ob>noxium, quas ipse tulerat, in maxima quidem reorum [et] inlustrium ruina muneris loco a iudicibus deposcere, maritalis lecti blanditiis statum rei publicae temerando.
+> EXEMPLUM 3. Cn. autem Pompeius quam insolenter! qui balineo egressus ante pedes suos prostratum Hypsaeum ambitus reum, et nobilem uirum et sibi amicum, iacentem reliquit contumeliosa uoce proculcatum: nihil enim eum aliud agere quam ut conuiuium suum moraretur respondit, et huius dicti conscius securo animo cenare potuit. ille uero etiam in foro non erubuit P. Scipionem socerum suum legibus \<ob>noxium, quas ipse tulerat, in maxima quidem reorum [et] inlustrium ruina muneris loco a iudicibus deposcere, maritalis lecti blanditiis statum rei publicae temerando.
 
 【例3】さて、グナエウス・ポンペイウスはなんと傲慢であったことか。彼は浴場から出たとき、選挙買収の罪で被告となり自分の足もとに身を投げ出していたヒュプサエウスを――高貴な人物であり自分の友人でもあったのに――侮辱的な言葉で踏みにじって倒れたままにしておいた。彼の答えは、ヒュプサエウスは自分の宴を遅らせること以外何もしていないというものであった。そしてこの言葉を自覚しながら、平然とした心で夕食をとることができたのである。また彼は中央広場においても、自らが提出した法によって罪に問われていた岳父プブリウス・スキピオを、被告と名士たちの最大の没落のただ中で、贈り物の代わりとして裁判官たちに要求することを恥じなかった。夫婦の寝床の甘言によって国家の秩序を汚したのである。
 
@@ -340,7 +340,7 @@
 【外国の例2】次にクセルクセスは、その名のうちに傲慢と横暴が宿っている人であるが、〔†〕自らの権利においてかくも傲慢であった。ギリシアに戦争を布告しようとして、アシアの第一人者たちを集めて言ったのである。「私が自分の考えだけを用いたと見られないよう、あなたがたを集めた。しかし、あなたがたは助言するよりもむしろ従うべきであることを忘れるな」。たとえ彼が勝者として王宮に戻ることができたとしても、横柄な言葉であった。かくも醜く打ち負かされた者の言葉としては、より傲慢であったのか、より無思慮であったのかわからないであろう。
 
 
-> EXEMPLUM EXTERNUM 3. Hannibal autem Cannensis pugnae successu elatus nec admisit quemquam ciuium suorum in castris nec responsum ulli <nisi> per interpretem dedit. Maharbalem etiam, ante tabernaculum suum clara uoce adfirmantem prospexisse quonam modo paucis diebus Romae in Capitolio cenaret, aspernatus est. adeo felicitatis et moderationis diuiduum contubernium est.
+> EXEMPLUM EXTERNUM 3. Hannibal autem Cannensis pugnae successu elatus nec admisit quemquam ciuium suorum in castris nec responsum ulli \<nisi> per interpretem dedit. Maharbalem etiam, ante tabernaculum suum clara uoce adfirmantem prospexisse quonam modo paucis diebus Romae in Capitolio cenaret, aspernatus est. adeo felicitatis et moderationis diuiduum contubernium est.
 
 【外国の例3】またハンニバルは、カンナエの戦いの成功に驕って、自国の市民の誰をも陣営に入れず、誰に対しても通訳を介してしか返答しなかった。また、自分の天幕の前で、数日のうちにローマのカピトリウムで夕食をとる方法を見通したと大声で断言したマハルバルをも退けた。それほどまでに幸運と節度とは住まいを分け合うものなのである。
 
@@ -360,7 +360,7 @@
 【はじめに】今度は、隠れた陰険な悪である裏切りを、その隠れ家から引きずり出そう。その最も効果的な力は嘘をつくことと欺くことにあり、その実りは何らかの犯された悪行のうちにある。それが確かなものとなるのは、信じやすさを邪悪な縄で取り巻いた時であり、誠実な信義が人類にもたらすのと同じだけの不利益を人類にもたらすのである。それゆえ、信義が称賛を得るのに劣らぬ非難を、裏切りは受けるがよい。
 
 
-> EXEMPLUM 1. Romulo regnante Spurius Tarpeius arci praeerat. cuius filiam uirginem aquam sacris petitum extra moenia egressam Tatius ut armatos Sabinos in arcem secum reciperet corrupit, mercedis nomine pactam quae in sinistris manibus gerebant: erant autem <in> his armillae et anuli magno ex pondere auri. loco potitum agmen Sabinorum puellam praemium flagitantem armis obrutam necauit, perinde quasi promissum, quod ea quoque laeuis gestauerant, solui<sse>t. absit reprehensio, quia inpia proditio celeri poena uindicata est.
+> EXEMPLUM 1. Romulo regnante Spurius Tarpeius arci praeerat. cuius filiam uirginem aquam sacris petitum extra moenia egressam Tatius ut armatos Sabinos in arcem secum reciperet corrupit, mercedis nomine pactam quae in sinistris manibus gerebant: erant autem \<in> his armillae et anuli magno ex pondere auri. loco potitum agmen Sabinorum puellam praemium flagitantem armis obrutam necauit, perinde quasi promissum, quod ea quoque laeuis gestauerant, solui\<sse>t. absit reprehensio, quia inpia proditio celeri poena uindicata est.
 
 【例1】ロムルスが王であったとき、スプリウス・タルペイウスが城砦の指揮を執っていた。タティウスは、祭儀のための水を汲みに城壁の外へ出てきた彼の処女の娘を買収して、武装したサビニ人を自分とともに城砦に入れさせた。報酬として彼らが左手に着けているものを約束したのである。その左手には、重い金の腕輪と指輪があった。その場所を手に入れたサビニ人の軍勢は、報酬を求める娘を武器で埋めて殺した。あたかも彼らが左手に携えていた盾でも約束を果たしたかのように。非難はやめておこう。不敬な裏切りは速やかな罰によって報いられたのだから。
 
@@ -395,7 +395,7 @@
 第7章　暴力と騒乱について
 
 
-> INITIUM. Sed ut uiolentiae <et> seditionis tam togatae quam etiam armatae facta referantur, EXEMPLUM 1. L. Equitium, qui se Ti. Gracchi filium simulabat tribunatumque aduersus leges <cum> L. Saturnino petebat, a C. Mario quintum consulatum gerente in publicam custodiam ductum populus claustris carceris conuulsis raptum humeris suis per summam animorum alacritatem portauit.
+> INITIUM. Sed ut uiolentiae \<et> seditionis tam togatae quam etiam armatae facta referantur, EXEMPLUM 1. L. Equitium, qui se Ti. Gracchi filium simulabat tribunatumque aduersus leges \<cum> L. Saturnino petebat, a C. Mario quintum consulatum gerente in publicam custodiam ductum populus claustris carceris conuulsis raptum humeris suis per summam animorum alacritatem portauit.
 
 【はじめに】しかし、トガをまとった者たちのものであれ武装した者たちのものであれ、暴力と騒乱の行いを記すとすれば、【例1】ティベリウス・グラックスの息子を装い、ルキウス・サトゥルニヌスとともに法に反して護民官職に立候補していたルキウス・エクイティウスが、五度目の執政官職にあったガイウス・マリウスによって公の牢獄に連行されると、国民は牢獄の扉の閂を引きちぎって彼を奪い取り、最大の意気込みをもって肩に担いで運んだ。
 
@@ -435,7 +435,7 @@
 第8章　無謀について
 
 
-> INITIUM. Temeritatis etiam et subiti <et> uehementes sunt impulsus, quorum ictibus hominum mentes concussae nec sua pericula dispicere nec aliena facta iusta aestimatione prosequi ualent.
+> INITIUM. Temeritatis etiam et subiti \<et> uehementes sunt impulsus, quorum ictibus hominum mentes concussae nec sua pericula dispicere nec aliena facta iusta aestimatione prosequi ualent.
 
 【はじめに】無謀にも突然の激しい衝動があり、その打撃に揺さぶられた人間の心は、自らの危険を見分けることも、他人の行為を正しい評価をもって追うこともできない。
 
@@ -445,7 +445,7 @@
 【例1】大アフリカヌスは、二隻の五段櫂船でヒスパニアからシュパクスのもとへ渡ったが、なんと無謀なことか。ただ一人のヌミディア人の不実な胸の中に、自らの安全と祖国の安全とを等しく預けようとしたのである。それゆえ、シュパクスがスキピオの殺害者となるか、それとも彼を捕虜とするかという、最も重大な事柄の運命が、ほんのわずかな瞬間に揺れ動いたのである。
 
 
-> EXEMPLUM 2. Nam C. Caesaris anceps conatus, etsi caelestium cura protectus est, [non] tamen uix sine horrore animi referri potest: si quidem inpatiens legionum tardioris a Brundisio Apolloniam traiectus per simulationem aduersae ualetudinis conuiuio egressus maiestate sua seruili ueste occultata nauiculam conscendit <et> e flumine Aoo maris Hadriatici saeua tempestate fauces petiit protinusque in altum dirigi iusso nauigio multum ac diu contrariis iactatus fluctibus tandem necessitati cessit.
+> EXEMPLUM 2. Nam C. Caesaris anceps conatus, etsi caelestium cura protectus est, [non] tamen uix sine horrore animi referri potest: si quidem inpatiens legionum tardioris a Brundisio Apolloniam traiectus per simulationem aduersae ualetudinis conuiuio egressus maiestate sua seruili ueste occultata nauiculam conscendit \<et> e flumine Aoo maris Hadriatici saeua tempestate fauces petiit protinusque in altum dirigi iusso nauigio multum ac diu contrariis iactatus fluctibus tandem necessitati cessit.
 
 【例2】ガイウス・カエサルの危うい企ては、天上の神々の配慮によって守られたとはいえ、心の戦慄なしにはほとんど語りえない。すなわち彼は、ブルンディシウムからアポッロニアへの軍団の渡航が遅いのにいらだち、病を装って宴席を出ると、自らの威厳を奴隷の衣服に隠して小舟に乗り込み、アオオス川からアドリア海の河口へ、激しい嵐の中を向かった。そしてただちに舟を沖へ向けるよう命じ、逆らう波に長いあいだ激しく揺さぶられた末、ついに必然に屈したのである。
 
@@ -480,7 +480,7 @@
 【例1】護民官ガイウス・ヘルウィウス・キンナは、ガイウス・カエサルの葬儀から家へ帰る途中、コルネリウス・キンナと間違えられて国民の手で八つ裂きにされた。国民は、カエサルの姻戚でありながら邪悪にも奪い去られたカエサルに対して演壇から不敬な演説をしたコルネリウス・キンナに怒り、彼に荒れ狂っているのだと思っていたのである。そしてその誤りに駆り立てられて、ヘルウィウスの首をコルネリウスの首であるかのように槍に刺し、カエサルの火葬の薪の周りを運び回した。自らの義務と他人の誤りとの哀れな償いの生贄である。
 
 
-> EXEMPLUM 2. Nam C. Cassium error a semet ipso poenas exigere coegit: inter illum enim pugnae quattuor exercituum apud Philippos uarium ipsisque ducibus ignotum euentum missus ab eo Ti<ti>nius centurio nocturno tempore, ut specularetur quonam in statu res M. Bruti essent, dum crebros excessus uiae petit, quia tenebrarum obscuritas hostesne an conmilitones occurrerent dinoscere non sinebat, tardius ad Cassium rediit. quem is exceptum ab hostibus omniaque in eorum potestatem recidisse existimans finire uitam properauit, cum et castra hostium inuicem capta et Bruti copiae magna ex parte incolumes essent. Titini uero non obliteranda silentio uirtus, qui oculis paulisper haesit inopinato iacentis ducis spectaculo attonitus, deinde profusus in lacrimas 'etsi inprudens' inquit, 'imperator, causa tibi mortis fui, tamen, ne id ipsum inpunitum sit, accipe me fati tui comitem', superque exanime corpus eius iugulo suo gladium capulo tenus demisit ac permixto utriusque sanguine duplex uictima iacuit, pietatis haec, erroris illa.
+> EXEMPLUM 2. Nam C. Cassium error a semet ipso poenas exigere coegit: inter illum enim pugnae quattuor exercituum apud Philippos uarium ipsisque ducibus ignotum euentum missus ab eo Ti\<ti>nius centurio nocturno tempore, ut specularetur quonam in statu res M. Bruti essent, dum crebros excessus uiae petit, quia tenebrarum obscuritas hostesne an conmilitones occurrerent dinoscere non sinebat, tardius ad Cassium rediit. quem is exceptum ab hostibus omniaque in eorum potestatem recidisse existimans finire uitam properauit, cum et castra hostium inuicem capta et Bruti copiae magna ex parte incolumes essent. Titini uero non obliteranda silentio uirtus, qui oculis paulisper haesit inopinato iacentis ducis spectaculo attonitus, deinde profusus in lacrimas 'etsi inprudens' inquit, 'imperator, causa tibi mortis fui, tamen, ne id ipsum inpunitum sit, accipe me fati tui comitem', superque exanime corpus eius iugulo suo gladium capulo tenus demisit ac permixto utriusque sanguine duplex uictima iacuit, pietatis haec, erroris illa.
 
 【例2】またガイウス・カッシウスは、誤りによって自らに罰を科すよう強いられた。ピリッピにおける四つの軍の戦いの、将軍たち自身にも知られない変転の中で、彼によって夜間に、マルクス・ブルトゥスの状況がどうなっているかを偵察するため派遣された百人隊長ティティニウスは、闇の暗さのために出会う者が敵か味方か見分けがつかなかったので、しばしば道から外れているうちに、カッシウスのもとへ戻るのが遅れた。カッシウスは、彼が敵に捕らえられ、すべてが敵の手に落ちたと考えて、急いで命を絶った。実際には敵の陣営も逆に占領され、ブルトゥスの軍勢も大部分は無事であったのに。しかしティティニウスの武勇は沈黙によって忘れ去られてはならない。彼は横たわる将軍の思いがけない光景に呆然として、しばらく目を凝らしたまま立ちすくみ、それから涙に溢れて言った。「将軍よ、知らずにとはいえ、私があなたの死の原因となりました。だがそのことそのものが罰せられずに済まぬよう、私をあなたの運命の道連れとして受け入れてください」。そして息絶えた彼の身体の上で、自らの喉に剣を柄まで突き入れた。こうして二人の血が混じり合い、一方は忠誠の、一方は誤りの、二重の生贄として横たわったのである。
 
@@ -495,12 +495,12 @@
 第10章　報復について
 
 
-> INITIUM. Vltionis autem quem ad modum acres, ita iusti aculei sunt, qui lacessiti concitantur, acceptum dolorem <dolore> pensare cupientes: quos latius conplecti non adtinet.
+> INITIUM. Vltionis autem quem ad modum acres, ita iusti aculei sunt, qui lacessiti concitantur, acceptum dolorem \<dolore> pensare cupientes: quos latius conplecti non adtinet.
 
 【はじめに】報復の針は、鋭いと同時に正当でもある。それは挑発されて動き出し、受けた苦痛を苦痛によって償おうと望むものである。これを広く網羅する必要はない。
 
 
-> EXEMPLUM 1. Tribunus pl. M. Flauius ad populum de Tusculanis retulit, quod eorum consilio Veliternos Priuernatesque + rebellaturos diceret. qui cum <cum> coniugibus ac liberis squalore obsiti supplices Romam uenissent, accidit ut reliquis tribubus salutarem sententiam secutis sola Pollia iudicaret oportere publice eos uerberatos securi percuti, inbellem multitudinem sub corona uenire. quam ob causam Papiria tribus, in qua plurimum postea Tusculani in ciuitatem recepti potuerunt, neminem umquam candidatum Polliae tribus fecit magistratum, ne ad eam ullus honor suffragiis <suis> perueniret, quae illis uitam ac libertatem, quantum in ipsa fuit, ademerat.
+> EXEMPLUM 1. Tribunus pl. M. Flauius ad populum de Tusculanis retulit, quod eorum consilio Veliternos Priuernatesque + rebellaturos diceret. qui cum \<cum> coniugibus ac liberis squalore obsiti supplices Romam uenissent, accidit ut reliquis tribubus salutarem sententiam secutis sola Pollia iudicaret oportere publice eos uerberatos securi percuti, inbellem multitudinem sub corona uenire. quam ob causam Papiria tribus, in qua plurimum postea Tusculani in ciuitatem recepti potuerunt, neminem umquam candidatum Polliae tribus fecit magistratum, ne ad eam ullus honor suffragiis \<suis> perueniret, quae illis uitam ac libertatem, quantum in ipsa fuit, ademerat.
 
 【例1】護民官マルクス・フラウィウスは、トゥスクルム人の策によってウェリトラエ人とプリウェルヌム人が〔†〕反乱を起こそうとしていると言って、トゥスクルム人について国民に提議した。トゥスクルム人が妻子とともに喪の汚れた身なりで嘆願者としてローマに来たとき、他のトリブスは救いとなる意見に従ったが、ポッリア・トリブスだけが、彼らを公に鞭打ったうえで斧で斬首し、戦えない群衆を奴隷として売るべきだと判断するということが起こった。そのため、のちに市民権を受け入れられたトゥスクルム人が最も大きな力をもったパピリア・トリブスは、ポッリア・トリブスのいかなる候補者をも決して政務官にしなかった。自分たちから、そのトリブスの力の及ぶかぎり命と自由とを奪おうとしたトリブスに、自分たちの投票によっていかなる公職も渡らないようにするためである。
 
@@ -545,7 +545,7 @@
 【例3】さてルキウス・カティリナは、元老院でマルクス・キケロが、火事は彼によって起こされたと言うと、「わかっている。そしてもし水で消せなければ、取り壊しによって消してやろう」と言った。良心の針に駆り立てられて、自ら始めた国家殺しの罪を自ら認めた者と考えるほかに、何と考えるべきであろうか。
 
 
-> EXEMPLUM 4. Consternatum etiam Magi Chilonis amentia pectus, qui M. Marcello datum a Caesare spiritum sua manu eripuit, uetus <amicus> et Pompeianae militiae comes, indignatus aliquos sibi amicorum ab eo praeferri: urbem enim a Mytilenis, quo se contulerat, repetentem in Atheniensium portu pugione confodit protinusque ad inritamenta uaesaniae suae trucidanda tetendit, amicitiae hostis, diuini beneficii interceptor, publicae religionis, quod ad salutem clarissimi ciuis recuperandam attinuit, acerba labes.
+> EXEMPLUM 4. Consternatum etiam Magi Chilonis amentia pectus, qui M. Marcello datum a Caesare spiritum sua manu eripuit, uetus \<amicus> et Pompeianae militiae comes, indignatus aliquos sibi amicorum ab eo praeferri: urbem enim a Mytilenis, quo se contulerat, repetentem in Atheniensium portu pugione confodit protinusque ad inritamenta uaesaniae suae trucidanda tetendit, amicitiae hostis, diuini beneficii interceptor, publicae religionis, quod ad salutem clarissimi ciuis recuperandam attinuit, acerba labes.
 
 【例4】マギウス・キロの胸も狂気に乱されていた。彼は、カエサルによってマルクス・マルケッルスに与えられた命を、自らの手で奪った。古くからの友人でポンペイウス軍の戦友であったのに、友人たちのうちの何人かが自分より重んじられていることに憤ったのである。すなわち、マルケッルスが身を寄せていたミュティレネから都へ戻ろうとしていたとき、アテナイ人の港で短剣で刺し貫き、ただちに自らの狂気をかき立てたものを殺しに向かった。友情の敵、神のごとき恩恵の横取り者、最も名高い市民の無事を取り戻すことに関わる国家の信仰にとっての、苦い汚点である。
 
@@ -570,17 +570,17 @@
 【外国の例1】次の悪行は外国のものであるから、より穏やかな感情で語られるであろう。スキピオ・アフリカヌスが新カルタゴで剣闘士の見世物によって父と叔父の記憶を讃えていたとき、父を亡くしたばかりの王の二人の息子が闘技場に進み出て、そこで王位をかけて戦い、自分たちの戦いによってあの見世物をより輝かしいものにすると約束した。スキピオが彼らに、どちらが王位に就くべきかを剣によってよりも言葉によって決めるよう忠告し、年長の者がすでにその勧めに従っていたのに、年少の者は身体の力を頼んで狂気に固執した。そして戦いが始まると、より頑なな不敬は運命の判決によって死をもって罰せられたのである。
 
 
-> EXEMPLUM EXTERNUM 2. Mitridates autem multo sceleratius, qui non cum fratre de paterno regno, sed cum ipso patre bellum de dominatione gessit. in quo qui aut homines ullos adiutores inuenerit aut deos inuocare ausus sit, prae<cipuam> admirationem habet.
+> EXEMPLUM EXTERNUM 2. Mitridates autem multo sceleratius, qui non cum fratre de paterno regno, sed cum ipso patre bellum de dominatione gessit. in quo qui aut homines ullos adiutores inuenerit aut deos inuocare ausus sit, prae\<cipuam> admirationem habet.
 
 【外国の例2】しかしミトリダテスははるかに罪深かった。彼は父の王国をめぐって兄弟と戦ったのではなく、支配をめぐって父その人と戦争をしたのである。この戦争において誰か人間の助け手を見つけたこと、あるいは神々に呼びかけることをあえてしたことは、格別の驚きに値する。
 
 
-> EXEMPLUM EXTERNUM 3. Quamquam quid hoc quasi inusitatum illis gentibus miremur, cum Sariaster aduersus patrem suum Tigranen Armeniae regem ita cum amicis consenserit, ut omnes <e d>exteris manibus sanguinem mitterent atque eum inuicem sorberent? vix ferrem pro salute parentis tam cruenta conspiratione foedus facientem.
+> EXEMPLUM EXTERNUM 3. Quamquam quid hoc quasi inusitatum illis gentibus miremur, cum Sariaster aduersus patrem suum Tigranen Armeniae regem ita cum amicis consenserit, ut omnes \<e d>exteris manibus sanguinem mitterent atque eum inuicem sorberent? vix ferrem pro salute parentis tam cruenta conspiratione foedus facientem.
 
 【外国の例3】もっとも、これをその民族にとって異例のことのように驚くべきであろうか。サリアステルは、父であるアルメニア王ティグラネスに対して友人たちと結託し、全員が右手から血を流し、それを互いに飲み合ったのである。親の安全のためにかくも血なまぐさい盟約を結ぶ者さえ、私はほとんど許容しえないであろう。
 
 
-> EXEMPLUM EXTERNUM 4. Sed quid ego ista consector aut quid his immoror, cum unius parricidii cogitatione cuncta scelera superata cernam? omni igitur impetu mentis, omnibus indignationis uiribus ad id lacerandum pio magis quam ualido adfectu rapior: quis enim amicitiae fide extincta genus humanum cruentis in tenebris sepelire conatum profundo debitae execrationis satis efficacibus uerbis adegerit? tu uidelicet efferatae barbariae immanitate truculentior habenas Romani imperii, quas princeps parensque noster salutari dextera continet, capere potuisti? aut te conpote furoris mundus in suo statu mansisset? urbem a Gallis captam et trecentorum inclytae gentis uirorum strage foedatum <amnem Cremeram et> Alliensem diem et oppressos in Hispania Scipiones et Trasimennum lacum et Cannas bellorumque ciuilium domestico sagnuine manantis + furores amentibus propositis furoris tui repraesentare et uincere uoluisti. sed uigilarunt oculi deorum, sidera suum uigorem obtinuerunt, arae, puluinaria, templa praesenti numine uallata sunt, nihilque, quod pro capite augusto ac patria excubare debuit, torporem sibi permisit, et in primis auctor ac tutela nostrae incolumitatis ne excellentissima merita sua totius orbis ruina conlaberentur diuino consilio prouidit. itaque stat pax, ualent leges, sincerus priuati ac publici officii tenor seruatur. qui autem haec uiolatis amicitiae foederibus temptauit subuertere, omni cum stirpe sua populi Romani uiribus obtritus etiam apud inferos, si tamen illuc receptus est, quae meretur supplicia pendit.
+> EXEMPLUM EXTERNUM 4. Sed quid ego ista consector aut quid his immoror, cum unius parricidii cogitatione cuncta scelera superata cernam? omni igitur impetu mentis, omnibus indignationis uiribus ad id lacerandum pio magis quam ualido adfectu rapior: quis enim amicitiae fide extincta genus humanum cruentis in tenebris sepelire conatum profundo debitae execrationis satis efficacibus uerbis adegerit? tu uidelicet efferatae barbariae immanitate truculentior habenas Romani imperii, quas princeps parensque noster salutari dextera continet, capere potuisti? aut te conpote furoris mundus in suo statu mansisset? urbem a Gallis captam et trecentorum inclytae gentis uirorum strage foedatum \<amnem Cremeram et> Alliensem diem et oppressos in Hispania Scipiones et Trasimennum lacum et Cannas bellorumque ciuilium domestico sagnuine manantis + furores amentibus propositis furoris tui repraesentare et uincere uoluisti. sed uigilarunt oculi deorum, sidera suum uigorem obtinuerunt, arae, puluinaria, templa praesenti numine uallata sunt, nihilque, quod pro capite augusto ac patria excubare debuit, torporem sibi permisit, et in primis auctor ac tutela nostrae incolumitatis ne excellentissima merita sua totius orbis ruina conlaberentur diuino consilio prouidit. itaque stat pax, ualent leges, sincerus priuati ac publici officii tenor seruatur. qui autem haec uiolatis amicitiae foederibus temptauit subuertere, omni cum stirpe sua populi Romani uiribus obtritus etiam apud inferos, si tamen illuc receptus est, quae meretur supplicia pendit.
 
 【外国の例4】しかし、ただ一人の国家殺しの企てによってあらゆる罪が凌がれたのを見るとき、私はなぜこれらを追い、これらに留まるのか。それゆえ私は、心の全力と憤りのあらゆる力をもって、強いというよりは敬虔な感情によって、それを引き裂くことへと駆り立てられる。友情の信義を消し去って人類を血なまぐさい闇の中に葬ろうと試みた者を、当然の呪詛の深淵へと追いやるのに十分効果的な言葉を、誰が見出しえようか。野蛮になった異民族の残虐さよりも残忍なお前が、われらの元首であり父である方が救いの右手で握っているローマの支配の手綱を、手にすることができたとでもいうのか。あるいはお前が狂気を遂げていたならば、世界はそのあるべき状態に留まっていたであろうか。ガリア人に占領された都、名高い一族の三百人の殺戮によって汚されたクレメラ川、アッリアの日、ヒスパニアで打ち倒されたスキピオ兄弟、トラシメヌス湖、カンナエ、そして自国民の血に溢れた内乱の〔†〕狂乱を、お前はお前の狂気の狂った企てによって再現し、凌駕しようと望んだのである。しかし神々の目は見張っており、星々はその力を保ち、祭壇も神座も神殿も臨在する神威によって守られ、尊き御身と祖国のために見張るべきものは何一つ眠りに身を任せなかった。そして何よりも、われらの安全の創始者であり守護者である方が、そのこの上なく卓越した功績が全世界の崩壊とともに崩れ去ることのないよう、神のごとき思慮によって配慮されたのである。こうして平和は保たれ、法は力を持ち、私的な務めと公の務めの汚れなき歩みは守られている。そして友情の盟約を破ってこれらを覆そうと試みた者は、その一族もろともローマ国民の力によって打ち砕かれ、冥界においても――もしそこに受け入れられたとすればであるが――その値する罰を支払っているのである。
 
@@ -600,12 +600,12 @@
 【例1】トゥッルス・ホスティリウスは雷に打たれ、家もろとも燃え尽きた。運命の特異な定めである。都の柱たる人が都の中でさらわれ、市民たちによって葬儀の最後の栄誉さえ飾られることができず、天の炎によって、同じ家の守り神を王宮とも火葬の薪とも墓ともする状態に至らせられたのである。
 
 
-> EXEMPLUM 2. Vix ueri simile est in eripiendo spiritu idem gaudium potuisse quod fulmen, et tamen idem ualuit. nuntiata enim clade, quae ad lacum Trasimennum inciderat, altera <mater>, sospiti filio ad ipsam portam facta obuia, in conplexu eius expirauit, altera, cum falso mortis filii nuntio maesta domi sederet, ad primum conspectum redeuntis exanimata est. genus casus inusitatum! quas dolor <non> extinxerat, laetitia consumpsit.
+> EXEMPLUM 2. Vix ueri simile est in eripiendo spiritu idem gaudium potuisse quod fulmen, et tamen idem ualuit. nuntiata enim clade, quae ad lacum Trasimennum inciderat, altera \<mater>, sospiti filio ad ipsam portam facta obuia, in conplexu eius expirauit, altera, cum falso mortis filii nuntio maesta domi sederet, ad primum conspectum redeuntis exanimata est. genus casus inusitatum! quas dolor \<non> extinxerat, laetitia consumpsit.
 
 【例2】命を奪うにあたって、喜びが雷と同じ力をもちえたとは、ほとんど本当らしくないが、それでも同じ力を発揮したのである。トラシメヌス湖のほとりで起こった惨敗が伝えられたとき、一人の母は、無事であった息子に城門のところで出会い、その抱擁のうちに息絶えた。もう一人の母は、息子の死という偽りの知らせを受けて悲しみに沈んで家に座っていたが、帰って来た息子の姿を最初に見たとたんに息を引き取った。異例の種類の不運である。悲しみが消し去らなかった女たちを、喜びが滅ぼしたのである。
 
 
-> EXEMPLUM 3. Sed minus miror, quod mulieres. M'. Iuuentius Thalna consul, collega Ti. Gracchi consulis iterum, cum in Corsica, quam nuper subegerat, sacrificaret, receptis litteris decretas ei a senatu supplicationes nuntiantibus, intento illas animo legens caligine <ob>orta ante foculum conlapsus mortuus humi iacuit. quem quid aliud quam nimio gaudio enectum putemus? en cui Numantia aut Karthago excindenda traderetur!
+> EXEMPLUM 3. Sed minus miror, quod mulieres. M'. Iuuentius Thalna consul, collega Ti. Gracchi consulis iterum, cum in Corsica, quam nuper subegerat, sacrificaret, receptis litteris decretas ei a senatu supplicationes nuntiantibus, intento illas animo legens caligine \<ob>orta ante foculum conlapsus mortuus humi iacuit. quem quid aliud quam nimio gaudio enectum putemus? en cui Numantia aut Karthago excindenda traderetur!
 
 【例3】しかし、それが女たちであったことにはさほど驚かない。ティベリウス・グラックスが二度目に執政官であった年の同僚、執政官マニウス・ユウェンティウス・タルナは、最近征服したコルシカで供犠をしていたとき、元老院が彼のために感謝祭を決議したことを知らせる書簡を受け取り、それを夢中になって読んでいるうちに、目の前が暗くなって火鉢の前に倒れ、地面に死んで横たわった。過度の喜びに殺されたと考えるほかに、何と考えるべきであろうか。見よ、この者にヌマンティアやカルタゴの破壊が委ねられていたならば。
 
@@ -630,7 +630,7 @@
 【例7】同様の死への衝動によって、カルウスの父で法務官経験者のガイウス・リキニウス・マケルは、不当取得の罪で被告とされ、票が仕分けられているあいだに、張り出し回廊に登った。すなわち、その裁判を主宰していたマルクス・キケロが縁取りのトガを脱ぐのを見ると、自分は有罪とされてではなく被告として死んだのであり、自分の財産は競売にかけられえないと伝える者を彼のもとに送り、ただちにたまたま手にしていた手拭いで口と喉をふさいで息を閉じ込め、死によって罰に先んじた。このことを知ったキケロは、彼について何の判決も宣告しなかった。こうして輝かしい才能をもつ弁論家は、父の異例な種類の運命によって、家財の窮乏からも、家門の有罪判決という罪からも救われたのである。
 
 
-> EXEMPLUM 8. Fortis huius mors, illorum perridicula: Cornelius enim Gallus praetorius et T. Etereius, eques Romanus, inter usum [puerilis] ueneris absumpti sunt. quamquam quorsum attinet eorum cauillari fata, quos non libido sua, sed fragilitatis humanae ratio abstulit? fine namque uitae nostrae uariis et occultis causis exposito interdum quae inmerentia <sunt>, supremi fati titulum occupant, cum magis in tempus mortis incidant quam ipsa mortem accersant.
+> EXEMPLUM 8. Fortis huius mors, illorum perridicula: Cornelius enim Gallus praetorius et T. Etereius, eques Romanus, inter usum [puerilis] ueneris absumpti sunt. quamquam quorsum attinet eorum cauillari fata, quos non libido sua, sed fragilitatis humanae ratio abstulit? fine namque uitae nostrae uariis et occultis causis exposito interdum quae inmerentia \<sunt>, supremi fati titulum occupant, cum magis in tempus mortis incidant quam ipsa mortem accersant.
 
 【例8】この人の死は勇敢であったが、次の人々の死はひどく滑稽であった。すなわち法務官経験者コルネリウス・ガッルスとローマ騎士ティトゥス・エテレイウスは、性愛の最中に世を去ったのである。もっとも、自らの情欲ではなく人間のもろさの理によって奪い去られた人々の運命をからかって何になろうか。われわれの人生の終わりは様々な隠れた原因にさらされているので、時には咎めのない事柄が最後の運命の名目を占めることがある。それらは死そのものを招くというよりも、むしろ死の時に行き当たるのである。
 
@@ -645,7 +645,7 @@
 【外国の例2】さて詩人アイスキュロスの最期は、自ら望んだものではないが、その不運の新奇さのゆえに記すべきである。シキリアで、滞在していた都市の城壁の外に出て、日当たりのよい場所に腰を下ろしていた。その上を亀を運んでいた鷲が、頭の輝きに欺かれ――彼の頭には髪がなかったのである――、石に打ちつけるようにそれに亀を打ちつけた。割れた亀の肉を食べるためである。そしてその一撃によって、より力強い悲劇の起源であり始まりである人が消え去ったのである。
 
 
-> EXEMPLUM EXTERNUM 3. Non uulgaris etiam Homeri mortis causa fertur, qui in <Io> insula, quia quaestionem a piscatoribus positam soluere non potuisset, dolore absumptus creditur.
+> EXEMPLUM EXTERNUM 3. Non uulgaris etiam Homeri mortis causa fertur, qui in \<Io> insula, quia quaestionem a piscatoribus positam soluere non potuisset, dolore absumptus creditur.
 
 【外国の例3】ホメロスの死の原因も尋常ではなかったと伝えられている。彼はイオス島で、漁師たちが出した謎を解くことができなかったので、悲しみのあまり死んだと信じられているのである。
 
@@ -680,7 +680,7 @@
 【外国の例9】志も最期も等しいものとなった人々を結びつけよう。クロトンのミロンは、旅の途中で畑の中に楔を打ち込んで割りかけた樫の木を見ると、自らの力を頼んでそれに近づき、両手を差し入れて引き裂こうとした。木は楔を振り落として本来の姿に戻り、彼の両手を挟みつけ、かくも多くの体育競技の勝利の棕櫚をもつ彼を、野獣に引き裂かれるよう差し出したのである。
 
 
-> EXEMPLUM EXTERNUM 10. Item Polydamas athleta tempestate speluncam subire coactus [est], nimio et subito incursu aquae labefactata ea ac ruente, ceteris comitibus fuga periculi egressis solus restitit tamquam humeris suis totius ruinae molem sustentaturus, sed pondere omni corpore humano potentiore <op>pressus imbris petitam latebram dementis facti sepulcrum habuit. possunt hi praebere documentum nimio robore membrorum uigorem mentis hebescere, quasi, abnuente natura utriusque boni largitionem, [ne] supra mortalem sit felicitatem eundem et ualentissimum esse et sapientissimum.
+> EXEMPLUM EXTERNUM 10. Item Polydamas athleta tempestate speluncam subire coactus [est], nimio et subito incursu aquae labefactata ea ac ruente, ceteris comitibus fuga periculi egressis solus restitit tamquam humeris suis totius ruinae molem sustentaturus, sed pondere omni corpore humano potentiore \<op>pressus imbris petitam latebram dementis facti sepulcrum habuit. possunt hi praebere documentum nimio robore membrorum uigorem mentis hebescere, quasi, abnuente natura utriusque boni largitionem, [ne] supra mortalem sit felicitatem eundem et ualentissimum esse et sapientissimum.
 
 【外国の例10】同様に競技者ポリュダマスは、嵐のために洞窟に入ることを余儀なくされたが、水の過度の突然の流入によって洞窟が揺らいで崩れ落ちたとき、ほかの仲間たちが逃げて危険から出て行ったのに、ただ一人留まった。あたかも自分の肩で崩落全体の重みを支えようとするかのように。しかし人間のいかなる身体よりも強い重みに押しつぶされ、雨を避けるために求めた隠れ家を、狂った行為の墓としたのである。これらの人々は、四肢の過度の強さによって心の活力が鈍ることの教訓を与えうる。あたかも自然が両方の善きものを惜しみなく与えることを拒み、同じ人が最も強く同時に最も賢いことは人間の幸福を超えることであるかのように。
 
@@ -695,17 +695,17 @@
 【はじめに】さて、偶然による、また男らしい、さらにはいくらか無謀な人生からの退出について語ってきたので、今度は無気力で女々しい退出を評価にかけよう。その比較そのものによって、時には死への欲求が生への欲求よりも、いかに勇敢であるばかりかいかに賢明であるかが明らかになるように。
 
 
-> EXEMPLUM 1. M'. Aquilius, cum sibi gloriose <extingui> posset, Mithridati maluit turpiter seruire. quem non<ne> aliquis merito dixerit Pontico supplicio quam Romano imperio digniorem, quoniam conmisit ut priuatum obprobium publicus rubor existeret?
+> EXEMPLUM 1. M'. Aquilius, cum sibi gloriose \<extingui> posset, Mithridati maluit turpiter seruire. quem non\<ne> aliquis merito dixerit Pontico supplicio quam Romano imperio digniorem, quoniam conmisit ut priuatum obprobium publicus rubor existeret?
 
 【例1】マニウス・アクィリウスは、栄光ある仕方で命を絶つことができたのに、ミトリダテスに恥ずべき仕方で隷属することを選んだ。私的な恥辱を公の赤面とならしめたのであるから、彼はローマの命令権よりもポントスの処刑にふさわしいと言われても当然ではないか。
 
 
-> EXEMPLUM 2. Cn. quoque Carbo magnae uerecundiae est Latinis annalibus. tertio in consulatu suo iussu Pompei in Sicilia ad supplicium ductus petiit a militibus demisse et flebiliter ut sibi aluum leuare prius quam expiraret liceret, quo miserrimae lucis usu diutius frueretur, eo <us>que moram trahens, donec caput eius sordido in loco sedentis abscideretur. ipsa uerba tale flagitium narrantis secum luctantur, nec silentio amica, quia occultari non meretur, neque relationi familiaria, quia dictu fastidienda sunt.
+> EXEMPLUM 2. Cn. quoque Carbo magnae uerecundiae est Latinis annalibus. tertio in consulatu suo iussu Pompei in Sicilia ad supplicium ductus petiit a militibus demisse et flebiliter ut sibi aluum leuare prius quam expiraret liceret, quo miserrimae lucis usu diutius frueretur, eo \<us>que moram trahens, donec caput eius sordido in loco sedentis abscideretur. ipsa uerba tale flagitium narrantis secum luctantur, nec silentio amica, quia occultari non meretur, neque relationi familiaria, quia dictu fastidienda sunt.
 
 【例2】グナエウス・カルボもまた、ラテン語の年代記にとって大きな恥である。三度目の執政官職にあったとき、ポンペイウスの命令でシキリアにおいて処刑に引き立てられ、息絶える前に腹を軽くすることを許してくれるよう、卑屈に涙ながらに兵士たちに求めた。最も惨めな光をより長く享受するためである。そうして彼は時間を引き延ばし、ついには汚い場所に座っているところで首を切り落とされた。このような恥辱を語る言葉そのものが、自らと格闘している。隠されるに値しないので沈黙とは相容れず、口にするのも厭わしいので記述にもなじまないのである。
 
 
-> EXEMPLUM 3. Quid, <D.> Brutus exiguom et infelix momentum uitae quanto dedecore emit! qui a Furio, quem ad eum occidendum Antonius miserat, conprehensus, non solum ceruicem gladio subtraxit, sed etiam constantius eam praebere admonitus ipsis his uerbis iurauit: 'ita uiuam, dabo'. <o> cunctationem fati aerumnosam! o iurandi stolidam fidem! sed hos tu furores inmoderata retinendi spiritus dulcedo subicis sanae rationis modum expugnando, quae uitam diligere, mortem non timere praecepit.
+> EXEMPLUM 3. Quid, <D.> Brutus exiguom et infelix momentum uitae quanto dedecore emit! qui a Furio, quem ad eum occidendum Antonius miserat, conprehensus, non solum ceruicem gladio subtraxit, sed etiam constantius eam praebere admonitus ipsis his uerbis iurauit: 'ita uiuam, dabo'. \<o> cunctationem fati aerumnosam! o iurandi stolidam fidem! sed hos tu furores inmoderata retinendi spiritus dulcedo subicis sanae rationis modum expugnando, quae uitam diligere, mortem non timere praecepit.
 
 【例3】さて、デキムス・ブルトゥスは、わずかな不幸な人生の一瞬を、なんと大きな不名誉によって買ったことか。アントニウスが彼を殺すために送ったフリウスに捕らえられると、彼は剣から首を引っ込めたばかりか、もっと毅然と首を差し出すよう促されると、まさにこの言葉で誓った。「命にかけて、差し出そう」。ああ、運命の惨めな遅延よ。ああ、誓いの愚かな信義よ。しかし、命を保とうとする抑えのない甘美さよ、お前は健全な理性の節度を攻め落とすことによって、これらの狂気をもたらすのである。理性は、生を愛し、死を恐れないことを教えているのに。
 
@@ -740,7 +740,7 @@
 第14章　容姿の類似について
 
 
-> INITIUM. De similitudine autem oris et totius corporis altiore doctrina praediti subtilius disputant, eorumque alii in ea sunt opinione ut existiment illam origini et contextui sanguinis respondere, nec paruum argumentum ex ceteris animalibus trahunt, quae fere gignentibus similia nascuntur. alii negant hanc esse certam naturae legem, sed species mortalium, prout fortuita sors conceptionis obtulit, attribui, atque ideo plerumque ex speciosis deformis et ex robustis inualidos partus edi. <igi>tur, quoniam ista quaestio in ambiguo uersatur, pauca inter alienos conspectae similitudinis exempla referemus.
+> INITIUM. De similitudine autem oris et totius corporis altiore doctrina praediti subtilius disputant, eorumque alii in ea sunt opinione ut existiment illam origini et contextui sanguinis respondere, nec paruum argumentum ex ceteris animalibus trahunt, quae fere gignentibus similia nascuntur. alii negant hanc esse certam naturae legem, sed species mortalium, prout fortuita sors conceptionis obtulit, attribui, atque ideo plerumque ex speciosis deformis et ex robustis inualidos partus edi. \<igi>tur, quoniam ista quaestio in ambiguo uersatur, pauca inter alienos conspectae similitudinis exempla referemus.
 
 【はじめに】顔つきと身体全体の類似については、より深い学識を備えた人々がより精緻に論じている。そのある者たちは、それが生まれと血のつながりに対応すると考え、たいてい親に似て生まれてくる他の動物から少なからぬ論拠を引き出している。他の者たちは、これは自然の確かな法ではなく、人間の容姿は受胎の偶然の巡り合わせがもたらすままに割り当てられるのであり、それゆえしばしば美しい者から醜い子が、頑健な者から虚弱な子が生まれるのだと言う。それゆえ、この問題は不確かなままにあるので、他人同士の間に見られた類似の例をいくつか記すことにしよう。
 
@@ -755,7 +755,7 @@
 【例2】この偶然の戯れは、いわば遺伝のように彼にまで及んだ。すなわち彼の父もまた、自分の料理人メノゲネスに非常によく似ていると見なされたので、武勇においても最も強力で気性も猛々しいこの人物が、その卑しい名を自分から追い払うことができなかったのである。
 
 
-> EXEMPLUM 3. Eximiae uero nobilitatis adulescens Cornelius Scipio, cum plurimis et clarissimis familie suae cognominibus abundaret, in seruilem Serapionis appellationem uulgi sermone inpactus est, quod huiusce nominis uictimari <per>quam similis erat. neque illi aut morum probitas aut respectus tot imaginum quo minus hac contumelia aspergeretur opitulata sunt.
+> EXEMPLUM 3. Eximiae uero nobilitatis adulescens Cornelius Scipio, cum plurimis et clarissimis familie suae cognominibus abundaret, in seruilem Serapionis appellationem uulgi sermone inpactus est, quod huiusce nominis uictimari \<per>quam similis erat. neque illi aut morum probitas aut respectus tot imaginum quo minus hac contumelia aspergeretur opitulata sunt.
 
 【例3】また並外れて高貴な若者コルネリウス・スキピオは、一族の数多くの最も名高い異名に恵まれていたにもかかわらず、民衆の話の中で、セラピオという奴隷の呼び名を押しつけられた。その名をもつ生贄係に非常によく似ていたからである。品性の誠実さも、かくも多くの祖先の肖像への顧慮も、彼がこの侮辱を浴びせられるのを防ぐ助けとはならなかった。
 
@@ -780,7 +780,7 @@
 【外国の例2】また豊かで激しい雄弁をもつ弁論家ミュラサのヒュブレアスについて、全アシアの目は、体育場の垢かきを集めていたキュメの人々の奴隷を、ほとんど実の兄弟であるとみなした。それほどまでに二人は顔の線とすべての四肢において等しかったのである。
 
 
-> EXEMPLUM EXTERNUM 3. Ille uero, quem in Sicilia prouinciae <rect>oris admodum similem fuisse constat, petulantis animi: pro consule enim dicente mirari se quapropter sui tam similis esset, cum pater suus in eam prouinciam numquam accessisset, "at meus" inquit "Romam accessit:" ioco namque lacessitam matris suae pudicitiam inuicem suspicione in matrem eius reiecta audacius quam uirgis et securibus subiecto conueniebat ultus est.
+> EXEMPLUM EXTERNUM 3. Ille uero, quem in Sicilia prouinciae \<rect>oris admodum similem fuisse constat, petulantis animi: pro consule enim dicente mirari se quapropter sui tam similis esset, cum pater suus in eam prouinciam numquam accessisset, "at meus" inquit "Romam accessit:" ioco namque lacessitam matris suae pudicitiam inuicem suspicione in matrem eius reiecta audacius quam uirgis et securibus subiecto conueniebat ultus est.
 
 【外国の例3】一方、シキリアで属州の総督に非常によく似ていたことが知られている男は、厚かましい心の持ち主であった。前執政官が、自分の父は一度もこの属州に来たことがないのに、なぜお前は自分にこれほど似ているのか不思議だと言うと、その男は「しかし私の父はローマに行ったことがあります」と言った。冗談によって挑発された自分の母の貞節に対して、逆に相手の母に嫌疑を投げ返すことによって、鞭と斧に服する者にふさわしい以上に大胆に報復したのである。
 
@@ -815,7 +815,7 @@
 【例4】トレベッリウス・カルカは、なんと断固としてクロディウスであると称したことか。そして彼の財産をめぐって争っているあいだ、かくも好意をもって百人法廷に降りて行ったので、国民の興奮が正しく公正な判決の入る余地をほとんど残さないほどであった。それでもその審理において、裁判官たちの良心は、原告の誣告にも平民の暴力にも屈しなかったのである。
 
 
-> EXEMPLUM 5. Multo fortius ille, qui Cornelio Sulla rerum potiente in domum Cn. Asini Dionis inrupit filiumque eius patriis penatibus expulit uociferando non illum, sed se Dione esse procreatum. uerum postquam a Sullana uiolentia Caesariana aequitas <rem publicam> reduxit, gubernacula Romani imperii iustiore principe obtinente in publica custodia spiritum posuit.
+> EXEMPLUM 5. Multo fortius ille, qui Cornelio Sulla rerum potiente in domum Cn. Asini Dionis inrupit filiumque eius patriis penatibus expulit uociferando non illum, sed se Dione esse procreatum. uerum postquam a Sullana uiolentia Caesariana aequitas \<rem publicam> reduxit, gubernacula Romani imperii iustiore principe obtinente in publica custodia spiritum posuit.
 
 【例5】はるかに大胆であったのは、コルネリウス・スッラが権力を握っていたとき、グナエウス・アシニウス・ディオの家に押し入り、ディオから生まれたのはあの息子ではなく自分であると叫んで、彼の息子を父の家から追い出した男である。しかしカエサルの公正がスッラの暴力から国家を連れ戻し、より正しい元首がローマの支配の舵を取ると、彼は公の牢獄で息を引き取った。
 
@@ -825,7 +825,7 @@
 【外国の例1】同じ国家の統治者のもとで、メディオラヌムにおいても、同様の嘘における女の無謀さが抑えられた。ある女が、火事で死んだと誤って信じられていたルブリアであると称して、自分に何の関わりもない財産に割り込もうとし、しかもその地方の輝かしい証人たちにも、アウグストゥスの随員の好意にも事欠かなかったが、カエサルの揺るがぬ不屈さのゆえに、邪悪な企ては空しく終わったのである。
 
 
-> EXEMPLUM EXTERNUM 2. Idem barbarum quendam ob eximiam similitudinem Cappadociae regnum adfectantem, tamquam Ari<ar>athes esset, quem a M. Antonio interemptum luce clarius erat, quamquam paene totius orientis ciuitatium et gentium credula suffragatione fultum caput imperio dementer inminens iusto inpendere supplicio coegit.
+> EXEMPLUM EXTERNUM 2. Idem barbarum quendam ob eximiam similitudinem Cappadociae regnum adfectantem, tamquam Ari\<ar>athes esset, quem a M. Antonio interemptum luce clarius erat, quamquam paene totius orientis ciuitatium et gentium credula suffragatione fultum caput imperio dementer inminens iusto inpendere supplicio coegit.
 
 【外国の例2】同じ方は、きわめてよく似ていることを理由に、マルクス・アントニウスによって殺されたことが日の光よりも明らかなアリアラテスであると称してカッパドキアの王国を狙ったある異民族の男を、東方のほとんどすべての国家と民族との信じやすい支持に支えられていたにもかかわらず、狂気じみて支配を脅かしたその首を、正当な処刑に服させたのである。
 

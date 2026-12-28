@@ -25,7 +25,7 @@
 BGU 第13巻、2286（デューク大学パピルス文書データバンク）。
 
 
-> r ἔτους δ [Φαῶφι η] | διέγ[ρ](αψεν) Αὐρη[λίῳ .....] | πρεσβυτέρῳ ὑ(πὲρ) ζυτ(ηρᾶς) [καὶ] | ἄλ(λων) εἰδῶν το̣[ῦ αὐτοῦ] | ἔτους Α[ὐρήλ(ιος) - ca. ? - ] | (δραχμὰς) τέσσα[ρας (γίνονται) (δραχμαὶ) δ]
+> r ἔτους δ [Φαῶφι η] | διέγ[ρ]\(αψεν) Αὐρη[λίῳ .....] | πρεσβυτέρῳ ὑ(πὲρ) ζυτ(ηρᾶς) [καὶ] | ἄλ(λων) εἰδῶν το̣[ῦ αὐτοῦ] | ἔτους Α[ὐρήλ(ιος) - ca. ? - ] | (δραχμὰς) τέσσα[ρας (γίνονται) (δραχμαὶ) δ]
 
 〔ギリシア語本文〕表面：第4年［ファオフィ月8日］。アウレ［リウス……］は、長老アウレ［リウス……］に、同年のビール税およびその他の種目として4ドラクマ、［計4ドラクマ］を支払った。
 
@@ -369,7 +369,7 @@ Cockle, The Oxyrhynchus Papyri, L, London, 1983, n. 3591 ; Cowey, ZPE, 75, 1988,
 （V. アランジオ＝ルイス『ユスティニアヌス前ローマ法源』第3巻、フィレンツェ、1943年、452-453頁、第142番）。
 
 
-> Latin text Imp(eratore) d(omino) n(ostro) Antonino III et Comaszone II cos. | IIII Nonas Martias. Valerius Valentinus agri|mensor pr<a>efecti <A>egypti susc[epi] uinum | sextaria kastresia sexcenta qu[ad]ragin||ta <a> Tito Flauio Valeriano euteniarca | [O]xsoriciton poleis, qui .I. et pretium | [dedi] in sextario kastrese uno o|[b]olos quaternos plenos. Actum | [die] et cos. s(upra)s(criptis).
+> Latin text Imp(eratore) d(omino) n(ostro) Antonino III et Comaszone II cos. | IIII Nonas Martias. Valerius Valentinus agri|mensor pr\<a>efecti \<A>egypti susc[epi] uinum | sextaria kastresia sexcenta qu[ad]ragin||ta \<a> Tito Flauio Valeriano euteniarca | [O]xsoriciton poleis, qui .I. et pretium | [dedi] in sextario kastrese uno o|[b]olos quaternos plenos. Actum | [die] et cos. s(upra)s(criptis).
 
 ラテン語本文。我らの主インペラトル・アントニヌスが3度目、コマゾンが2度目の執政官の年、3月ノナエの4日前（3月4日）。私エジプト長官の測量士ウァレリウス・ウァレンティヌスは、オクシュリュンコス市の食糧管理官（エウテニアルケス）ティトゥス・フラウィウス・ウァレリアヌスから、軍用セクスタリウスで640セクスタリウスのぶどう酒を受け取り……、また代金として、軍用1セクスタリウスにつき完全な4オボロスを［支払った］。上記の［日］と執政官の年に作成。
 
@@ -428,7 +428,7 @@ Norsa, Raccolta di Scritti in onore di Giacomo Lumbroso, Milano, 1925, pp. 319-3
 （外側の書面）
 
 
-> Marcus Aurel[iu]s [A]mmonion Lu|pergu Sarapionis ex m[atr]e Terheut<<a>>e | ab Hermupoli M[aio]r(e) antiqua et splend(ida) | Helenen ancillam suam vernam | annorum circiter X[X]XIIII inter ami||[c]os manumisit liberamque esse ius|[si]t, et accepit pr[o] liber[t]ate eius ab | Aurelio Aletis Inaroutis a vico Tisicheos | nomi Hermupolitu dr(achmas) Aug(ustas) dua milia | ducentas, quas et ipse Ales Inaroutis do||navit Helene liberta(e) supra scripta(e). | Actum Hermupoli Maior(e) antiqua | et splend(ida), VII<I> Kal(endas) Augustas Grato | et Seleuco co(n)s(ulibus), anno IIII Imp(eratoris) Caesaris | Marci Aureli Antonini Pii Felicis Aug(usti) || mense Mesore die I.
+> Marcus Aurel[iu]s [A]mmonion Lu|pergu Sarapionis ex m[atr]e Terheut<\<a>>e | ab Hermupoli M[aio]r(e) antiqua et splend(ida) | Helenen ancillam suam vernam | annorum circiter X[X]XIIII inter ami||[c]os manumisit liberamque esse ius|[si]t, et accepit pr[o] liber[t]ate eius ab | Aurelio Aletis Inaroutis a vico Tisicheos | nomi Hermupolitu dr(achmas) Aug(ustas) dua milia | ducentas, quas et ipse Ales Inaroutis do||navit Helene liberta(e) supra scripta(e). | Actum Hermupoli Maior(e) antiqua | et splend(ida), VII\<I> Kal(endas) Augustas Grato | et Seleuco co(n)s(ulibus), anno IIII Imp(eratoris) Caesaris | Marci Aureli Antonini Pii Felicis Aug(usti) || mense Mesore die I.
 
 ヘルモポリス・マイオル（古き輝かしき市）の、母テルヘウテス、サラピオンの孫ルペルクスの子マルクス・アウレリウス・アンモニオンは、約34歳の家生まれの自分の女奴隷ヘレネを友人の間で解放し、彼女が自由であるべきことを命じた。そして彼女の自由の代価として、ヘルモポリス州ティシキス村のイナロウスの子アウレリウス・アレスから2200アウグストゥス・ドラクマを受け取った。この金額は、アレス・イナロウティス自身が上記の解放奴隷ヘレネに贈与したものである。古き輝かしきヘルモポリス・マイオルにおいて、グラトゥスとセレウクスが執政官の年、8月カレンダエの8日前（7月25日）、皇帝カエサル・マルクス・アウレリウス・アントニヌス・ピウス・フェリクス・アウグストゥスの第4年、メソレ月1日に作成。
 
@@ -576,7 +576,7 @@ AE 1904, n. 217 ; de Ricci, PSBA, 26, 1904, pp. 145 ss. ; Wilcken, APF, 3, 1906,
 M. Chr. 362 = CPL 172 = Jur. Pap. 8（デューク大学パピルス文書データバンク）。
 
 
-> Marcus Aurel[iu]s [A]mmonion Lu|pergu Sarapionis ex m[atr]e Terheutae | ab Hermupoli m[aio]r(e) antiqua et splend(ida) | Helenen ancillam suam vernam | annorum circiter x[x]xiiii inter ami|[c]os manumisit liberamque esse ius|[si]t et accepit pr[o] liber[t]ate eius ab | Aurelio Aletis Inaroutis a vico Tisicheos | nomi Hermupolitu dr(achmas) Aug(ustas) dua millia | ducentas quas et ipse Ales Inaroutis don|avit Helen<a>e liberta(e) supra scripta(e). | actum Hermupoli maior(e) antiqua | et splend(ida) vii Kal(endas) Augustas Grato | et Seleuco co(n)s(ulibus) anno iiii Imp(eratoris) Caesaris | Marci Aureli Antonini Pii Felicis Aug(usti) | mense Mesore die i. | Μᾶρκος Αὐρήλιος | Ἀμμωνίων Λουπέργου Σαραπίωνος Ἑλένην δού-|λην μου οἰκογενῆ ὡς (ἐτῶν) λδ μεταξὺ φίλων ἠλευ-|θέρωσα καὶ ἔσχον ὑπὲρ λύτρ[ω]ν αὐτῆς δραχμὰς | σεβαστὰς δισχιλίας διακοσία[ς παρὰ Α]ὐρηλίου Ἁλῆτος | Ἱναροοῦτος ὡς πρόκειται. Α[ὐρ]ήλιος Ἁλῆς Ἱναρω-|οῦτος ἐξωδίασα τὰς τοῦ ἀργυρίου δραχμὰς δισ-|χιλίας διακοσίας καὶ οὐ μετελεύσομαι Ἑλένην | τὴν προκιμένην ἀπελευθέραν. Αὐρήλιος Ἀμ-|μώνιος Ἑρμείνου ἔγρα(ψα) ὑπ(ὲρ) αὐτ(οῦ) μὴ εἰδό(τος) γρά(μματα).
+> Marcus Aurel[iu]s [A]mmonion Lu|pergu Sarapionis ex m[atr]e Terheutae | ab Hermupoli m[aio]r(e) antiqua et splend(ida) | Helenen ancillam suam vernam | annorum circiter x[x]xiiii inter ami|[c]os manumisit liberamque esse ius|[si]t et accepit pr[o] liber[t]ate eius ab | Aurelio Aletis Inaroutis a vico Tisicheos | nomi Hermupolitu dr(achmas) Aug(ustas) dua millia | ducentas quas et ipse Ales Inaroutis don|avit Helen\<a>e liberta(e) supra scripta(e). | actum Hermupoli maior(e) antiqua | et splend(ida) vii Kal(endas) Augustas Grato | et Seleuco co(n)s(ulibus) anno iiii Imp(eratoris) Caesaris | Marci Aureli Antonini Pii Felicis Aug(usti) | mense Mesore die i. | Μᾶρκος Αὐρήλιος | Ἀμμωνίων Λουπέργου Σαραπίωνος Ἑλένην δού-|λην μου οἰκογενῆ ὡς (ἐτῶν) λδ μεταξὺ φίλων ἠλευ-|θέρωσα καὶ ἔσχον ὑπὲρ λύτρ[ω]ν αὐτῆς δραχμὰς | σεβαστὰς δισχιλίας διακοσία[ς παρὰ Α]ὐρηλίου Ἁλῆτος | Ἱναροοῦτος ὡς πρόκειται. Α[ὐρ]ήλιος Ἁλῆς Ἱναρω-|οῦτος ἐξωδίασα τὰς τοῦ ἀργυρίου δραχμὰς δισ-|χιλίας διακοσίας καὶ οὐ μετελεύσομαι Ἑλένην | τὴν προκιμένην ἀπελευθέραν. Αὐρήλιος Ἀμ-|μώνιος Ἑρμείνου ἔγρα(ψα) ὑπ(ὲρ) αὐτ(οῦ) μὴ εἰδό(τος) γρά(μματα).
 
 （ラテン語）ヘルモポリス・マイオル（古き輝かしき市）の、母テルヘウテス、サラピオンの孫ルペルクスの子マルクス・アウレリウス・アンモニオンは、約34歳の家生まれの自分の女奴隷ヘレネを友人の間で解放し、彼女が自由であるべきことを命じた。そして彼女の自由の代価として、ヘルモポリス州ティシキス村のイナロウスの子アウレリウス・アレスから2200アウグストゥス・ドラクマを受け取った。この金額は、アレス・イナロウティス自身が上記の解放奴隷ヘレネに贈与したものである。古き輝かしきヘルモポリス・マイオルにおいて、グラトゥスとセレウクスが執政官の年、8月カレンダエの7日前（7月26日）、皇帝カエサル・マルクス・アウレリウス・アントニヌス・ピウス・フェリクス・アウグストゥスの第4年、メソレ月1日に作成。  
 〔ギリシア語本文〕サラピオンの孫ルペルクスの子、私マルクス・アウレリウス・アンモニオンは、約34歳の家生まれの私の女奴隷ヘレネを友人の間で解放し、彼女の身請け代として、イナロウスの子アウレリウス・アレスから、上記のとおり2200アウグストゥス・ドラクマを受け取った。イナロウスの子、私アウレリウス・アレスは2200銀ドラクマを支払い、上記の解放奴隷ヘレネを追及しない。ヘルミノスの子、私アウレリウス・アンモニオスが、文字を知らない彼のために書いた。
@@ -1073,7 +1073,7 @@ Kenyon, Greek Papyri in the British Museum, III, London, 1907, n. 940 ; Eger, Zu
 （V. アランジオ＝ルイス『ユスティニアヌス前ローマ法源』第3巻、フィレンツェ、1943年、510-513頁、第165番）。
 
 
-> H e r c u l i s a c r u m p o s u i t | P. Clodius Fortunatus q(uin)q(uennalis) perpetuus huius loci. | Interlocutiones | Aeli Floriani, Herenni Modestini et Faltoni | Res<ti>tutiani, praef(ectorum) vigil(um) p(erfectissimorum) v(irorum), || Florianus d(ixit) : ‘ Quantum ad formam a me datam perti|net, quoniam me convenis, de hoc inprimis tractan|dum est. Ita interlocutum me scio esse hesterna | die : docere partem diversam oportere hoc | ex sacra auctoritate descendere, ut pensiones || non dependerentur : et respondit se quibus|cumque rationibus posse ostendere, hoc | ex sacra auctoritate observari ; et hodie hoc | dicit : ex eo tempore, inquit, ex quo Augustus | rem publicam obtinere coepit, usque in hodiernum || [num]quam haec loca pensiones pensitasse ’. | Et infra. Florianus d(ixit) : ‘ Vidi locum dedicatum | imaginibus sacris ’.
+> H e r c u l i s a c r u m p o s u i t | P. Clodius Fortunatus q(uin)q(uennalis) perpetuus huius loci. | Interlocutiones | Aeli Floriani, Herenni Modestini et Faltoni | Res\<ti>tutiani, praef(ectorum) vigil(um) p(erfectissimorum) v(irorum), || Florianus d(ixit) : ‘ Quantum ad formam a me datam perti|net, quoniam me convenis, de hoc inprimis tractan|dum est. Ita interlocutum me scio esse hesterna | die : docere partem diversam oportere hoc | ex sacra auctoritate descendere, ut pensiones || non dependerentur : et respondit se quibus|cumque rationibus posse ostendere, hoc | ex sacra auctoritate observari ; et hodie hoc | dicit : ex eo tempore, inquit, ex quo Augustus | rem publicam obtinere coepit, usque in hodiernum || [num]quam haec loca pensiones pensitasse ’. | Et infra. Florianus d(ixit) : ‘ Vidi locum dedicatum | imaginibus sacris ’.
 
 ヘラクレスに捧ぐ。この場所の終身の5年目の長、プブリウス・クロディウス・フォルトゥナトゥスが設置した。  
 最も完全なる人々（perfectissimi viri）、夜警長官アエリウス・フロリアヌス、ヘレンニウス・モデスティヌス、ファルトニウス・レスティトゥティアヌスの中間判断（interlocutiones）。  

@@ -698,7 +698,7 @@ conserved at Heidelberg, Germany ( Pap. Inv. 1000 ).
 11.　「銅・銀・金を鋳造し打刻すること」
 
 
-> 12. 1. N. Q. Q. iustis nuptiis quaesitos quaesitas.
+> 12. 1\. N. Q. Q. iustis nuptiis quaesitos quaesitas.
 
 12.　「正式の婚姻によって得られた息子たち・娘たち」
 
@@ -1982,7 +1982,7 @@ Gradenwitz, ZSS, 9, 1888, pp. 595 ss. ; Pfaff & Hofmann, Mittheilungen aus der S
 II。
 
 
-> FERE 9 VERSUS DESUNT Gai. Inst. IV, 68-72a (68) . . . . . . . . . . . . . . . . . . . . . . . . . de]ductum ue[ro ad condemnationem ponitur,] quo loco plus [petenti periculum non interueni]t, utique b<onorum> e<mptore> [agente, qui licet de certa pecun]ia agat, incer[ti tamen condemnationem conci]pit. (69) Quia ta[men superius mentionem habuimu]s de actione, [qua in peculium filiorum seruo]rumque ageretur, [opus est, ut de hac actione et de ce]teris, quae in eorum[dem nomine in parentes domino]sue dari licet, deli[gentius admoneamus. (70) In primis itaqu]e si iussu patris [dominiue negotium gestum erit, in sol]idum prae[tor actionem in patrem dominumue com]parauit, [et recte, quia qui ita negotium gerit] magis patros [dominiue quam filii seruiue fidem se]quitur. (71) Eadem [ratione comparauit duas alias actiones exercit]oriam et in[stitoriam Tunc autem exercitoria lo]cum habet, cum pa[ter dominusue filium seruumu]e magistrum [naui praeposuerit, et quid cum eo eiu]s rei gratia, cui praepo[situs fuerit, negotium gestum e]rit. Cum enim ea qu[oque res ex uoluntate patris domin]iue contrahi uid[eatur, aequissimum esse uisum est in soli]dum actionem da[ri. Quin etiam licet extraneum quis]que magistrum na[ui praeposuerit siue seruum sive libe]rum, exercitor[ia actio in eum redditur. Ideo exerci]toria autem appel[latur, quia exercitor uocatur] is, ad quem cotidianus [nauis quaestus peruenit. Insti]toria uero formula [tum locum [habet, cum quis tabern]ae aut cuilibet nego[tiationi filium seruum suum] ue[l] quemlibet extra[neum siue seruum siue liberum p]raeposuerit et quis [cum eo eius rei gratia cui praeposit]us est contractum [fuerit. Id]eo autem institut[oria uocatur, quia [qui tabernae pra]e[ponitur] institor [appellatur. Qu]ae et i[psa for]mula in solidum est. (72) Praeterea t[ri]butoria [quoque] actio in patrem dominumue constitu[t]a est, [cum] f[i]l[ius s]eruosue ex peculiari merce sciente pa[t]re dominoq[u]e [n]egotietur. Nam si quis eius rei gr[a]tia c[um eo co]ntractum fuerit praetor ita ius dicit, ut quidq[uid in his] mercibus erit quod inde receptum erit, ita p[ater d]ominusue inter s[e], si quid debebitur, et ceteros c[re]ditores pro rata portione distribuunt. Et si cre[dito]res querantur minus sibi distributum, quam opor[te]ret, in id quod deest hanc eis actionem pollicetur, [quae, u]t diximus, tributoria uocatur. (72a) Est etiam de p[eculio e]t de in rem uerso actio a praetore constitu[ta. Lice]t enim negotium ita gestum sit cu[m] filio se[ruoue, ut] neque uoluntas neque consens[us] patri[s dominiue inte]ruenerit, si quid tam[en ex e]a re, q[uae cum illis gest]a est, in rem patris dom[iniue u]ers[um sit, quatenus in rem eius] uers[u]m fuerit, eate[nus datur actio. Versum autem quid sit, eget pl]ena interpr[e]t[a]t[i]o[ne. At si nihil sit uersum, praeto]r dat action[em DUMTAXAT DE PECULIO, et edictum ut]itur his uer[bis. Quod ed]ictum loquitur et de eo, qui dolo malo peculium a[demerit. Si igitur uerbi gratia ex XS. X, quae seruus tu]us a me [mutua accepit, creditori tuo HS. V soluerit] aut rem [necessariam, puta familiae cibaria HS. V emerit] et re[l]i[qua V quolibet modo comsumpserit, pro V quidem] i[n solidum damnari debes, pro ceteris uero V eatenus,] q[uatenus in peculio sit. Ex quo scilicet apparet] s[i tota XS. X in rem tuam uersa fuerint, tota me HS.] X [consequi posse.] (73).
+> FERE 9 VERSUS DESUNT Gai. Inst. IV, 68-72a (68) . . . . . . . . . . . . . . . . . . . . . . . . . de]ductum ue[ro ad condemnationem ponitur,] quo loco plus [petenti periculum non interueni]t, utique b\<onorum> e\<mptore> [agente, qui licet de certa pecun]ia agat, incer[ti tamen condemnationem conci]pit. (69) Quia ta[men superius mentionem habuimu]s de actione, [qua in peculium filiorum seruo]rumque ageretur, [opus est, ut de hac actione et de ce]teris, quae in eorum[dem nomine in parentes domino]sue dari licet, deli[gentius admoneamus. (70) In primis itaqu]e si iussu patris [dominiue negotium gestum erit, in sol]idum prae[tor actionem in patrem dominumue com]parauit, [et recte, quia qui ita negotium gerit] magis patros [dominiue quam filii seruiue fidem se]quitur. (71) Eadem [ratione comparauit duas alias actiones exercit]oriam et in[stitoriam Tunc autem exercitoria lo]cum habet, cum pa[ter dominusue filium seruumu]e magistrum [naui praeposuerit, et quid cum eo eiu]s rei gratia, cui praepo[situs fuerit, negotium gestum e]rit. Cum enim ea qu[oque res ex uoluntate patris domin]iue contrahi uid[eatur, aequissimum esse uisum est in soli]dum actionem da[ri. Quin etiam licet extraneum quis]que magistrum na[ui praeposuerit siue seruum sive libe]rum, exercitor[ia actio in eum redditur. Ideo exerci]toria autem appel[latur, quia exercitor uocatur] is, ad quem cotidianus [nauis quaestus peruenit. Insti]toria uero formula [tum locum [habet, cum quis tabern]ae aut cuilibet nego[tiationi filium seruum suum] ue[l] quemlibet extra[neum siue seruum siue liberum p]raeposuerit et quis [cum eo eius rei gratia cui praeposit]us est contractum [fuerit. Id]eo autem institut[oria uocatur, quia [qui tabernae pra]e[ponitur] institor [appellatur. Qu]ae et i[psa for]mula in solidum est. (72) Praeterea t[ri]butoria [quoque] actio in patrem dominumue constitu[t]a est, [cum] f[i]l[ius s]eruosue ex peculiari merce sciente pa[t]re dominoq[u]e [n]egotietur. Nam si quis eius rei gr[a]tia c[um eo co]ntractum fuerit praetor ita ius dicit, ut quidq[uid in his] mercibus erit quod inde receptum erit, ita p[ater d]ominusue inter s[e], si quid debebitur, et ceteros c[re]ditores pro rata portione distribuunt. Et si cre[dito]res querantur minus sibi distributum, quam opor[te]ret, in id quod deest hanc eis actionem pollicetur, [quae, u]t diximus, tributoria uocatur. (72a) Est etiam de p[eculio e]t de in rem uerso actio a praetore constitu[ta. Lice]t enim negotium ita gestum sit cu[m] filio se[ruoue, ut] neque uoluntas neque consens[us] patri[s dominiue inte]ruenerit, si quid tam[en ex e]a re, q[uae cum illis gest]a est, in rem patris dom[iniue u]ers[um sit, quatenus in rem eius] uers[u]m fuerit, eate[nus datur actio. Versum autem quid sit, eget pl]ena interpr[e]t[a]t[i]o[ne. At si nihil sit uersum, praeto]r dat action[em DUMTAXAT DE PECULIO, et edictum ut]itur his uer[bis. Quod ed]ictum loquitur et de eo, qui dolo malo peculium a[demerit. Si igitur uerbi gratia ex XS. X, quae seruus tu]us a me [mutua accepit, creditori tuo HS. V soluerit] aut rem [necessariam, puta familiae cibaria HS. V emerit] et re[l]i[qua V quolibet modo comsumpserit, pro V quidem] i[n solidum damnari debes, pro ceteris uero V eatenus,] q[uatenus in peculio sit. Ex quo scilicet apparet] s[i tota XS. X in rem tuam uersa fuerint, tota me HS.] X [consequi posse.] (73).
 
 約9行欠落。ガイウス『法学提要』第4巻68–72a節。（68）……〔欠文〕……しかし控除されたものは有責判決（の部分）に置かれ、その箇所では過大請求者の危険は生じない。とりわけ財産買受人が訴える場合には、彼は確定金額について訴えるにもかかわらず、不確定の有責判決を構成するのである。（69）しかし我々は上で、息子や奴隷の特有財産に対して訴えられる訴権について言及したので、この訴権について、またそれらの者の名において父や主人に対して与えることが許されるその他の訴権について、より詳しく述べる必要がある。（70）そこでまず、もし父または主人の命令によって取引がなされたならば、法務官は父または主人に対する全額についての訴権を用意した。それは正当である。そのように取引する者は、息子や奴隷の信用よりもむしろ父や主人の信用に従うからである。（71）同じ理由によって、法務官は他の二つの訴権、すなわち船主訴権と支配人訴権を用意した。船主訴権が適用されるのは、父または主人が息子または奴隷を船長として船に置き、彼が置かれたその事柄のために彼と何らかの取引がなされた場合である。この事柄もまた父または主人の意思によって契約されたとみなされるので、全額についての訴権を与えるのが最も衡平であると思われたのである。それどころか、ある者が外部の者を、奴隷であれ自由人であれ、船長として船に置いた場合にも、船主訴権は彼に対して与えられる。船主訴権と呼ばれるのは、船の日々の収益が帰属する者が船主（エクセルキトル）と呼ばれるからである。他方、支配人方式書が適用されるのは、ある者が店舗またはいかなる商売にであれ、自己の息子または奴隷、あるいは奴隷であれ自由人であれいかなる外部の者を置き、その者が置かれた事柄のために彼と契約がなされた場合である。支配人訴権と呼ばれるのは、店舗に置かれる者が支配人（インスティトル）と呼ばれるからである。この方式書もまた全額についてのものである。（72）さらに、息子または奴隷が父または主人の知るところで特有財産の商品によって取引する場合には、父または主人に対して分配訴権もまた定められている。というのは、もしその事柄のために彼と契約がなされたならば、法務官は次のように司法を行う。すなわちそれらの商品の中にあるもの、およびそこから受け取られたものは何でも、父または主人は、もし何かが自分に負われているならば自分と、他の債権者たちとの間で、按分比例で分配する。そしてもし債権者たちが、自分たちに分配されたのが本来あるべきより少ないと苦情を述べるならば、不足分について法務官は彼らにこの訴権を約束する。我々が述べたとおり、これが分配訴権と呼ばれる。（72a）また法務官によって特有財産および転用物についての訴権も定められている。すなわち、息子または奴隷との取引が、父または主人の意思も同意も介在しないようになされたとしても、それにもかかわらず彼らとなされたその取引から何かが父または主人の財産に転用されたならば、転用された限度においてその限度で訴権が与えられる。何が転用されたものであるかは、十分な解釈を要する。しかしもし何も転用されていないならば、法務官は特有財産の限度においてのみ訴権を与え、告示は次の文言を用いる。この告示は、悪意によって特有財産を取り去った者についても述べている。それゆえ、例えば汝の奴隷が私から消費貸借として受け取った1万セステルティウスのうち、5千セステルティウスを汝の債権者に弁済し、あるいは必要な物、例えば奴隷団の食料を5千セステルティウスで購入し、残りの5千をいかなる方法であれ消費したならば、汝は5千については全額について有責判決を受けるべきであり、残りの5千については特有財産にある限度で有責判決を受けるべきである。このことから明らかに、もし1万セステルティウス全部が汝の財産に転用されたならば、私は1万セステルティウス全部を得ることができる。（73）
 
@@ -2408,7 +2408,7 @@ Huschke, Iurisprudentiae anteiustinianae quae supersunt, 5th ed. Leipzig, 1886, 
 断片II。
 
 
-> 1. ...<non eadem nummorum corpora> reddis, quae accepisti, sed aliam pecuniam eiusdem quantitatis. Mutuae autem dari possunt res non aliae, quam quae pondere numero mensura continentur.
+> 1. ...\<non eadem nummorum corpora> reddis, quae accepisti, sed aliam pecuniam eiusdem quantitatis. Mutuae autem dari possunt res non aliae, quam quae pondere numero mensura continentur.
 
 1. ……受け取ったのと＜同じ貨幣そのもの＞を返すのではなく、同じ数量の別の金銭を返すのである。消費貸借として与えられうるのは、重量、数、量によって定まる物に限られる。
 
@@ -2433,7 +2433,7 @@ Huschke, Iurisprudentiae anteiustinianae quae supersunt, 5th ed. Leipzig, 1886, 
 断片IV。
 
 
-> 1. ...quae<dam etiam interdicta sunt tam> adipiscendae quam reciperandae possessionis, qualis sunt interdicta QVEM FVNDVM et QVAM HEREDITATEM. Nam si fundum uel hereditatem ab aliquo petam nec lis defendatur, cogitur ad me transferre possessionem, siue numquam possedi siue ante possedi, deinde amisi possessionem.
+> 1. ...quae\<dam etiam interdicta sunt tam> adipiscendae quam reciperandae possessionis, qualis sunt interdicta QVEM FVNDVM et QVAM HEREDITATEM. Nam si fundum uel hereditatem ab aliquo petam nec lis defendatur, cogitur ad me transferre possessionem, siue numquam possedi siue ante possedi, deinde amisi possessionem.
 
 1. ……＜ある特示命令は＞占有の取得のためのものでもあり回復のためのものでもある。「いかなる土地を」および「いかなる相続財産を」の特示命令がそれである。というのは、もし私がある者から土地または相続財産を請求し、訴訟が防御されないならば、私がかつて一度も占有したことがなくても、以前占有していてその後占有を失ったのであっても、彼は私に占有を移転することを強いられるからである。
 
@@ -2443,7 +2443,7 @@ Huschke, Iurisprudentiae anteiustinianae quae supersunt, 5th ed. Leipzig, 1886, 
 断片V。
 
 
-> 1. ... <Restitutoria et exhibitoria interdicta aut per formulam> arbitrariam explicantur aut per sponsionem, prohibitoria uero semper per sponsionem explicantur.
+> 1. ... \<Restitutoria et exhibitoria interdicta aut per formulam> arbitrariam explicantur aut per sponsionem, prohibitoria uero semper per sponsionem explicantur.
 
 1. ……＜回復的および提示的特示命令は＞仲裁的＜方式書によって＞、または誓約によって処理され、禁止的特示命令は常に誓約によって処理される。
 
@@ -2963,12 +2963,12 @@ PSI 第11巻、1182、I。
 ガイウス『法学提要』第3巻153–154節。
 
 
-> 153. [Dicitur etiam kapitis deminutione solui societatem, quia ciuili ratione kapitis deminu]tio morti c[oaequat<ur>: sed uti]q<ue> si adhuc [<con>sentiant in] s[o]cietatem, noua uidetur incipere societas.
+> 153. [Dicitur etiam kapitis deminutione solui societatem, quia ciuili ratione kapitis deminu]tio morti c[oaequat\<ur>: sed uti]q\<ue> si adhuc [\<con>sentiant in] s[o]cietatem, noua uidetur incipere societas.
 
 153. ［組合は頭格減少によっても解消されると言われる。市民法の理によれば頭格減少は］死と同視されるからである。しかしもし（組合員が）なお組合に同意するならば、新たな組合が始まるとみなされる。
 
 
-> 154. Item si cuius ex sociis bona publice aut priuati<m> uenierint, soluitur societas. Sed ea quidem societas, de qua loquimur, id e<st> q<uae> nudo <con>sensu <con>trahitur, iuris gentium e<st>, itaque i<nter> omne[s] homines naturali ratione consistit. E<st> a<u>t<em> aliud genus societatis proprium ciuium Romanor[um]. Olim enim mortuo patre familias i<nter> suos h<ere>des quaedam erat legitima simul et naturalis soci[e]t[a]s, quae appell[abatur] [ercto non cito, i<d> e<st> dominio] [non diuiso: erct]um enim do[minium e<st>, un]de eru[s] dominus dicitur: ciere a<u>[t<em>] diuidere e<st>: unde c<a>edere et secare et diuidere dicimus. Alii q<uo>q<ue>, qui uolebant eandem habere societatem, poterant id <con>sequi ap<ud> praetorem certa legis actione. In hac a<u>t<em> societate fratrum ceterorumue qui ad exemplum fratrum suorum societatem coierint, illud proprium [era]t, [unus] quod u<el> unus ex sociis communem seruum m<anu>mittendo liberu<m> faciebat et omnibus libertum adquirebat: item unus [rem co]mmunem m<an>c[ipa]<n>[do eius faciebat, qui m<an>cipio accipiebat . . . . . . . . . .] desunt folia duo.
+> 154. Item si cuius ex sociis bona publice aut priuati\<m> uenierint, soluitur societas. Sed ea quidem societas, de qua loquimur, id e\<st> q\<uae> nudo \<con>sensu \<con>trahitur, iuris gentium e\<st>, itaque i\<nter> omne[s] homines naturali ratione consistit. E\<st> a\<u>t\<em> aliud genus societatis proprium ciuium Romanor[um]. Olim enim mortuo patre familias i\<nter> suos h\<ere>des quaedam erat legitima simul et naturalis soci[e]t[a]s, quae appell[abatur] [ercto non cito, i\<d> e\<st> dominio] [non diuiso: erct]um enim do[minium e\<st>, un]de eru[s] dominus dicitur: ciere a\<u>[t\<em>] diuidere e\<st>: unde c\<a>edere et secare et diuidere dicimus. Alii q\<uo>q\<ue>, qui uolebant eandem habere societatem, poterant id \<con>sequi ap\<ud> praetorem certa legis actione. In hac a\<u>t\<em> societate fratrum ceterorumue qui ad exemplum fratrum suorum societatem coierint, illud proprium [era]t, [unus] quod u\<el> unus ex sociis communem seruum m\<anu>mittendo liberu\<m> faciebat et omnibus libertum adquirebat: item unus [rem co]mmunem m\<an>c[ipa]\<n>[do eius faciebat, qui m\<an>cipio accipiebat . . . . . . . . . .] desunt folia duo.
 
 154. 同様に、組合員のいずれかの財産が公にまたは私的に売却されたならば、組合は解消される。しかし我々が述べているこの組合、すなわち裸の合意によって締結される組合は万民法に属し、それゆえすべての人々の間で自然の理によって成立する。しかしローマ市民に固有の別の種類の組合がある。すなわちかつては、家父が死亡すると、自権相続人の間に法定であると同時に自然的なある組合があり、それは［「エルクトゥム・ノン・キトゥム」、すなわち所有権が分割されていない（組合）］と呼ばれた。エルクトゥムとは所有権のことであり、そこから主人（エルス）という語が言われる。キエーレとは分割することであり、そこから我々は切る（カエデレ）、裂く、分けると言う。同じ組合を持つことを望む他の者たちもまた、法務官のもとで一定の法律訴訟によってそれを得ることができた。しかし兄弟たちの、あるいは兄弟の例にならって組合を結んだ他の者たちのこの組合には、次のことが固有であった。すなわち組合員の一人でさえ、共有奴隷を解放することによって自由人とし、全員のために解放奴隷を取得した。同様に一人が共有物を握取行為によって［握取によって受け取る者のものとした……〔欠文〕……］2葉欠落。
 
@@ -2983,52 +2983,52 @@ II.
 ガイウス『法学提要』第3巻167–174節。
 
 
-> 167. [Communem seruum pro dominica parte dominis adquirere certum est, ex]cepto eo, q<uod> uni nomin[a]tim stipuland[o] aut [m<an>ci]pi[o] accipien[do illi soli] adquirit, u<el>u<ti> cum ita stipuletur: TITIO DOMINO MEO DARI SPONDES?, aut cum ita m<an>cipio accipiat: HANC RE<M> EX I<URE> Q<UIRITIUM> LUC<II> TIT<II> DOMINI MEI E<SS>E AIO, EAQUE EI EMPTA EST<O H>OC AERE.
+> 167. [Communem seruum pro dominica parte dominis adquirere certum est, ex]cepto eo, q\<uod> uni nomin[a]tim stipuland[o] aut [m\<an>ci]pi[o] accipien[do illi soli] adquirit, u\<el>u\<ti> cum ita stipuletur: TITIO DOMINO MEO DARI SPONDES?, aut cum ita m\<an>cipio accipiat: HANC RE\<M> EX I\<URE> Q\<UIRITIUM> LUC\<II> TIT\<II> DOMINI MEI E\<SS>E AIO, EAQUE EI EMPTA EST\<O H>OC AERE.
 
 167. ［共有奴隷が主人たちのためにその持分に応じて取得することは確かである。］ただし主人の一人のために名指しで要約し、あるいは握取によって受け取ることによって［その者のみに］取得する場合を除く。例えば「汝は私の主人ティティウスに与えることを誓約するか」と要約する場合、あるいは「私はこの物がクィリーテース法上私の主人ルキウス・ティティウスのものであると主張する。そしてそれはこの銅片をもって彼のために買われたものたるべし」と握取によって受け取る場合である。
 
 
-> 167a. Illud q<uae>ritur, an q<uod> nomen domini adiectum efficit, ide<m> faciat unius ex dominis iussum i<nter>cedens. Nostri praeceptores proinde ei qui iusserit soli adquiri existiman[t, atque si] nominatim ei stip[ulatus] e<ss>et seruus m<an>cipioue quid accepisset: d<iuersae> s<cholae> a<uctores> proinde [utri]sque adquiri putant, [ac si nullius iussum i<nter>uenisset.]
+> 167a. Illud q\<uae>ritur, an q\<uod> nomen domini adiectum efficit, ide\<m> faciat unius ex dominis iussum i\<nter>cedens. Nostri praeceptores proinde ei qui iusserit soli adquiri existiman[t, atque si] nominatim ei stip[ulatus] e\<ss>et seruus m\<an>cipioue quid accepisset: d\<iuersae> s\<cholae> a\<uctores> proinde [utri]sque adquiri putant, [ac si nullius iussum i\<nter>uenisset.]
 
 167a. 主人の名を付加することが生じさせることを、主人の一人の命令の介在も生じさせるかが問われる。我々の師たちは、奴隷がその者のために名指しで要約し、あるいは握取によって何かを受け取った場合と同様に、命じた者のみに取得されると考える。反対学派の著者たちは、［誰の命令も介在しなかった場合と同様に］双方に取得されると考える。
 
 
-> [QUIB<US> MO]DIS SOLUUNTUR [OBLI]GATIONES. R<ubrica>.
+> [QUIB\<US> MO]DIS SOLUUNTUR [OBLI]GATIONES. R\<ubrica>.
 
 ［いかなる方法で］債務が［消滅するか］。表題。
 
 
-> 168. Tollitur a<u>t<em> obligatio praecipue solutione eius q<uod> debeatur. Vnde q<uae>ritur, si quis consentiente creditore aliud pro alio soluerit, utrum ipso iure liberetur, q<uod> nostris praeceptoribus placuit, an ipso iure maneat obligatus, sed adu<er>sus petente<m> p<er> exceptionem doli mali defendi debeat, quod diuersae scholae aucto[rib<us> uis]um est.
+> 168. Tollitur a\<u>t\<em> obligatio praecipue solutione eius q\<uod> debeatur. Vnde q\<uae>ritur, si quis consentiente creditore aliud pro alio soluerit, utrum ipso iure liberetur, q\<uod> nostris praeceptoribus placuit, an ipso iure maneat obligatus, sed adu\<er>sus petente\<m> p\<er> exceptionem doli mali defendi debeat, quod diuersae scholae aucto[rib\<us> uis]um est.
 
 168. 債務はとりわけ負われているものの弁済によって消滅する。それゆえ、ある者が債権者の同意のもとに他の物を代わりに弁済した場合、我々の師たちが考えたように法上当然に免責されるのか、それとも反対学派の著者たちに思われたように、法上当然には債務を負ったままであるが、請求する者に対しては悪意の抗弁によって防御されるべきなのかが問われる。
 
 
-> 169. I[te<m> p<er> a]cceptilationem tollitur obligatio. Acceptilatio a<u>t<em> e<st> u<el>u<t> imaginaria solutio: nam q<uod> ex u[erborum obligatione tibi de]beam, id s[i ue]lis mihi r[e]mi]ttere, p[ot]erit sic f[ieri, ut] patia[ris] haec [uerba] me dic[ere: Q<UOD>] TIBI EG[O PROMIS]I, HABENS[NE] ACCEP[TUM? et tu] respo[n]deas: H[ABEO].
+> 169. I[te\<m> p\<er> a]cceptilationem tollitur obligatio. Acceptilatio a\<u>t\<em> e\<st> u\<el>u\<t> imaginaria solutio: nam q\<uod> ex u[erborum obligatione tibi de]beam, id s[i ue]lis mihi r[e]mi]ttere, p[ot]erit sic f[ieri, ut] patia[ris] haec [uerba] me dic[ere: Q\<UOD>] TIBI EG[O PROMIS]I, HABENS[NE] ACCEP[TUM? et tu] respo[n]deas: H[ABEO].
 
 169. 同様に受領問答によって債務は消滅する。受領問答とはいわば擬制的な弁済である。すなわち私が言語債務に基づいて汝に負っているものを、もし汝が私に免除しようと望むならば、私に次の言葉を言わせることによってそれがなされうる。「私が汝に約束したものを、汝は受け取ったものとして持っているか」。そして汝は「持っている」と答える。
 
 
-> 170. [Qu]o gen[ere, ut] dixim[us, toll]untu[r illae obli]gat[iones], q<uae> in [uerbis . . . eu . . . , non etia]m cete[rae]; [<con>sentaneum enim] est ui[s<um>] uerbis factam obligationem posse aliis uerbis dissolui. Sed id, q<uod> ex alia causa debeatur], [potest in stip]ula[tionem deduci et p<er> ac]cep[tilationem dissol]ui.
+> 170. [Qu]o gen[ere, ut] dixim[us, toll]untu[r illae obli]gat[iones], q\<uae> in [uerbis . . . eu . . . , non etia]m cete[rae]; [\<con>sentaneum enim] est ui[s\<um>] uerbis factam obligationem posse aliis uerbis dissolui. Sed id, q\<uod> ex alia causa debeatur], [potest in stip]ula[tionem deduci et p\<er> ac]cep[tilationem dissol]ui.
 
 170. この種類によっては、我々が述べたとおり、言葉によって（成立する）債務のみが消滅し、その他の債務は消滅しない。言葉によってなされた債務は他の言葉によって解消されうるのが整合的と思われたからである。しかし他の原因に基づいて負われているものは、問答契約に組み入れられ、受領問答によって解消されうる。
 
 
-> 171. Q<uam>u<is> [a<u>t<em> acceptilatio i]magi[naria solutio sit, t]am<en> mu[lier s<ine> t<utore> a<uctore> acce]ptilati[onem facere non po]test, cu[m al]ioquin s[ol]ui ei sin[e tu]tore aucto[r]e possi[t.
+> 171. Q\<uam>u\<is> [a\<u>t\<em> acceptilatio i]magi[naria solutio sit, t]am\<en> mu[lier s\<ine> t\<utore> a\<uctore> acce]ptilati[onem facere non po]test, cu[m al]ioquin s[ol]ui ei sin[e tu]tore aucto[r]e possi[t.
 
 171. しかし受領問答は擬制的な弁済であるにもかかわらず、女は後見人の同意なしに受領問答をすることはできない。他方、彼女には後見人の同意なしに弁済されうるのであるが。
 
 
-> 172. Ite]m q<uod> deb[etu]r pro p[arte] [re]cte sol[uitu]r: an a<u>t<em> [in p]artem [ac]ceptila[tio fi]eri pos[sit], quaesi[tum e<st>].
+> 172. Ite]m q\<uod> deb[etu]r pro p[arte] [re]cte sol[uitu]r: an a\<u>t\<em> [in p]artem [ac]ceptila[tio fi]eri pos[sit], quaesi[tum e\<st>].
 
 172. 同様に、負われているものは一部ずつ正当に弁済される。しかし一部について受領問答がなされうるかは問題とされた。
 
 
-> 173. [E<st>] et alia [species] ima[ginariae s]olu[tionis], p<er> ae[s et libra]m: qu[od et i]psum [genus] cer[tis e]x c<ausis> [recept]um e<st>, u<el>[u<ti> si quid eo nomine] debea[tur, quod per aes et libram gestum sit, sive quid ex iudicati c<ausa> debeatur.
+> 173. [E\<st>] et alia [species] ima[ginariae s]olu[tionis], p\<er> ae[s et libra]m: qu[od et i]psum [genus] cer[tis e]x c\<ausis> [recept]um e\<st>, u\<el>[u\<ti> si quid eo nomine] debea[tur, quod per aes et libram gestum sit, sive quid ex iudicati c\<ausa> debeatur.
 
 173. 擬制的な弁済には別の種類もある。銅と秤によるものである。この種類もまた一定の原因について認められている。例えば銅と秤によってなされたことを名目として何かが負われている場合、あるいは既判事項の原因に基づいて何かが負われている場合である。
 
 
-> 174. [Adhibentur n<on> minus qu<am>] quin[que testes et libripe]ns: d<ein>[d<e> is, qui liberatur, ita dicit: QUO]D E[GO TIBI TOT MILIB]US S<E>S<TERTIORUM> IUDIC[IO <CON>DEMNATUS] SUM, EO [NOMINE ME A TE SOLVO] LIBERO[QUE HOC AERE AENEA]QUE LIB[RA. HANC TIBI] . . . . . .
+> 174. [Adhibentur n\<on> minus qu\<am>] quin[que testes et libripe]ns: d\<ein>[d\<e> is, qui liberatur, ita dicit: QUO]D E[GO TIBI TOT MILIB]US S\<E>S\<TERTIORUM> IUDIC[IO \<CON>DEMNATUS] SUM, EO [NOMINE ME A TE SOLVO] LIBERO[QUE HOC AERE AENEA]QUE LIB[RA. HANC TIBI] . . . . . .
 
 174. 5人以上の証人と秤持ちが用いられる。次いで免責される者は次のように言う。「私が汝に対して何千セステルティウスについて判決で有責とされたその名目について、私はこの銅片と銅の秤によって汝から自らを解き放ち、免れる。この（銅片を）汝に……」〔欠文〕……
 
@@ -3048,12 +3048,12 @@ III.
 ガイウス『法学提要』第4巻16–18節。
 
 
-> 16. [Deinde qui prior uindicauerat dicebat: QUANDO TU INIURIA UINDICAUISTI, QUINGEN]TIS ASSIB[US] SACRAMENTO TE P<RO>UOCO: aut si res i<n>fra mille asses erat, q<u>i<n>quagenarium scil<icet> [sa]cramentum nomi[na]b[at]. D<ein>d<e> eadem sequebant<ur> quae si in p<er>sonam ageretur. Postea pr<aetor> secu<n>dum alterum eorum uindicias dicebat, id e<st> interim aliquem possessorem <con>stituebat eu<m>que iubebat praedes adu<er>sario dare litis et uindiciarum, id est rei et fructuum: alios a<u>t<em> p<rae>des ipse pr<aetor> ab utroq<ue> accipiebat sacramenti, c<ausa> q<ui>a id in publicum cedeba[t]. Fest[uc]a a<u>t<em> uteba<n>tur quasi hastae loco, signo quodam iusti dominii, qua[n]do iusto dominio ea maxime sua e<ss>e credebant, quae [e]x hostibus cepissent: [u]nde in centumuiralib<us> iudiciis hasta p[r]oponitur.
+> 16. [Deinde qui prior uindicauerat dicebat: QUANDO TU INIURIA UINDICAUISTI, QUINGEN]TIS ASSIB[US] SACRAMENTO TE P\<RO>UOCO: aut si res i\<n>fra mille asses erat, q\<u>i\<n>quagenarium scil\<icet> [sa]cramentum nomi[na]b[at]. D\<ein>d\<e> eadem sequebant\<ur> quae si in p\<er>sonam ageretur. Postea pr\<aetor> secu\<n>dum alterum eorum uindicias dicebat, id e\<st> interim aliquem possessorem \<con>stituebat eu\<m>que iubebat praedes adu\<er>sario dare litis et uindiciarum, id est rei et fructuum: alios a\<u>t\<em> p\<rae>des ipse pr\<aetor> ab utroq\<ue> accipiebat sacramenti, c\<ausa> q\<ui>a id in publicum cedeba[t]. Fest[uc]a a\<u>t\<em> uteba\<n>tur quasi hastae loco, signo quodam iusti dominii, qua[n]do iusto dominio ea maxime sua e\<ss>e credebant, quae [e]x hostibus cepissent: [u]nde in centumuiralib\<us> iudiciis hasta p[r]oponitur.
 
 16. ［次いで先に取戻しを主張した者は言った。「汝が不当に取戻しを主張したゆえ、］余は汝に500アスの神聖賭金をもって挑む」。あるいはもし物が1000アス未満であれば、すなわち50（アス）の神聖賭金を名指した。次いで、対人訴訟の場合と同じことが続いた。その後法務官はそのうちの一方に有利に仮の占有を裁定した。すなわち暫定的にある者を占有者と定め、相手方に対して争訟物と果実、すなわち物と果実についての保証人を立てるよう命じた。また法務官自身は双方から神聖賭金のための別の保証人を受け取った。それは国庫に帰したからである。また彼らは杖（フェストゥカ）を槍の代わりのように、正当な所有権のある種の印として用いた。彼らは敵から奪ったものこそ最も正当な所有権によって自分のものであると信じていたからである。それゆえ百人法廷の審判においては槍が立てられる。
 
 
-> 17. Si qua res talis erat, ut sine incommodo n<on> p<os>sit in ius ad[f]erri u<el> adduci, uerbigratia si columna aut nauis a<ut> congrex alicuius pecoris e<ss>et, pars aliqua inde sumebatur eaq<ue> in iu<s> adferebatur, d<ein>d<e> in ea<m> partem quasi in tota<m> rem praesentem fiebat uindicatio. It[a]que ex grege u<el> [un]a ou[is] siue capra in [i]us adducebat<ur> u<el> et<iam> pilus sumebatur et . . . . . . . . . . .
+> 17. Si qua res talis erat, ut sine incommodo n\<on> p\<os>sit in ius ad[f]erri u\<el> adduci, uerbigratia si columna aut nauis a\<ut> congrex alicuius pecoris e\<ss>et, pars aliqua inde sumebatur eaq\<ue> in iu\<s> adferebatur, d\<ein>d\<e> in ea\<m> partem quasi in tota\<m> rem praesentem fiebat uindicatio. It[a]que ex grege u\<el> [un]a ou[is] siue capra in [i]us adducebat\<ur> u\<el> et\<iam> pilus sumebatur et . . . . . . . . . . .
 
 17. もしある物が不便なしには法廷に運び込みあるいは連れて来ることができないようなものであった場合、例えば柱、船、あるいはある家畜の群れであった場合には、そこから何らかの部分が取られ、それが法廷に運ばれ、次いでその部分に対してあたかも物全体が現在するかのように取戻しの主張がなされた。それゆえ群れからは1頭の羊または山羊が法廷に連れて来られ、あるいは毛が取られて……〔欠文〕……
 
@@ -3068,22 +3068,22 @@ III.
 （中略）
 
 
-> Q<ue> leg< > act . . . [re]stitu[tu]m e<st> P<er> iudici[s p]ostulat[i]one<m> ageba[tur si] q[u]a de re ut ita ager[et]ur lex ius[si]sse[t], sicu[ti] lex XII [t]abularum de [eo] q<uod> ex stipu[l]at[i]one petitur. Eaq<ue> res talis fere erat. Qui agebat sic dicebat: EX SPONSIONE TE MI[H]I X M<ILIA> S<E>S<TERTIORUM> D<ARE> O<PORTERE> AIO: ID POSTULO AIES AN NEGAS. Adu<er>sarius dicebat n<on> o<por>tere. Actor dicebat: QUANDO TU NE<GAS>, TE PR<AETOR> IUDICEM <SIUE ARBITRUM> POSTULO UTI DES. Itaque in eo genere a<cti>onis sine poena quisque negabat. Item de h<eredi>tate diuidenda i<nter> coh<ere>des eadem lex p<er> iudicis postulationem agi ius[sit]. Idem fecit lex Licinn[i]a si de a[li]qua re comm[u]ni diuid[e]nda ageretur. Itaq<ue> no[min]ata c<ausa> ex qua agebat[ur] statim arb[it]er petebatu[r].
+> Q\<ue> leg< > act . . . [re]stitu[tu]m e\<st> P\<er> iudici[s p]ostulat[i]one\<m> ageba[tur si] q[u]a de re ut ita ager[et]ur lex ius[si]sse[t], sicu[ti] lex XII [t]abularum de [eo] q\<uod> ex stipu[l]at[i]one petitur. Eaq\<ue> res talis fere erat. Qui agebat sic dicebat: EX SPONSIONE TE MI[H]I X M\<ILIA> S\<E>S\<TERTIORUM> D\<ARE> O\<PORTERE> AIO: ID POSTULO AIES AN NEGAS. Adu\<er>sarius dicebat n\<on> o\<por>tere. Actor dicebat: QUANDO TU NE\<GAS>, TE PR\<AETOR> IUDICEM \<SIUE ARBITRUM> POSTULO UTI DES. Itaque in eo genere a\<cti>onis sine poena quisque negabat. Item de h\<eredi>tate diuidenda i\<nter> coh\<ere>des eadem lex p\<er> iudicis postulationem agi ius[sit]. Idem fecit lex Licinn[i]a si de a[li]qua re comm[u]ni diuid[e]nda ageretur. Itaq\<ue> no[min]ata c\<ausa> ex qua agebat[ur] statim arb[it]er petebatu[r].
 
 ……法律訴訟……回復された。審判人申請によって訴えられたのは、法律がある事柄についてそのように訴えるよう命じていた場合であり、例えば十二表法が問答契約に基づいて請求されるものについて（命じていた）ようにである。その事柄はほぼ次のようなものであった。訴える者は次のように言った。「誓約に基づき、汝が余に1万セステルティウスを給付すべきであると余は主張する。余はそれを求める。汝は認めるか否認するか」。相手方は給付すべきでないと言った。原告は言った。「汝が否認するゆえ、法務官よ、余は審判人または仲裁人を与えるよう求める」。それゆえこの種の訴訟においては、各人は罰なしに否認した。同様に共同相続人の間の相続財産分割についても、同じ法律が審判人申請によって訴えるよう命じた。リキニウス法も、何らかの共有物の分割について訴えられる場合に同じことを定めた。それゆえ訴えられる原因が名指されると、ただちに仲裁人が請求された。
 
 
-> P<er> <con>di[c]ti[o]nem ita a[g]ebatur: AIO TE MIHI S<E>S<TERTIORUM> X MIL<IA> D<ARE> O<PORTERE>: ID POSTULO AIES AUT NEGES. Adu<er>sarius dicebat n<on> o<portere>. Actor dicebat: QUA<N>DO TU NEGAS, IN DIEM TRICENSIMUM TIBI IUDICIS CAPIENDI C<AUSA> <CON>DICO.
+> P\<er> \<con>di[c]ti[o]nem ita a[g]ebatur: AIO TE MIHI S\<E>S\<TERTIORUM> X MIL\<IA> D\<ARE> O\<PORTERE>: ID POSTULO AIES AUT NEGES. Adu\<er>sarius dicebat n\<on> o\<portere>. Actor dicebat: QUA\<N>DO TU NEGAS, IN DIEM TRICENSIMUM TIBI IUDICIS CAPIENDI C\<AUSA> \<CON>DICO.
 
 通告式（コンディクティオ）によっては次のように訴えられた。「汝が余に1万セステルティウスを給付すべきであると余は主張する。余はそれを求める。汝は認めるか否認するか」。相手方は給付すべきでないと言った。原告は言った。「汝が否認するゆえ、審判人を受けるために、30日目に出頭するよう汝に通告する」。
 
 
-> 17a. Deinde die tricensimo ad iudicem capiendum praesto e<ss>e debebant.
+> 17a. Deinde die tricensimo ad iudicem capiendum praesto e\<ss>e debebant.
 
 17a. 次いで30日目に、審判人を受けるために出頭していなければならなかった。
 
 
-> 18. <Con>dicere a<u>t<em> denuntiare e<st> pristina lingua. Itaq<ue> haec q<ui>d<em> a<cti>o proprie <con>dictio uocatur: nam actor adu<er>sario denuntiabat ut ad accipiendum iu[dicem rell.]
+> 18. \<Con>dicere a\<u>t\<em> denuntiare e\<st> pristina lingua. Itaq\<ue> haec q\<ui>d\<em> a\<cti>o proprie \<con>dictio uocatur: nam actor adu\<er>sario denuntiabat ut ad accipiendum iu[dicem rell.]
 
 18. コンディケレとは古い言葉で「告知する」ことである。それゆえこの訴訟はまさに本来の意味でコンディクティオと呼ばれる。原告は相手方に審判人を受けるために……告知したからである〔以下略〕。
 

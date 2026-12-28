@@ -781,7 +781,7 @@
 
 〔PDF p.280〕
 
-> Lex VI·' Ut si patre superstite amissa matre nnus vel una de filiis sive emancipatus sive non emancipatus sine filiis moriatur, quod a patre in mortui filii portione iure succedatur; et quod si aliam uxorem duxerit, haec, qnaede maternis bonis mortuus filius dereliquit, pater usufructuario tantum possidere possit et quod post eiusque obitum ad fratres mortui ex eodem matrimonio, qnicquid de maternis bonis habuit, residere debeant.* *)Ad dominos* rerum referendum, si quando maiores personae in crimine vocantur.
+> Lex VI·' Ut si patre superstite amissa matre nnus vel una de filiis sive emancipatus sive non emancipatus sine filiis moriatur, quod a patre in mortui filii portione iure succedatur; et quod si aliam uxorem duxerit, haec, qnaede maternis bonis mortuus filius dereliquit, pater usufructuario tantum possidere possit et quod post eiusque obitum ad fratres mortui ex eodem matrimonio, qnicquid de maternis bonis habuit, residere debeant.* \*)Ad dominos* rerum referendum, si quando maiores personae in crimine vocantur.
 
 第6法　もし父が生存し母を失った後、息子または娘の一人が、家長権から解放されていても解放されていなくても、子なくして死亡したならば、父が法によって死亡した息子の持分に承継すること。そしてもし（父が）他の妻を娶ったならば、死亡した息子が母方の財産から残したものを、父は用益権者としてのみ占有しうること。そしてその者の死後、母方の財産から持っていたものは何であれ、同じ婚姻による死者の兄弟たちのもとに残るべきこと。より高い身分の人々が犯罪で召喚されるときは、いつでも国家の主君たちに報告されるべきこと。
 

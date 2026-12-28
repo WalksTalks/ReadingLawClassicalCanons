@@ -433,7 +433,7 @@
 
 〔PDF p.202〕
 
-> Qui tali eubrepcione ad principis. obtenuerint. amissione rerum exilii. deportacionem. daitmandi et filii si nati fuerint. legitimi. non abendi. pl. V 2 MI *· V.* SI QUACUNQUE XI PKEDECTUS. POTESTATE NUPCIAS PETAT INVITE. daronando exilio deportando 2 VI. XII DE INCESTIS ISUPCIIS G 1· l IJII.· I Fratris vel sororis filiam. uxorem ducere non licit- si quis fecerit. capite poniend. II Fratris uxorem ducere vel uni duas sorores. non licere ex tali coniungio. nati legitirai non abentur. III.
+> Qui tali eubrepcione ad principis. obtenuerint. amissione rerum exilii. deportacionem. daitmandi et filii si nati fuerint. legitimi. non abendi. pl. V 2 MI \*· V.* SI QUACUNQUE XI PKEDECTUS. POTESTATE NUPCIAS PETAT INVITE. daronando exilio deportando 2 VI. XII DE INCESTIS ISUPCIIS G 1· l IJII.· I Fratris vel sororis filiam. uxorem ducere non licit- si quis fecerit. capite poniend. II Fratris uxorem ducere vel uni duas sorores. non licere ex tali coniungio. nati legitirai non abentur. III.
 
 そのような詐取によって皇帝から（勅答を）得た者は、財産の喪失と流刑の追放によって罰せられるべきであり、子らが生まれても嫡出とはみなされない。
 第11章　権力を与えられた者が、意に反する婚姻を求める場合。流刑に追放されて罰せられるべきである。
@@ -477,7 +477,7 @@
 
 〔PDF p.208〕
 
-> Si mulier dicat ebriosum. autluxurie deditum. non posse solvi. tit supra. et uxorem. nisi adulteram et maleficam. ad,pbet non possit solvi. II Qui aut ,ρ certis aut $ levebns causis repudiura intullerit. dotera. quem mulier acceperat. sibimet vindicabit simili modo vir. si uxor contra eura dixerit. XVII DE TUTORIBUS ET CURATORIBUS. SEGREGANDIS. Ζ VIIII N i ' I 2 V Pl τ 2 ππ *· ΙΠΙ VIII. L*II 2XIIII.VI 2 XX VIIHXXXGAI 2vn.
+> Si mulier dicat ebriosum. autluxurie deditum. non posse solvi. tit supra. et uxorem. nisi adulteram et maleficam. ad,pbet non possit solvi. II Qui aut ,ρ certis aut $ levebns causis repudiura intullerit. dotera. quem mulier acceperat. sibimet vindicabit simili modo vir. si uxor contra eura dixerit. XVII DE TUTORIBUS ET CURATORIBUS. SEGREGANDIS. Ζ VIIII N i ' I 2 V Pl τ 2 ππ \*· ΙΠΙ VIII. L*II 2XIIII.VI 2 XX VIIHXXXGAI 2vn.
 
 もし女性が（夫を）酒飲み、または放蕩に耽る者と言っても、（婚姻は）解消されえない。上に（述べた）とおりである。また妻も、姦通の女または妖術師であることを証明しなければ、解消されえない。第2項　確かな、または軽い理由によって離縁を行った者については、女性が受け取っていた嫁資を、女性が自分のものとして請求する。同様に男も、妻がかれに対して（離縁を）述べたならば（同様である）。
 第17章　後見人と保佐人を（選び）分けることについて。
@@ -560,7 +560,7 @@
 上と同じ。
 教会においてなされた奴隷解放について。
 
-> Presentibns. sacerdotibus civis. ii romani. clerici eciam verbo dari possunt libertatem 3SL* II. 2VI PL' L ΙΙ1Γ L_XVI. Ζ XI* ϊ , V L· GAI. DE LIBERALI CAUSAM.pl'V 2*I* Ζ XXXII £.. Ι. 1.
+> Presentibns. sacerdotibus civis. ii romani. clerici eciam verbo dari possunt libertatem 3SL* II. 2VI PL' L ΙΙ1Γ L_XVI. Ζ XI* ϊ , V L· GAI. DE LIBERALI CAUSAM.pl'V 2\*I* Ζ XXXII £.. Ι. 1.
 
 司祭たちの居合わせるところで、ローマ市民（の自由が与えられる）。聖職者はまた、言葉によって自由を与えることができる。
 自由身分訴訟について。第1項
@@ -1068,7 +1068,7 @@
 
 〔PDF p.308〕
 
-> Si postia. eis. de coniunccione convinerit pariter poniantur. AD LEGEM IULIAM I REPETUNDARUM pl*V l XXV. * 1ΙΙΙ, 2 XXVII.* II. 2'XXX.· Iudicis. qui se furtis. et sceleribus. macularunt honore privandus. II.
+> Si postia. eis. de coniunccione convinerit pariter poniantur. AD LEGEM IULIAM I REPETUNDARUM pl\*V l XXV. * 1ΙΙΙ, 2 XXVII.* II. 2'XXX.· Iudicis. qui se furtis. et sceleribus. macularunt honore privandus. II.
 
 もし後にかれらの間で結合について合意したならば、ともに等しく罰せられるべきである。
 不当利得返還に関するユリウス法について。（第1項）窃盗と犯罪で自らを汚した審判人は、名誉を奪われるべきである。第2項
@@ -1181,7 +1181,7 @@
 
 密告者は告発の初めに舌を切られて罰せられるべきである。第2項
 
-> Dilatores. gladio poniendo. fridem. qaod supra. III Reos maiestates ponitus bona eorum. fisco debere non ad quolibet peti posse et qu petirevoluerit. inpetrare non valiat et violatur legys. habiatur. IIII Servum. domin dilatorem. damnandum V. SI PETICIONE SOCIOS. SINE. HEREDE DEFECERIT. ρΓΙΙΙ· 2'VllH. 2*X* *· 11ΙΓ i XIII. I' Quod. duo. ad principem. mernerunt. uno dificiente alii. adqritur. VII DE ADVOCATO FISCI 1· III.
+> Dilatores. gladio poniendo. fridem. qaod supra. III Reos maiestates ponitus bona eorum. fisco debere non ad quolibet peti posse et qu petirevoluerit. inpetrare non valiat et violatur legys. habiatur. IIII Servum. domin dilatorem. damnandum V. SI PETICIONE SOCIOS. SINE. HEREDE DEFECERIT. ρΓΙΙΙ· 2'VllH. 2\*X* *· 11ΙΓ i XIII. I' Quod. duo. ad principem. mernerunt. uno dificiente alii. adqritur. VII DE ADVOCATO FISCI 1· III.
 
 密告者は剣によって罰せられるべきである。上と同じ。第3項　大逆罪の被告は罰せられ、その財産は国庫に属すべきであり、いかなる者によっても請求されることはできず、請求しようと望む者は得ることができず、法律の違反者とみなされる。第4項　主人の密告者たる奴隷は罰せられるべきである。
 第6章　請願の仲間が相続人なしに死亡した場合。二人が皇帝から得たものは、一人が死亡したならば他方に取得される。
@@ -1274,7 +1274,7 @@
 
 上訴する者の主張は、審判人への侮辱として呼び戻されるべきではない。第3項
 
-> In crirainalibus. causis. apellare non licere. V II. g* I. VIIII. DE REPACIONIONIBUS. APELLACIONUM. 1-V. 2*V·* I Qui contra iudieium venire dispunit. infia tercium minsein, adversarium contestare dibit. nec ab agendu cessare. quodsi neglexerit. facere sentencia lata permaneat. X· SI PENDENTE" APELLACIONEM. MORS. INTERVINERIT.
+> In crirainalibus. causis. apellare non licere. V II. g* I. VIIII. DE REPACIONIONIBUS. APELLACIONUM. 1-V. 2\*V·* I Qui contra iudieium venire dispunit. infia tercium minsein, adversarium contestare dibit. nec ab agendu cessare. quodsi neglexerit. facere sentencia lata permaneat. X· SI PENDENTE" APELLACIONEM. MORS. INTERVINERIT.
 
 刑事訴訟においては上訴することは許されない。
 第9章　上訴の再開について。第1項　判決に反して来ようとする者は、3か月目以内に相手方に通知せねばならず、訴えることをやめてはならない。もしそれを怠ったならば、下された判決はとどまる。
@@ -1309,7 +1309,7 @@
 
 〔PDF p.346〕
 
-> Qui. in una causam. duobus iudicis. fuerit superatns. remota apellacione possessio in adversarium transferenda. XIII. DE FIDE TESTIUM ET INSTRUMENTORUM l.VIIII. 2*XXVII.*.II. I* Qui de nna re donacion. et vindicion. proferit utrumque infirmari. ΙΓ Ut testis. sine inre iurandi. testimonio nullatinus. admittendu. III Qui scriptnram proferit. veram. firmitatem eius. adfirmet. IIII.
+> Qui. in una causam. duobus iudicis. fuerit superatns. remota apellacione possessio in adversarium transferenda. XIII. DE FIDE TESTIUM ET INSTRUMENTORUM l.VIIII. 2\*XXVII.\*.II. I\* Qui de nna re donacion. et vindicion. proferit utrumque infirmari. ΙΓ Ut testis. sine inre iurandi. testimonio nullatinus. admittendu. III Qui scriptnram proferit. veram. firmitatem eius. adfirmet. IIII.
 
 一つの訴訟で二人の審判人のもとで敗れた者は、上訴が退けられ、占有が相手方に移転されるべきである。
 第13章　証人と証書の信用について。第1項　一つの物について贈与と売買（の証書）を提出する者は、両方とも無効とされる。第2項　証人は宣誓なしには、決して証言に認められないこと。第3項　文書を提出する者は、その真正の確定性を確証すべきである。第4項
@@ -1495,7 +1495,7 @@
 
 被後見人の35年について。第3項
 
-> Ut cnriales. qnem voluerit scribat beredem. quarta. curie demissa. ΪII. 2*X· EXPtlC NOUEi. LIB Ί' 1NCPT II DE FRUCTIBUS. I* INTER UIRUM ET UXOREM. EXPENSIS FILIIS VEL HEREDIBUS. MINIME INPOTANDIS. II DE MANECHEIS.
+> Ut cnriales. qnem voluerit scribat beredem. quarta. curie demissa. ΪII. 2\*X· EXPtlC NOUEi. LIB Ί' 1NCPT II DE FRUCTIBUS. I* INTER UIRUM ET UXOREM. EXPENSIS FILIIS VEL HEREDIBUS. MINIME INPOTANDIS. II DE MANECHEIS.
 
 都市参事会員は、都市参事会に4分の1を遺したうえで、望む者を相続人に記すべきこと。新勅法第1巻終わる。第2巻、ここに始まる。夫と妻の間で費やされた果実について。息子または相続人に決して算入されるべきではないこと。第2章　マニ教徒について。
 
@@ -1638,7 +1638,7 @@
 ローマ市民はより良い位階を持つ。遺言をし、遺贈によって承継し、自由を与えることができるからである。
 第2章　遺言によって解放されるべき奴隷の数について。
 
-> Ide. de daus. unam. de tribus. duus. usque ad decim. medietatem. ab undecini. usque ad decim. et octo. V. de decim. et octo usque ad XXX. tercia. de XXX. nsque ad *C quarta q super hoc nuraero. habuerit. quinta. qualibet. grande familia abiat nulli amplius quam*Cliciat manumittere. iii postia super hoc nui manuraissi fuerint Qni ineru ad servitutera revocari precepit.s) ρΠΙΙΙ. 2'ΧΐΐΐΛ) III. DE IURE PERSONARUM.
+> Ide. de daus. unam. de tribus. duus. usque ad decim. medietatem. ab undecini. usque ad decim. et octo. V. de decim. et octo usque ad XXX. tercia. de XXX. nsque ad \*C quarta q super hoc nuraero. habuerit. quinta. qualibet. grande familia abiat nulli amplius quam*Cliciat manumittere. iii postia super hoc nui manuraissi fuerint Qni ineru ad servitutera revocari precepit.s) ρΠΙΙΙ. 2'ΧΐΐΐΛ) III. DE IURE PERSONARUM.
 
 すなわち、2人からは1人、3人からは2人、10人までは半分、11人から18人までは5人、18人から30人までは3分の1、30人から100人までは4分の1、この数を超えて持つ者は5分の1である。いかに大きな家人を持っていても、何人も100人より多く解放することは許されない。もしその後にこの数を超えて解放されたならば、再び隷属に呼び戻されるよう命じた。
 第3章　人の法について。
@@ -1942,7 +1942,7 @@
 
 成年者が未成年者のために保証した場合、詐欺を行った成年者が拘束されるべきであり、未成年者ではない。
 
-> Si q minor nindedit maior recepit. XI. DE SATISDANDO. 2 · xx. ι· π. 2 * xr ι* ι* l' XVIII. *· XII· *· III* 2. VIII· t· xr • ι· v. 2' XXXV. V II. HII. I.
+> Si q minor nindedit maior recepit. XI. DE SATISDANDO. 2 · xx. ι· π. 2 * xr ι* ι* l' XVIII. *· XII· *· III\* 2. VIII· t· xr • ι· v. 2' XXXV. V II. HII. I.
 
 ある未成年者が売り、成年者が受け取った場合。
 第11章　担保提供について。
@@ -2659,7 +2659,7 @@
 
 逃亡奴隷も奴隷の数に算入されるべきこと。
 
-> Qaomudo secundam numerum liciat. manumittere hoc est de duobus. usque ad decim. medietatem. de X. usque ad XXX tercia usque ad *C" quarta. de *C* usquc ad 'CCCCCV.* L:: supra quo numeru manumitti non potest. EXPiJC ΡΑϋΣ, Ϊ Ι Β ΙΙΙΓ INCPT LIB. V. DE LIBERALI CAUSAM. ti· IIII · 2' vm.
+> Qaomudo secundam numerum liciat. manumittere hoc est de duobus. usque ad decim. medietatem. de X. usque ad XXX tercia usque ad \*C" quarta. de \*C* usquc ad 'CCCCCV.* L:: supra quo numeru manumitti non potest. EXPiJC ΡΑϋΣ, Ϊ Ι Β ΙΙΙΓ INCPT LIB. V. DE LIBERALI CAUSAM. ti· IIII · 2' vm.
 
 数に従っていかにして解放することが許されるか。すなわち、2人から10人までは半数、10人から30人までは3分の1、100人までは4分の1、100人から500人までは5分の1であり、それを超える数は解放することができない。パウルス第4巻終わる。第5巻、ここに始まる。自由身分訴訟について。
 
@@ -2910,7 +2910,7 @@
 
 国庫によって訴えられる者は、原本に基づいて訴えられるべきであり、その財産は国庫が取得する。
 
-> Si servus. hoc. fecit. summu suppliciu puniendus. est. trVIIII" 2 * XVII. DE DILATORIBUS tr VIII · 2 · xxvmr *· n.* I* Nulli alterum deferi licere qui caasa pecuniaria' fisco ,pdent. quos capitali. sentencia lex condemnat. II.
+> Si servus. hoc. fecit. summu suppliciu puniendus. est. trVIIII" 2 * XVII. DE DILATORIBUS tr VIII · 2 · xxvmr \*· n.* I* Nulli alterum deferi licere qui caasa pecuniaria' fisco ,pdent. quos capitali. sentencia lex condemnat. II.
 
 もし奴隷がこれを行ったならば、極刑に処されるべきである。
 告発者について。国庫に金銭上の訴訟で（人を）売り渡す者は、何人も他人を告発することは許されず、法は彼らを死刑の判決で有罪とする。

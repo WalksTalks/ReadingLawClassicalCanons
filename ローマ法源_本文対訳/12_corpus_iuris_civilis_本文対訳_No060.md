@@ -1022,7 +1022,7 @@
 なぜなら、全員が遺産占有を申請したとしても、孫の半分は彼とその父との間で分割されたであろうからである。
 
 
-> 37.5.20 Marcianus libro quatro regularum pr. Si filius emancipatus contra tabulas <tabulus> bonorum possessionem petierit, tuendos quidem liberos et parentes constat. Sed si varie donatum fuerit exceptis personis a testatore mortis causa, pro rata conferent ad virilem emancipato, sicut accidit in portionibus hereditariis et legatis.
+> 37.5.20 Marcianus libro quatro regularum pr. Si filius emancipatus contra tabulas \<tabulus> bonorum possessionem petierit, tuendos quidem liberos et parentes constat. Sed si varie donatum fuerit exceptis personis a testatore mortis causa, pro rata conferent ad virilem emancipato, sicut accidit in portionibus hereditariis et legatis.
 
 **37.5.20**　マルキアヌス『準則集』第4巻
 （首項）解放された息子が遺言に反する遺産占有を申請した場合、子および尊属が保護されるべきことは確定している。しかし、遺言者によって除外された人々に様々に死因贈与がなされていた場合には、相続分や遺贈において生じるのと同様に、彼らは割合に応じて解放された者に頭割りの持分まで持ち寄るであろう。

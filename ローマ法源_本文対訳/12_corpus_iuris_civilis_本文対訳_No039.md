@@ -772,7 +772,7 @@
 18. 私が奴隷のもとに寄託し、解放された者と訴訟する場合には、マルケルスは訴権は成立しないと言う。もっとも、われわれは、奴隷状態において犯した悪意についても人は責任を負うべきであると言うのが常である。不法行為と加害責任は身柄に従うからである。それゆえ、帰属する他の訴権に頼るべきである。
 
 
-> 19. Haec actio bonorum possessoribus ceterisque <successoribus> et ei, cui ex Trebelliano senatus consulto restituta est hereditas, competit.
+> 19. Haec actio bonorum possessoribus ceterisque \<successoribus> et ei, cui ex Trebelliano senatus consulto restituta est hereditas, competit.
 
 19. この訴権は、遺産占有者その他の承継人、およびトレベリウス元老院議決に基づいて相続財産を返還された者に帰属する。
 

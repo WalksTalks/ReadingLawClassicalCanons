@@ -379,7 +379,7 @@
 
 解釈。解放奴隷はいかなる公職あるいは官職をも望むことはできない。その生来の自由人の息子は近衛兵の地位まで昇ることができる。官職に就いている恩知らずの者も奴隷身分に戻される。
 
-> TITULUS (XI. AD SC. CLAUDIAIVUM.. . \\ '^ l\ ^
+> TITULUS (XI. AD SC. CLAUDIAIVUM.. . \\\ '^ l\ ^
 
 （第11章　クラウディウス元老院議決について。）
 
@@ -395,11 +395,11 @@
 
 1．しかし、もしある女性が自己の名誉を忘れたならば、自由を失い、その息子たちは、彼女が同棲によって結びついた主人の奴隷となる。この法律は過去についても守られるべきである。
 
-> PP. Kal. April. , ... \ Votusiano et Anniano Coss. „ \> ' ,,Λ •
+> PP. Kal. April. , ... \ Votusiano et Anniano Coss. „ \\> ' ,,Λ •
 
 4月1日（4月の朔日）掲示。ウォルシアヌスとアンニアヌスが執政官の年。
 
-> INTERPRETATIO. Ρβτ t>im contra voluntatem servo iuncta alieno et vindictam consequitur. Si ,vero sponte fit ancilla, et eius <i\\ ' " • filii servi sunt. , '•• \ , ' 2. Idem Α Dat. V. Kal. Febr. Gallicano et Basso Coss. Y/ , ^i,
+> INTERPRETATIO. Ρβτ t>im contra voluntatem servo iuncta alieno et vindictam consequitur. Si ,vero sponte fit ancilla, et eius <i\\\ ' " • filii servi sunt. , '•• \ , ' 2. Idem Α Dat. V. Kal. Febr. Gallicano et Basso Coss. Y/ , ^i,
 
 解釈。暴力によって意に反して他人の奴隷に結びつけられた女性は、報復をも得る。しかし自ら進んで〔結びつけば〕女奴隷となり、その息子たちも奴隷である。
 1月28日（2月の朔日の5日前）発布。ガッリカヌスとバッススが執政官の年（317年1月28日）。
@@ -408,7 +408,7 @@
 
 解釈。クラウディウス元老院議決に基づき、ローマ市民である7人の証人の面前で3度告知がなされるべきである。
 
-> 3. Idem A. ad Populum. Quum ius vetus ingenuas fiscalium servorum contubernio coniunctas ad decoctionem natalium cogat, nulla vel ignorantiae venia tributa vel aetati, placet, coniunctionum quidem talium vincula vitari: sin vero mulier ingenua, vel ignara, vel etiam volens, cum / servo fiscali convenerit, nullum eam ingenui status damnura sustinere; sobolem vero, quae patre servo fiscali, matre nascetur ingenua, mediam tenere , o"fortunam, ut servorum liberi et spurii liberorum Latini sint, qui, licet servitutis necessitate solvantur, patroni tamen privilegio tenebuntur. Quod ius .· *-/*,' ' et in fiscalibus servis et in patrimoniorutn fundorum origine coercentes, et ad emphyteuticaria praedia, et quae ad privatarum rerum nostrarum .•. ;'\ corpora pertinent, servari volumus. Nihil enim rebus publicis ex antiquo iure detrahimus, nec ad consortium huius legis volumus urbium quarumcunque ' \ servitia copulamus: ut civitates integram teneant interdicti veteris potestatem. Si vel error improvidus vel simplex ignorantia vel aetatis infirmae l lapsus in has contubernii plagas depulerit, haec nostris sanctionibus sint excepta.
+> 3. Idem A. ad Populum. Quum ius vetus ingenuas fiscalium servorum contubernio coniunctas ad decoctionem natalium cogat, nulla vel ignorantiae venia tributa vel aetati, placet, coniunctionum quidem talium vincula vitari: sin vero mulier ingenua, vel ignara, vel etiam volens, cum / servo fiscali convenerit, nullum eam ingenui status damnura sustinere; sobolem vero, quae patre servo fiscali, matre nascetur ingenua, mediam tenere , o"fortunam, ut servorum liberi et spurii liberorum Latini sint, qui, licet servitutis necessitate solvantur, patroni tamen privilegio tenebuntur. Quod ius .· \*-/*,' ' et in fiscalibus servis et in patrimoniorutn fundorum origine coercentes, et ad emphyteuticaria praedia, et quae ad privatarum rerum nostrarum .•. ;'\ corpora pertinent, servari volumus. Nihil enim rebus publicis ex antiquo iure detrahimus, nec ad consortium huius legis volumus urbium quarumcunque ' \ servitia copulamus: ut civitates integram teneant interdicti veteris potestatem. Si vel error improvidus vel simplex ignorantia vel aetatis infirmae l lapsus in has contubernii plagas depulerit, haec nostris sanctionibus sint excepta.
 
 6.29.3　同アウグストゥスより帝国密偵（アゲンテス・イン・レブス）へ。
 古い法は、国庫奴隷との同棲に結びつけられた生来の自由人の女性を、不知にも年齢にも何らの寛恕も与えずに、出生身分の喪失へと強いているので、このような結合の絆は避けられるべきであるが、もし生来の自由人の女性が、知らずにあるいは望んで国庫奴隷と結びついたとしても、彼女は生来の自由人の身分について何らの損害も受けず、他方、父が国庫奴隷、母が生来の自由人として生まれる子孫は中間の運命を保ち、奴隷の子にして自由人の女性の私生子として、ラテン人となることとした。彼らは奴隷身分の必然からは解放されるが、保護者の特権には拘束される。この法を、国庫奴隷においても、帝室世襲財産の所領に出自を持つ者においても、永代借地の所領に属する者においても、またわれらの私有財産の団体に属する者においても守られることをわれらは望む。すなわち、われらは古い法から都市共同体（レス・プブリカ）について何も取り去らず、いかなる都市の奴隷をもこの法律の共同に結びつけない。われらは、都市が古い禁止の権能を完全なまま、〔損なわれずに〕保持することを望む。もし不用意な錯誤、単純な不知、あるいは弱い年齢の過ちがこの同棲の災いへと追いやったのであれば、それはわれらの定めによって除外されるべきである。

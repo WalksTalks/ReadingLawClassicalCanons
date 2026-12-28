@@ -30,12 +30,12 @@
 （V. アランジオ＝ルイス『ユスティニアヌス前ローマ法源』第3巻、フィレンツェ、1943年、301-303頁、第95番）。
 
 
-> Monumentum quot est via triumphale | inter miliarium secundum et tertium | euntibus ab urbe parte laeva, in clivo | Cinnae, et est in agro Aureli Primiani | fictoris pontificum c(larissimorum) v(irorum) et appella||tur Terentianorum, iuxta monumentum | Claudi quondam Proculi et si qui ali atfine|s sunt et qua quemque tangit et populum, | Statia Irene <i>us liberorum habens M. Licinio | Timotheo donationis mancipationisque cau||sa (sestertio) n(ummo) I mancipio dedit libripende Claudio | Dativo, antestato Cornelio Victore : inque | vacuam possessionem monumenti s(upra) s(cripti) cessit : | et ad id monumentum itum aditum ambitum a|quae haustum, coronare vesci mortuum mort||uas mortuosve ossa inferre uti liceat.
+> Monumentum quot est via triumphale | inter miliarium secundum et tertium | euntibus ab urbe parte laeva, in clivo | Cinnae, et est in agro Aureli Primiani | fictoris pontificum c(larissimorum) v(irorum) et appella||tur Terentianorum, iuxta monumentum | Claudi quondam Proculi et si qui ali atfine|s sunt et qua quemque tangit et populum, | Statia Irene \<i>us liberorum habens M. Licinio | Timotheo donationis mancipationisque cau||sa (sestertio) n(ummo) I mancipio dedit libripende Claudio | Dativo, antestato Cornelio Victore : inque | vacuam possessionem monumenti s(upra) s(cripti) cessit : | et ad id monumentum itum aditum ambitum a|quae haustum, coronare vesci mortuum mort||uas mortuosve ossa inferre uti liceat.
 
 ローマ市から凱旋街道（via Triumphalis）を進んで左側、第2マイル石と第3マイル石の間、キンナの坂にあり、最も輝かしき人々（元老院身分）たる神祇官たちの供物菓子職人（fictor）アウレリウス・プリミアヌスの土地の中にあって、テレンティウス家の墓と呼ばれる墓——故クラウディウス・プロクルスの墓および他の隣接地があればそれらに接し、各々に接する方向において、また公道に接する——を、子供の権利（ius liberorum）を有するスタティア・イレネは、マルクス・リキニウス・ティモテウスに、贈与および握取行為（mancipatio）の原因により、1セステルティウス貨で握取行為によって与えた。秤持ちはクラウディウス・ダティウス、証人召喚者（antestatus）はコルネリウス・ウィクトル。そして上記の墓の空いた占有を譲った。またその墓への通路、出入口、周囲の空間、水汲み、花冠を供えること、会食すること、男女の死者や遺骨を運び入れることが許されるものとする。
 
 
-> Quot | mihi Licinnio Timotheo tu Statia Irene i(us) l(iberorum) h(abens) | monumentum s(upra) s(criptum) (sestertio) n(ummo) I mancipio dedisti, | de ea re dolum malum abesse afuturumque esse | a te herede tuo et ab his omnibus, ad quos || ea res pertinebit, haec sic recte dari fie|ri praestarive stipulatus est Licinius Ti|mot<h>eus, spopondit Statia Irene i(us) l(iberorum) h(abens).
+> Quot | mihi Licinnio Timotheo tu Statia Irene i(us) l(iberorum) h(abens) | monumentum s(upra) s(criptum) (sestertio) n(ummo) I mancipio dedisti, | de ea re dolum malum abesse afuturumque esse | a te herede tuo et ab his omnibus, ad quos || ea res pertinebit, haec sic recte dari fie|ri praestarive stipulatus est Licinius Ti|mot\<h>eus, spopondit Statia Irene i(us) l(iberorum) h(abens).
 
 子供の権利を有するスタティア・イレネよ、汝が私リキニウス・ティモテウスに上記の墓を1セステルティウス貨で握取行為によって与えたことについて、汝、汝の相続人、およびこの件が関わるすべての者から悪意がなく、また今後もないこと、そしてこれらがそのとおり正しく与えられ、なされ、履行されることを、リキニウス・ティモテウスは問答契約によって問い、子供の権利を有するスタティア・イレネは約束した。
 

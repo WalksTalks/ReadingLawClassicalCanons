@@ -147,7 +147,7 @@ Parsons, The Oxyrhynchus Papyri, XXXI, London, 1966, n. 2582 ; Bieżuńska-Mało
 内側の文字：
 
 
-> A . . . . o . . . . . . o L. Iunio cos. | VI k. Septembres P. Alfe|nus Varus trecena|rius Augussti scripsi | me accepisse ab L. Cae|cilio Iuqundo (sestertios) uigin|ti quinque quadrin|gentos triginta noue(m) | nummo[s] ex auctione ue|naliciaria P. Alfeni | Pollion«n»is de(curionis) N. Epri | Niciae || pro parte eius <pecuniae> quam | stipulatus est ex | delegatu eorum. | Acctum Iulianis Cos. | sta[t]i[on]e Nucherina.
+> A . . . . o . . . . . . o L. Iunio cos. | VI k. Septembres P. Alfe|nus Varus trecena|rius Augussti scripsi | me accepisse ab L. Cae|cilio Iuqundo (sestertios) uigin|ti quinque quadrin|gentos triginta noue(m) | nummo[s] ex auctione ue|naliciaria P. Alfeni | Pollion«n»is de(curionis) N. Epri | Niciae || pro parte eius \<pecuniae> quam | stipulatus est ex | delegatu eorum. | Acctum Iulianis Cos. | sta[t]i[on]e Nucherina.
 
 ……ルキウス・ユニウスが執政官の年（後53年）、9月1日の6日前（8月27日）、私アウグストゥスの近衛三百人隊長（トレケナリウス）プブリウス・アルフェヌス・ウァルスは、十人隊長（?）プブリウス・アルフェヌス・ポッリオとヌメリウス・エプリウス・ニキアスの奴隷競売から、ルキウス・カエキリウス・ユクンドゥスより2万5,439セステルティウスを受け取ったことを記した。（これは）彼らの指図（デレガティオ）に基づいて彼が問答契約によって約束させた［金額］の彼の持分としてである。ユリウスの陣営（?）、ヌケリアの駐屯所にて作成。
 
@@ -322,7 +322,7 @@ Parsons, The Oxyrhynchus Papyri, XXXI, London, 1966, n. 2582 ; Bieżuńska-Mało
 第2板の余白：
 
 
-> [Ch]irograp<h>um [S]al[ui].
+> [Ch]irograp\<h>um [S]al[ui].
 
 ［サ］ル［ウィウス］の手書き証書。
 
@@ -564,7 +564,7 @@ De Petra, Le tavolette cerate di Pompei rinvenute a' 3 e 5 luglio 1875, Roma, 18
 内側の文字：
 
 
-> [Q. C]oelio Caltilio Iusto L. Heluio | Blaesio Proculo IIuir(is) iur(e) [d(icundo)] | pr. idus Martias. | Secundus [c]o[lonoru]m coloniae | Ven[e]riae Corneliae seruos | accepi <ab> P. Terentio Prim[o] | (sestertios) DCCLXXVI reliquos ob auitum e[t] | patritum fundi Audiani | nomine Stali Inuenti || iussu Caltili Iusti et | Helui Procu[li]. | Act(um) Pomp[eis] | D. Iunio Torquat[o Sil]ano | Q. Haterio Ant[onino co]s.
+> [Q. C]oelio Caltilio Iusto L. Heluio | Blaesio Proculo IIuir(is) iur(e) [d(icundo)] | pr. idus Martias. | Secundus [c]o[lonoru]m coloniae | Ven[e]riae Corneliae seruos | accepi \<ab> P. Terentio Prim[o] | (sestertios) DCCLXXVI reliquos ob auitum e[t] | patritum fundi Audiani | nomine Stali Inuenti || iussu Caltili Iusti et | Helui Procu[li]. | Act(um) Pomp[eis] | D. Iunio Torquat[o Sil]ano | Q. Haterio Ant[onino co]s.
 
 クィントゥス・コエリウス・カルティリウス・ユストゥスとルキウス・ヘルウィウス・ブラエシウス・プロクルスが司法担当二人官の年、3月のイドゥスの前日（3月14日）、私ウェヌス・コルネリア植民市の植民市民団の奴隷セクンドゥスは、スタリウス・インウェントゥスの名義で、アウディウス農場の祖父伝来・父祖伝来の（地代）（?）の残額776セステルティウスを、カルティリウス・ユストゥスとヘルウィウス・プロクルスの命により、プブリウス・テレンティウス・プリムスから受け取った。ポンペイにて作成。デキムス・ユニウス・トルクァトゥス・シラヌスとクィントゥス・ハテリウス・アントニヌスが執政官の年（後53年）。
 
@@ -594,7 +594,7 @@ De Petra, Le tavolette cerate di Pompei rinvenute a' 3 e 5 luglio 1875, Roma, 18
 表題（インデクス）：
 
 
-> Chirograp<h>um Priuati c(olonorum) c(oloniae) V(eneriae) C(orneliae) s(erui) | ob fullonicas soluti | HS ∞ DCLII anni primi.
+> Chirograp\<h>um Priuati c(olonorum) c(oloniae) V(eneriae) C(orneliae) s(erui) | ob fullonicas soluti | HS ∞ DCLII anni primi.
 
 第1年の縮絨所（の賃料）として支払われた1,652セステルティウスについての、ウェヌス・コルネリア植民市の植民市民団の奴隷プリウァトゥスの手書き証書。
 
@@ -649,7 +649,7 @@ De Petra, Le tavolette cerate di Pompei rinvenute a' 3 e 5 luglio 1875, Roma, 18
 二人のグロスフスが司法担当二人官の年、7月のイドゥスの6日前。
 
 
-> Chirograp<h>um Priuati c. c. V. C. s. | HS ∞ DCLI s(emissem) ob fullonica(m) | anni tert[i]. | T. Sextio M. Ostor(io) c(os.).
+> Chirograp\<h>um Priuati c. c. V. C. s. | HS ∞ DCLI s(emissem) ob fullonica(m) | anni tert[i]. | T. Sextio M. Ostor(io) c(os.).
 
 第3年の縮絨所（の賃料）として1,651と2分の1セステルティウスについての、ウェヌス・コルネリア植民市の植民市民団の奴隷プリウァトゥスの手書き証書。ティトゥス・セクスティウスとマルクス・オストリウスが執政官の年。
 
@@ -659,7 +659,7 @@ De Petra, Le tavolette cerate di Pompei rinvenute a' 3 e 5 luglio 1875, Roma, 18
 表題：
 
 
-> Chirograp<h>um Priuati c. c. [V. C. s.] | HS ∞ DCLI s. ob fullonic[a(m)] | anni terti. | Duobus Grosp<h>is d. u. i. d. | M. Ostorio T. Sextio cos. | VI idus Iulias.
+> Chirograp\<h>um Priuati c. c. [V. C. s.] | HS ∞ DCLI s. ob fullonic[a(m)] | anni terti. | Duobus Grosp\<h>is d. u. i. d. | M. Ostorio T. Sextio cos. | VI idus Iulias.
 
 第3年の縮絨所（の賃料）として1,651と2分の1セステルティウスについての、ウェヌス・コルネリア植民市の植民市民団の奴隷プリウァトゥスの手書き証書。二人のグロスフスが司法担当二人官、マルクス・オストリウスとティトゥス・セクスティウスが執政官の年、7月のイドゥスの6日前。
 
@@ -958,7 +958,7 @@ Wilcken, Aegyptische Urkunden aus den Königlichen Museen zu Berlin, Griechische
 シルウァヌス信徒団（ファミリア）の規約。幸運あれ。信徒団の中から、神に犠牲式を行うために長（マギステル）に選ばれた者は、各自自分の日に金庫から240セステルティウスを受け取り、自分のもとから205セステルティウスを下回らない額を加えなければならない。そうしなかったならば、300セステルティウスを支払わなければならない。
 
 
-> Cum ad | sacrum ventum erit, ne quis litiget | neve rixam faciat neve extrane|um invitet ea die : si ita fecerit, d(are) d(ebeat) (sestertios) XX. | Qui ex ea familia decesserit, ut ei confe||rant singuli (sestertios) VIII. Ne quis decumanis | moram faciat plus triduo : qui ita fece|rit aut exequias non fuerit nisi certa | causa, d(are) d(ebeat) (sestertios) XX. Ex cuius decuria deliquerit, | eorum cura erit tollere : si ita non feceri<n>t, d(are) d(ebeant) (sestertios) X. || Item qui ex eo corpore decesserit, sequi eum | debeat aut heredem eius (sestertii) DLX et locus eius | (sestertiorum) C, si tamen testamento suo nominarit : | si minus, caducum erit. Hoc amplius | dare legare debeat familiae (sestertios) L n(ummos). || Decumani quisquis decuriae suae non | denuntiarit d(are) d(ebent) (sestertios) V in singulos hom(ines).
+> Cum ad | sacrum ventum erit, ne quis litiget | neve rixam faciat neve extrane|um invitet ea die : si ita fecerit, d(are) d(ebeat) (sestertios) XX. | Qui ex ea familia decesserit, ut ei confe||rant singuli (sestertios) VIII. Ne quis decumanis | moram faciat plus triduo : qui ita fece|rit aut exequias non fuerit nisi certa | causa, d(are) d(ebeat) (sestertios) XX. Ex cuius decuria deliquerit, | eorum cura erit tollere : si ita non feceri\<n>t, d(are) d(ebeant) (sestertios) X. || Item qui ex eo corpore decesserit, sequi eum | debeat aut heredem eius (sestertii) DLX et locus eius | (sestertiorum) C, si tamen testamento suo nominarit : | si minus, caducum erit. Hoc amplius | dare legare debeat familiae (sestertios) L n(ummos). || Decumani quisquis decuriae suae non | denuntiarit d(are) d(ebent) (sestertios) V in singulos hom(ines).
 
 犠牲式に集まったときは、何人も争わず、喧嘩をせず、その日に部外者を招いてはならない。そうしたならば、20セステルティウスを支払わなければならない。その信徒団の中から死亡した者があれば、各自がその者のために8セステルティウスを拠出する。何人も十人組長（デクマヌス）に対して3日を超えて遅延してはならない。そうした者、または確かな理由なく葬列に参加しなかった者は、20セステルティウスを支払わなければならない。違反した者の属する十人組（デクリア）の者たちが、（拠出金を）取り立てる責任を負う。そうしなかったならば、彼らは10セステルティウスを支払わなければならない。同じくその団体の中から死亡した者には、560セステルティウスが彼またはその相続人に帰属しなければならず、彼の（墓の）場所は100セステルティウスとする。ただし遺言でその者を指名した場合に限る。そうでなければ、（その金は）帰属者なきもの（カドゥクム）となる。さらに、（その者は）信徒団に50セステルティウスを与え、または遺贈しなければならない。十人組長で、自分の十人組に通知しなかった者は誰であれ、1人につき5セステルティウスを支払わなければならない。
 

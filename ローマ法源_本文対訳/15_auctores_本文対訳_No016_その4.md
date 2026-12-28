@@ -1643,7 +1643,7 @@
 282.　【IN MEDIO（真ん中に）】 前庭の〔真ん中〕、の意か、あるいは絶対的な用法であり、これはアエネアスがそこから出て行くことになる象牙の門であると理解する。このことは、入ることも出ることも見せかけで偽りであるならば、これらすべてが見せかけであることを示している。
 
 
-> 283. VLMUS OPACA, INGENS distinguenda sunt ista propter duo epitheta. et quidam tradunt ideo in ulmo somnia inducta, quod vino gravati vana somnient et ulmus apta sit viti: et ideo apud inferos rem inanem * * * PANDIT non aperit, sed expandit, id est extendit. et <dicunt> quidam 'pandit' ab eo, quod est 'aperit' venire; nam quod apertum, est latius diffusum: hinc est "patulae recubans sub tegmine fagi''.
+> 283. VLMUS OPACA, INGENS distinguenda sunt ista propter duo epitheta. et quidam tradunt ideo in ulmo somnia inducta, quod vino gravati vana somnient et ulmus apta sit viti: et ideo apud inferos rem inanem * * * PANDIT non aperit, sed expandit, id est extendit. et \<dicunt> quidam 'pandit' ab eo, quod est 'aperit' venire; nam quod apertum, est latius diffusum: hinc est "patulae recubans sub tegmine fagi''.
 
 283.　【ULMUS OPACA, INGENS（陰深い、巨大な楡）】 二つの形容語のゆえにこれらは区切るべきである。ある人々は、楡の木に夢が置かれたのは、葡萄酒に酔った者が空しい夢を見、楡は葡萄に適しているからだと伝えている。それゆえ冥界では空しいものを〔欠文〕。【PANDIT（広げる）】 開くのではなく広げる、すなわち伸ばす、の意。ある人々は「pandit」は「開く」から来ていると〔言う〕。開いているものはより広く広がっているからである。ここから「広がった（patulae）ブナの木陰に横たわって」とある。
 

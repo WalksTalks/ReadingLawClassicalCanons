@@ -89,13 +89,13 @@ descriptum et recognitum ex tabula ae|nea quae fixa est Romae in muro post | tem
 AE 1888, n. 10 ; CIL XVI (1936), n. 45.
 C a v a l r y
 ( AD 122 )
-M. Acilio Av<<an>>iola et Pansa cos. ° pridie nonas Ianuarias. T. Haterius Nepos praef. Aeg. ° L. Valerio Nostro equiti ° alae Vocontiorum turma ° Gaviana emerito hone°stam missionem dedit. °
+M. Acilio Av<\<an>>iola et Pansa cos. ° pridie nonas Ianuarias. T. Haterius Nepos praef. Aeg. ° L. Valerio Nostro equiti ° alae Vocontiorum turma ° Gaviana emerito hone°stam missionem dedit. °
 [Pe?]rlegi o(mnia) s(upra) s(cripta) e(t) h(onestam) m(issionem) dedi prid(ie) non(as).
 ——————
 CIL III, Suppl., p. 2008 ; de Ricci, RHD, 30, 1906, p. 471 ; Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 277, n. 100.
 F l e e t
 ( February 18, AD 129 )
-Imp. Caesar, divi Traiani Parthici f., divi Nervae nepos, Traianus Hadrianus Aug(ustus), pont(ifex) max(imus), trib(unicia) potest(ate) XII<I> , co(n)s(ul) III, p(ater) p(atriae)
+Imp. Caesar, divi Traiani Parthici f., divi Nervae nepos, Traianus Hadrianus Aug(ustus), pont(ifex) max(imus), trib(unicia) potest(ate) XII\<I> , co(n)s(ul) III, p(ater) p(atriae)
 iis, qui militaverunt in classe praetoria Misenensi, quae est sub Iulio Frontone, sex et viginti stipendis emeritis dimissis honesta missione,
 quorum nomina subscripta sunt, ipsis liberis posterisque eorum civitatem dedit et conubium cum uxoribus, quas tunc habuissent, cum est civitas iis data, aut, si qui caelibes essent, cum iis, quas postea duxissent dumtaxat singuli singulas.
 a.d. XII k. Mart. P. Iuuentio Celso II, Q. Iulio Balbo cos.
@@ -114,9 +114,9 @@ Cod. Vat. 5248, p. 49 ; CIL XVI (1936), n. 74 = CIL III, p. 875 ; Girard & Senn,
 C e r t i f i c a t e o f « H o n e s t a M i s s i o »
 ( January 22, AD 150 )
 Descriptum et recognitum ex libello proposito cum alis in portico Iuniae Ba...ae, in quo scriptum erat id quod infra scriptum est :
-Vil<l>io Kadoleg(ato) Aug(usti) pr(o) pr(aetore) ab veteranis legionis X Fr(etensis) n(umero) XXII, qui militare coeperunt Glabrione et Torquato item Pa[ulino] et Aquilino cos., quorum nomina subiecta sunt. Cum militaverimus, domine, in classe praetoria Misenensis et ex indulgentia divi Hadriani in leg(ionem) Fr(etensem) translatis [a(nnos)] super XX omnia nobis uti bonis militibus constiterint, nunc quoque felicissimis temporibus Sacramento absoluti sumus, et in patriam Alexandriam ad Aegyptum ituri petimus et rogamus, digneris nobis adfirmare a te missos esse, ut ex adfirmatione tua appareat nos ex eadem legione missos esse, non ex classe, ut possit rebus necesari subscriptio tua instrumenti causa nobis prodesse et humanitati tuae in perpetuo gratias agamus.
+Vil\<l>io Kadoleg(ato) Aug(usti) pr(o) pr(aetore) ab veteranis legionis X Fr(etensis) n(umero) XXII, qui militare coeperunt Glabrione et Torquato item Pa[ulino] et Aquilino cos., quorum nomina subiecta sunt. Cum militaverimus, domine, in classe praetoria Misenensis et ex indulgentia divi Hadriani in leg(ionem) Fr(etensem) translatis [a(nnos)] super XX omnia nobis uti bonis militibus constiterint, nunc quoque felicissimis temporibus Sacramento absoluti sumus, et in patriam Alexandriam ad Aegyptum ituri petimus et rogamus, digneris nobis adfirmare a te missos esse, ut ex adfirmatione tua appareat nos ex eadem legione missos esse, non ex classe, ut possit rebus necesari subscriptio tua instrumenti causa nobis prodesse et humanitati tuae in perpetuo gratias agamus.
 L. Petronius Saturninus edidi pro me et conveteranis meis. Pomponius scribi (sic).
-Subscriptio. Veterani ex legionibus instrumentum accipere non solent, attamen Sacramento vos a me iussu imperatoris n(ostri) solutos notum fieri praefecto Aegypti desideratis. Sportulam et instrumentum dabo p...e. Actum in col(onia) I Fl(avia) Aug(usta) Caes(area) XI kal. Februar. Squilla Gallicano et Carmin<n>io Vetere cos.
+Subscriptio. Veterani ex legionibus instrumentum accipere non solent, attamen Sacramento vos a me iussu imperatoris n(ostri) solutos notum fieri praefecto Aegypti desideratis. Sportulam et instrumentum dabo p...e. Actum in col(onia) I Fl(avia) Aug(usta) Caes(area) XI kal. Februar. Squilla Gallicano et Carmin\<n>io Vetere cos.
 ——————
 Degrassi, Aegyptus, 10, 1929, p. 242 ; Seston, Phil, 1933, pp. 375-395 ; Papiri greci e latini, XII, Firenze, 1943-51, n. 1226 ; Girard & Senn, Les lois des Romains, Napoli, 1977, pp. 252-253, n. 2.
 F o r e i g n S o l d i e r

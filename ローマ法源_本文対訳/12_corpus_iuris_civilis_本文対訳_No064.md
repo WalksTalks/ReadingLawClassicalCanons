@@ -1168,7 +1168,7 @@
 （首項）我々がひそかに占有すると言うのは、自分に争いを提起するであろうと疑い、そうされることを恐れていた者の知らないうちに、窃盗的に占有に入った者のことである。他方、ひそかにではなく占有していたときに身を隠した者は、ひそかに占有しているとは見られない立場にある。なぜなら、占有を保持する方法ではなく、占有を得た起源が探求されるべきだからである。そして、その物が帰属する者の知りかつ欲するところにより、または何らかの善意の理由によって占有を得る者は、誰もひそかに占有を開始するのではない。それゆえ、とポンポニウスは言う、将来の争いを恐れて、恐れている相手の知らないうちに窃盗的に占有に入る者が、ひそかに占有を得るのである。
 
 
-> 1. Qui ad nundinas profectus neminem reliquerit et, dum ille a nundinis redit, aliquis occupaverit possessionem, videri eum clam possidere Labeo scribit: retinet ergo possessionem is, qui ad nundinas abiit <abit>: verum si revertentem dominum non admiserit, vi magis intellegi possidere, non clam.
+> 1. Qui ad nundinas profectus neminem reliquerit et, dum ille a nundinis redit, aliquis occupaverit possessionem, videri eum clam possidere Labeo scribit: retinet ergo possessionem is, qui ad nundinas abiit \<abit>: verum si revertentem dominum non admiserit, vi magis intellegi possidere, non clam.
 
 1. 市場に出かけて誰も残さなかった者がいて、彼が市場から戻る間に誰かが占有を占拠した場合、その者はひそかに占有していると見られる、とラベオは書いている。したがって、市場に出かけた者は占有を保持している。しかし、〔占拠者が〕戻ってきた所有者を受け入れなかった場合には、ひそかにではなく、むしろ暴力によって占有していると解される。
 
@@ -1410,7 +1410,7 @@
 1. 敵の権力下に入った者については、自己の物の権利を保持することについて特別の法がある。しかし、彼らは有体的には占有を失う。なぜなら、彼ら自身が他の者によって占有されている以上、何かを占有しているとは見られないからである。したがって、彼らが帰還したときには、たとえその間誰も彼らの物を占有していなかったとしても、新たな占有が必要となる。
 
 
-> 2. Item quaero, si vinxero liberum hominem ita, ut eum possideam, an omnia, quae is <si> possidebat, ego possideam per illum. Respondit: si vinxeris hominem liberum, eum te possidere non puto: quod cum ita se habeat, multo minus per illum res eius a te possidebuntur: neque enim rerum natura recipit, ut per eum aliquid possidere possimus, quem civiliter in mea potestate non habeo.
+> 2. Item quaero, si vinxero liberum hominem ita, ut eum possideam, an omnia, quae is \<si> possidebat, ego possideam per illum. Respondit: si vinxeris hominem liberum, eum te possidere non puto: quod cum ita se habeat, multo minus per illum res eius a te possidebuntur: neque enim rerum natura recipit, ut per eum aliquid possidere possimus, quem civiliter in mea potestate non habeo.
 
 2. 同じく、私が自由人を占有するように縛った場合、彼が占有していたすべての物を私が彼を通じて占有するか否かを問う。〔彼は〕解答した。汝が自由人を縛ったとしても、汝が彼を占有するとは私は考えない。そうである以上、なおさら彼を通じて彼の物が汝によって占有されることはないであろう。なぜなら、私が市民法上自己の権力下に有しない者を通じて我々が何かを占有しうることを、事物の本性は受け入れないからである。
 

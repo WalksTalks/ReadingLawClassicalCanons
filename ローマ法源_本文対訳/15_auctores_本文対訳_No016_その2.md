@@ -718,7 +718,7 @@
 【PELAGO（大海で）】水の豊かさで、である。
 
 
-> PREMIT populatur, vastat. sane multi 'it mare proruptum' et 'pelago premit arva sonanti' hoc intellegi volunt, quod tanta est in illis locis accessa quae dicitur maris, ut per ora Timavi, id est usque ad initium fontis mare ascendat. unde ait 'it mare proruptum et pelago p. a.', id est <ut> aqua maris premat arva, hoc est litora vicina cooperiat. constat autem et in illo loco accessam maris usque ad montem pervenire et per omne litus Venetiarum mare certis horis et accedere per infinitum et recedere. Timavus autem in Histria est inter Aquileiam et Tergestum.
+> PREMIT populatur, vastat. sane multi 'it mare proruptum' et 'pelago premit arva sonanti' hoc intellegi volunt, quod tanta est in illis locis accessa quae dicitur maris, ut per ora Timavi, id est usque ad initium fontis mare ascendat. unde ait 'it mare proruptum et pelago p. a.', id est \<ut> aqua maris premat arva, hoc est litora vicina cooperiat. constat autem et in illo loco accessam maris usque ad montem pervenire et per omne litus Venetiarum mare certis horis et accedere per infinitum et recedere. Timavus autem in Histria est inter Aquileiam et Tergestum.
 
 【PREMIT（押しつぶす）】荒らし、荒廃させる、である。たしかに多くの人は「噴き出した海が進み」と「とどろく大海で野を押しつぶす」を次のように理解したがる。その地方では「海の上げ潮」と呼ばれるものが非常に大きく、ティマウスの口を通って、すなわち泉の始まりまで海が上ってくる、と。それゆえ「噴き出した海が進み、大海で野を押しつぶす」、すなわち海水が野を押しつぶす、つまり近隣の岸を覆う、と言うのである。そしてその場所では海の上げ潮が山にまで達し、ウェネティアの海岸全体にわたって海が決まった時刻に果てしなく満ちては引くことは確かである。なおティマウスはヒストリアにあり、アクィレイアとテルゲストゥムの間にある。
 
@@ -1553,7 +1553,7 @@
 325.　【ORSUS（話し始めた）】ここでは始めた、であり、別の場合には終えた、である。「こうしてユッピテルは語った（orsus）」のように。しかしそこでは本来の意味で置き、ここでは流用されている。過去分詞だからである。
 
 
-> 326. AVDITA NEQUE VISA hinc probatur quia superius haec interrogaverat Venus. sane quidam 'audita' ad illud responsum volunt 'clamore prementem'; <ut> ad 'vidistis si quam' 'neque visa' responderit.
+> 326. AVDITA NEQUE VISA hinc probatur quia superius haec interrogaverat Venus. sane quidam 'audita' ad illud responsum volunt 'clamore prementem'; \<ut> ad 'vidistis si quam' 'neque visa' responderit.
 
 326.　【AUDITA NEQUE VISA（聞かれもせず、見られもしなかった）】ここから、上でウェヌスがこれらのことを尋ねていたことが証明される。たしかにある人々は「聞かれ」を「叫び声で追い立てる」への答えと考える。〈すなわち〉「もし誰かを見たなら」に対して「見られもしなかった」と答えたのである。
 
@@ -1943,7 +1943,7 @@
 374.　【CLAUSO（閉ざされた）】詩人の慣習による。彼らは天が夜には閉ざされ、昼には開かれると言う。そこから「天の門が轟く」や「両開きの館に座る」がある。
 
 
-> COMPONET finiet, ut "oblato gaudens componi foedere bellum'' et "<non> nostrum inter vos tantas conponere lites''. alibi pro disponere, ut "nec conponere opes norant'', alibi pro coniungere, ut "conponens manibusque manus'', alibi pro conparare, ut "sic parvis conponere magna solebam'', alibi pro fundare, ut "nunc placida conpostus''.
+> COMPONET finiet, ut "oblato gaudens componi foedere bellum'' et "\<non> nostrum inter vos tantas conponere lites''. alibi pro disponere, ut "nec conponere opes norant'', alibi pro coniungere, ut "conponens manibusque manus'', alibi pro conparare, ut "sic parvis conponere magna solebam'', alibi pro fundare, ut "nunc placida conpostus''.
 
 【COMPONET（収めるであろう）】終わらせるであろう、である。「差し出された盟約によって戦争が収められる（componi）のを喜んで」や「あなた方の間のこれほどの争いを収める（componere）のは私の務め〈ではない〉」のように。別の箇所では配置するの代わりであり、「富を蓄えること（componere）を知らなかった」のように、別の箇所では結びつけるの代わりであり、「手と手を合わせて（componens）」のように、別の箇所では比べるの代わりであり、「こうして小さなものに大きなものを比べる（componere）のが常であった」のように、別の箇所では安置するの代わりであり、「いま穏やかに安らいで（compostus）」のようにである。
 

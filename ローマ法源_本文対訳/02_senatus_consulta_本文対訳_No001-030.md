@@ -34,12 +34,12 @@
 （注1）ロベールの読み：「元老院〔の決議を与えた〕」
 
 
-> (2) Τρικκαίο̣[ις](?)
+> (2) Τρικκαίο̣[ις]\(?)
 
 （注2）「トリッカ人に」（？）
 
 
-> (3) ἡμερ<ῶ>[ν](?)
+> (3) ἡμερ<ῶ>[ν]\(?)
 
 （注3）「日々の」（？）
 
@@ -71,7 +71,7 @@ Giannopoulos, Ἐφημερἱς 'Αρχαιολογικὴ, 1934-35, n. 1, pp. 
 （C・G・ブルンス『古ローマ法源』第1巻、テュービンゲン、1909年、189頁、第44番）
 
 
-> . . . eisque curarent tu[erenturque ar]bitratu aedilium pleibeium, [quei]- comque essent, neive ustrinae in eis loceis regionibusve nive foci ustri- nae<<ve>> caussa fierent, nive stercus terra[m]ve intra ea loca fecisse coniecisseve veli[t]
+> . . . eisque curarent tu[erenturque ar]bitratu aedilium pleibeium, [quei]- comque essent, neive ustrinae in eis loceis regionibusve nive foci ustri- nae<\<ve>> caussa fierent, nive stercus terra[m]ve intra ea loca fecisse coniecisseve veli[t]
 
 ……そして彼らがそれらを、その時々の平民按察官の判断により管理し［保全すること］。またそれらの場所や区域に火葬場が設けられず、火葬のための炉も設けられないこと。またそれらの場所の内側に糞を捨て、または土を投げ入れたと
 
@@ -131,7 +131,7 @@ Carcaterra, Annali dell'Università di Bari, 5, 1942, pp. 59 ss. ; Luzzatto, Pro
 I.
 
 
-> . . . eisque curarent tu[erenturque | ar]bitratu aedilium plebeium, [quei] | comque essent ; neive ustrinae in | eis loceis regionibusve nive foci ustri | nae<ve> caussa fierent ; nive stercus terram || ve intra ea loca fecisse coniecisseve velit | quei haec loca ab paago Montano | [redempta habebit ; et uti, II.
+> . . . eisque curarent tu[erenturque | ar]bitratu aedilium plebeium, [quei] | comque essent ; neive ustrinae in | eis loceis regionibusve nive foci ustri | nae\<ve> caussa fierent ; nive stercus terram || ve intra ea loca fecisse coniecisseve velit | quei haec loca ab paago Montano | [redempta habebit ; et uti, II.
 
 ……そして彼らがそれらを、その時々の平民按察官の判断により管理し［保全すること］。またそれらの場所や区域に火葬場が設けられず、火葬のための炉も設けられないこと。また山の村からこれらの場所［を請け負う］者が、それらの場所の内側に糞を捨て、または土を投げ入れたと望んでも〔ならない〕。［そして、　II.
 
@@ -400,12 +400,12 @@ Fabretti, Inscriptionum antiquarum quae in aedibus paternis asservantur explicat
 執政官、ルキウスの子クイントゥス・マルキウスとルキウスの子スプリウス・ポストゥミウスが、10月のノナエ（10月7日）にドゥエッロナ（ベッローナ）神殿で元老院に諮った。記録に立ち会った者：マルクスの子マルクス・クラウディウス、プブリウスの子ルキウス・ウァレリウス、ガイウスの子クイントゥス・ミヌキウス。
 
 
-> De Bacanalibus quei foideratei | esent, ita exdeicendum censuere : Neiquis eorum [B]acanal habuise uelet ; seiques | esent, quei sibei deicerent necesus ese Bacanal habere, eeis utei ad pr(aitorem) urbanum || Romam uenirent, deque eeis rebus, ubei eorum u[e]r[b]a audita essent, utei senatus | noster decerneret, dum ne minus senator<i>bus C adesent <quom e>a res consoleretur. | Bacas vir nequis adiese uelet ceiuis Romanus neue nominus Latini neue socium | quisquam, nisei pr(aitorem) urbanum adiesent isque de senatuos sententiad, dum ne | minus senatoribus C adesent, quom ea res cosoleretur, iousisent. Censuere.
+> De Bacanalibus quei foideratei | esent, ita exdeicendum censuere : Neiquis eorum [B]acanal habuise uelet ; seiques | esent, quei sibei deicerent necesus ese Bacanal habere, eeis utei ad pr(aitorem) urbanum || Romam uenirent, deque eeis rebus, ubei eorum u[e]r[b]a audita essent, utei senatus | noster decerneret, dum ne minus senator\<i>bus C adesent \<quom e>a res consoleretur. | Bacas vir nequis adiese uelet ceiuis Romanus neue nominus Latini neue socium | quisquam, nisei pr(aitorem) urbanum adiesent isque de senatuos sententiad, dum ne | minus senatoribus C adesent, quom ea res cosoleretur, iousisent. Censuere.
 
 同盟者であるバッカス祭儀の者たちについて、次のように告示すべきことを〔元老院は〕決議した。彼らのうち何人もバッカス祭儀の場（バッカナル）を持とうとしてはならない。自分はバッカナルを持つ必要があると言う者がいるならば、その者たちはローマの首都法務官のもとに来ること。そしてそれらの事項について、彼らの言い分が聴かれたうえで、その件が諮られるときに100人以上の元老院議員が出席している限りで、我らが元老院が決定すること。ローマ市民であれラテン名の者であれ同盟者であれ、男は何人もバッカスの巫女たちのもとに赴こうとしてはならない。ただし首都法務官のもとに赴き、その者が、その件が諮られるときに100人以上の元老院議員が出席したうえでの元老院の意見に基づいて命じた場合はこの限りでない。〔元老院は〕このように決議した。
 
 
-> || Sacerdos nequis uir eset ; magister neque uir neque mulier quisquam eset ; | neue pecuniam quisquam eorum comoine[m h]abuise uelet ; neue magistratum | neue pro magistratu[d] neque uirum [neque mul]ierem qui<s>quam fecise uelet ; | neve posthac inter sed conioura[se neu]e comuouise neue conspondise | neue conpromesise. uelet neue quisquam fidem inter sed dedise uelet. || Sacra in [o]quoltod ne quisquam fecise uelet, neue in poplicod neue in | preiuatod neue exstrad urbem sacra quisquam fecise uelet, nisei | p(raitorem) urbanum adieset, isque de senatuos sententiad, dum ne minus | senatoribus C adesent, quom ea res consoleretur, iousisent. Censuere. | Homines plous V oinuorsei uirei atque mulieres sacra ne quisquam || fecise uelet, neue inter ibei uirei plous duobus, mulieribus plous tribus | arfuise uelent, nisei de pr(aitoris) urbani senatuosque sententiad, utei suprad | scriptum est.
+> || Sacerdos nequis uir eset ; magister neque uir neque mulier quisquam eset ; | neue pecuniam quisquam eorum comoine[m h]abuise uelet ; neue magistratum | neue pro magistratu[d] neque uirum [neque mul]ierem qui\<s>quam fecise uelet ; | neve posthac inter sed conioura[se neu]e comuouise neue conspondise | neue conpromesise. uelet neue quisquam fidem inter sed dedise uelet. || Sacra in [o]quoltod ne quisquam fecise uelet, neue in poplicod neue in | preiuatod neue exstrad urbem sacra quisquam fecise uelet, nisei | p(raitorem) urbanum adieset, isque de senatuos sententiad, dum ne minus | senatoribus C adesent, quom ea res consoleretur, iousisent. Censuere. | Homines plous V oinuorsei uirei atque mulieres sacra ne quisquam || fecise uelet, neue inter ibei uirei plous duobus, mulieribus plous tribus | arfuise uelent, nisei de pr(aitoris) urbani senatuosque sententiad, utei suprad | scriptum est.
 
 男は何人も神官となってはならない。男も女も何人も長（マギステル）となってはならない。また彼らのうち何人も共同の金庫を持とうとしてはならない。また何人も男も女も政務官や政務官代理を任じようとしてはならない。また今後、互いに誓い合い、共に誓約し、共に約束し、互いに保証し合おうとしてはならず、また何人も互いに信義を与え合おうとしてはならない。何人も秘密に祭儀を行おうとしてはならない。また何人も公の場でも私的な場でも市外でも祭儀を行おうとしてはならない。ただし首都法務官のもとに赴き、その者が、その件が諮られるときに100人以上の元老院議員が出席したうえでの元老院の意見に基づいて命じた場合はこの限りでない。〔元老院は〕このように決議した。何人も、男女合わせて5人を超える者で祭儀を行おうとしてはならず、またそこに男は2人を超えて、女は3人を超えて列席しようとしてはならない。ただし上に記したとおり、首都法務官と元老院の意見による場合はこの限りでない。
 

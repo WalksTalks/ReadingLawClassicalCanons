@@ -58,7 +58,7 @@
 【LAVTIS MUGIRE CARINIS（瀟洒なカリナエで鳴く）】 カリナエ（carinae）とは、テッルスの神殿の周りにあった、船底（carina）の形に作られた建物である。「瀟洒な」と言ったのは、建物の優雅さのためか、あるいは古い区（curiae veteres）で生まれ瀟洒なカリナエで育てられたアウグストゥスのためである。他の人々は、門の前の郊外の畑が大切（carus）だったのでカリナエと名づけられた丘だと言う。他の人々は、瀟洒な場所とはその地区に設けられて使節を迎えるのが常であった場所だとする。他の人々は、そこに高貴なサビニ人が住み、その一族は嫉み、悪口を言う（carinare）のが常だったからだとする。carinare とは誹謗することである。エンニウス「対して誹謗する言葉と卑猥なことを口にして」、他所で「誹謗の紙片にこれを出すことは私にふさわしくない」。他の人々は、サビニ人が迫りローマ人が逃げていたとき、熱湯の噴出によって自分たちも救われ、敵も追撃を阻まれた〈から、あるいは〉温水が傷を洗うのに適していたので、その場所が lautulus（洗い場）と呼ばれたのだとする。
 
 
-> 363. VICTOR ALCIDES SUBIIT hic ius pontificale quibusdam videtur subtiliter tangere: domus enim, in qua pontifex habitat, regia dicitur, quod in ea rex sacrificulus habitare consuesset, sicut flaminia domus, in qua flamen habitat, dicebatur: quod hic ostendit ex persona Euandri, quem facit orantem ut Aeneas suam ingrederetur domum, non utique profanam, sed sacratam, scilicet quae fuerit hospitium Herculis, illis versibus 'haec, inquit, limina victor Alcides subiit, haec illum regia cepit'. quem etiam honore divinae dignationis sociat adiciens 'aude hospes contemnere opes et te quoque dignum finge deo': haec enim dicendo quid aliud agit, quam ut sacratae religionis usum tribuat antisti * * * divina communia, utpote quem etiam pontificali honore nuncupaverat, dicens 'maxime Teucrorum ductor': neque enim quia ductor eo maximus, sed quia maximus eo * * * omnia. regiae autem verius meminit dicendo 'tecta subibant pauperis Euandri' <et> 'Romanoque foro': quis enim ignorat regiam, ubi Numa habitaverit, in radicibus Palatii finibusque Romani fori esse?
+> 363. VICTOR ALCIDES SUBIIT hic ius pontificale quibusdam videtur subtiliter tangere: domus enim, in qua pontifex habitat, regia dicitur, quod in ea rex sacrificulus habitare consuesset, sicut flaminia domus, in qua flamen habitat, dicebatur: quod hic ostendit ex persona Euandri, quem facit orantem ut Aeneas suam ingrederetur domum, non utique profanam, sed sacratam, scilicet quae fuerit hospitium Herculis, illis versibus 'haec, inquit, limina victor Alcides subiit, haec illum regia cepit'. quem etiam honore divinae dignationis sociat adiciens 'aude hospes contemnere opes et te quoque dignum finge deo': haec enim dicendo quid aliud agit, quam ut sacratae religionis usum tribuat antisti * * * divina communia, utpote quem etiam pontificali honore nuncupaverat, dicens 'maxime Teucrorum ductor': neque enim quia ductor eo maximus, sed quia maximus eo * * * omnia. regiae autem verius meminit dicendo 'tecta subibant pauperis Euandri' \<et> 'Romanoque foro': quis enim ignorat regiam, ubi Numa habitaverit, in radicibus Palatii finibusque Romani fori esse?
 
 363.　【VICTOR ALCIDES SUBIIT（勝者アルキデスが入った）】 ここで詩人は神祇官の法に巧妙に触れていると見る人々がいる。神祇官の住む家はレギア（regia）と呼ばれる。そこに祭儀王（rex sacrificulus）が住むのが常であったからであり、同様にフラメン祭司の住む家はフラミニアと呼ばれた。このことを詩人はここでエウアンドルスの口を通して示している。彼はアエネアスに、決して俗なものではなく聖なる家、すなわちヘルクレスの宿となった家に入るよう懇願させられており、あの詩句「ここに、と彼は言う、勝者アルキデスが入った、この王宮（regia）が彼を迎えた」とある。さらに「客人よ、富を軽んじる勇気をもて、そしておまえも神にふさわしく身を整えよ」と付け加えて、神の威厳の名誉にも彼を加えている。こう言うことで、彼は聖なる宗教の用を祭司に与える以外の何をしているだろうか〔欠文〕神的なことを共有する者として。実際彼を神祇官の称号でも呼んでいた、「テウクリ人の最大の指導者よ」と言って。指導者であるから最大なのではなく、最大であるから〔欠文〕すべてを。また「貧しいエウアンドルスの家に入っていった」〈と〉「ローマの広場で」と言うことで、より正確にレギアに言及している。ヌマの住んだレギアがパラティウムの麓、ローマの広場の境にあることを誰が知らないだろうか。
 
@@ -153,7 +153,7 @@
 【ARMA ROGAVI（武具を求めた）】 ここで巧みにも冒頭で武具の名を出し、何を求めようとしているかがすでに理解されるようにしている。
 
 
-> 377. ARTIS OPISQUE TUAE duo duobus reddit, <auxilium> 'opis', arma <'artis'>: aut certe idem valet 'opis' quod 'artis'; hinc opifices.
+> 377. ARTIS OPISQUE TUAE duo duobus reddit, \<auxilium> 'opis', arma <'artis'>: aut certe idem valet 'opis' quod 'artis'; hinc opifices.
 
 377.　【ARTIS OPISQUE TUAE（あなたの技と力の）】 二つに二つを対応させている、〈援助に〉「力」、武具に〈「技」〉。あるいは確かに「opis（力）」は「artis（技）」と同じ意味である。そこから opifices（職人）。
 
@@ -808,7 +808,7 @@
 【TOTO NAMQUE FREMUNT（実際〔全海岸で〕ざわめいている）】 過去のことを語っているか、あるいは、ためらっている者たちが何を望んでいるかの推測である。
 
 
-> 498. LONGAEVUS ARVSPEX argumento aetatis vult doctum videri. quibusdam sane displicet, quod aruspicis nomen <non> addiderit, cuius aetatem auctoritatemque designat.
+> 498. LONGAEVUS ARVSPEX argumento aetatis vult doctum videri. quibusdam sane displicet, quod aruspicis nomen \<non> addiderit, cuius aetatem auctoritatemque designat.
 
 498.　【LONGAEVUS ARVSPEX（長命の臓卜師が）】 年齢を論拠として博識に見せようとしている。たしかにある人々には、年齢と権威を示しているのに臓卜師の名を加え〈なかった〉ことが不満である。
 
@@ -958,7 +958,7 @@
 【RVERE OMNIA（すべてが崩れ落ちる）】 崩壊と見えるほどに鳴るからである。他所に「天の崩落」とある。そして「visa（見えた）」と言って、すなわち心の思いにとって、とうまく和らげた。
 
 
-> 526. TYRRHENVSQUE TUBAE MUGIRE PER AETHERA CLANGOR Tyrrhenum clangorem dixit tubae ideo, quia apud Tuscos tubam constat inventam. ergo 'Tyrrhenus clangor' sonus Tyrrhenarum tubarum. et bene congruis ominibus arma nuntiantur, per sonum tubarum. et figurate per epitheti inmutationem Tyrrhenae tubae. Varro de saeculis "auditum sonum tubae de caelo'' dicit. videtur autem hic oportune Tyrrhenae tubae facta mentio, ut iam <ad> Tyrrhenorum castra vocari videatur Aeneas.
+> 526. TYRRHENVSQUE TUBAE MUGIRE PER AETHERA CLANGOR Tyrrhenum clangorem dixit tubae ideo, quia apud Tuscos tubam constat inventam. ergo 'Tyrrhenus clangor' sonus Tyrrhenarum tubarum. et bene congruis ominibus arma nuntiantur, per sonum tubarum. et figurate per epitheti inmutationem Tyrrhenae tubae. Varro de saeculis "auditum sonum tubae de caelo'' dicit. videtur autem hic oportune Tyrrhenae tubae facta mentio, ut iam \<ad> Tyrrhenorum castra vocari videatur Aeneas.
 
 526.　【TYRRHENVSQUE TUBAE MUGIRE PER AETHERA CLANGOR（そしてテュッレニアのラッパの響きが天空を通って轟く）】 ラッパの響きをテュッレニアのと言ったのは、ラッパはトゥスキ人のもとで発明されたことが明らかだからである。ゆえに「テュッレニアの響き」とはテュッレニアのラッパの音である。そして武具がラッパの音によって、ふさわしい前兆とともに告げられるのはうまい。また形容辞の転換によって比喩的にテュッレニアのラッパと言った。ウァッロは『世代について』で「天からラッパの音が聞こえた」と言う。またここでテュッレニアのラッパに言及されたのは時宜にかなっていると見える。アエネアスがすでにテュッレニア人の陣営〈へ〉呼ばれているように見えるからである。
 
@@ -1888,7 +1888,7 @@
 694.　【TELISQUE VOLATILE（そして飛び道具で飛ぶ〔鉄が〕）】 カト「飛ぶ飛び道具の下に」。
 
 
-> 695. ARVA NOVA NEPTVNIA CAEDE 'nova caede' magna, nimia: nam non dicit re vera 'nova'. <non> 'nova arva', sed 'nova caede': Homerus eruthaineto d' haimati gaia. sed non est hoc 'rubescunt'.
+> 695. ARVA NOVA NEPTVNIA CAEDE 'nova caede' magna, nimia: nam non dicit re vera 'nova'. \<non> 'nova arva', sed 'nova caede': Homerus eruthaineto d' haimati gaia. sed non est hoc 'rubescunt'.
 
 695.　【ARVA NOVA NEPTVNIA CAEDE（ネプトゥヌスの野が新たな殺戮で）】 「nova caede」とは大きな、過度の殺戮、の意。本当に「新しい」と言っているのではないからである。「新しい野」〈ではなく〉、「新たな殺戮で」である。ホメロス「大地は血で赤く染まった」。しかしこれは「赤くなる（rubescunt）」ではない。
 
@@ -1943,7 +1943,7 @@
 706.　【VERTEBANT TERGA SABAEI（サバ人が背を向けていた）】 これらの民はすべて東方の民である。
 
 
-> 707. IPSA VIDEBATVR VENTIS apud plures <legitur> Cleopatram priorem fugisse, post insecutum Antonium.
+> 707. IPSA VIDEBATVR VENTIS apud plures \<legitur> Cleopatram priorem fugisse, post insecutum Antonium.
 
 707.　【IPSA VIDEBATVR VENTIS（彼女自身が風に〔帆を張るのが〕見えた）】 多くの著作家のもとで、クレオパトラが先に逃げ、その後アントニウスが追ったと〈読まれる〉。
 

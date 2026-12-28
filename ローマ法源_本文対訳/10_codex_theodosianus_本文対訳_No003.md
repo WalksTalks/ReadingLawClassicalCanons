@@ -285,7 +285,7 @@
 第10法文
 
 
-> IMPPP. GRAT(IANUS), V[AL](ENTINI)ANUS ET T[HEODOSIUS AA]A. AD . . . . .
+> IMPPP. GRAT(IANUS), V[AL]\(ENTINI)ANUS ET T[HEODOSIUS AA]A. AD . . . . .
 
 皇帝グラティアヌス、ウァレンティニアヌス、テオドシウス三アウグストゥスより……へ。……〔欠文〕
 

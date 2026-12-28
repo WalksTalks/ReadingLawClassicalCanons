@@ -1360,7 +1360,7 @@
 （首項）パウルスは解答した。烙印を押すためではなく他の意図で付された孫の廃除は、彼が祖父の被解放者の遺言に反する遺産占有を申請しうることを妨げるべきではない。
 
 
-> 1. Quaero, an, si Titia patroni filia iactat Titium patrem suum, priusquam moreretur, litteras ad se fecisse, quibus adiceret per libertos suos maleficiis appetitum easque litteras se secutam post mortem patris libertos accusare, an <ad> aliquid ei prodesse possit haec excusatio. Paulus respondit eam, quae ex voluntate patris accusavit, non debere repelli a bonorum possessione contra tabulas, quoniam non suum iudicium, sed alienum exsecuta est.
+> 1. Quaero, an, si Titia patroni filia iactat Titium patrem suum, priusquam moreretur, litteras ad se fecisse, quibus adiceret per libertos suos maleficiis appetitum easque litteras se secutam post mortem patris libertos accusare, an \<ad> aliquid ei prodesse possit haec excusatio. Paulus respondit eam, quae ex voluntate patris accusavit, non debere repelli a bonorum possessione contra tabulas, quoniam non suum iudicium, sed alienum exsecuta est.
 
 1. 保護者の娘ティティアが、父ティティウスが死亡する前に彼女に書簡を書き、その中で自分の被解放者らによって悪事で狙われたと付け加え、彼女はその書簡に従って父の死後に被解放者らを告発したと主張する場合、この弁明が彼女に何らかの役に立ちうるかを私は尋ねる。パウルスは解答した。父の意思に従って告発した女は、自己の判断ではなく他人の判断を遂行したのであるから、遺言に反する遺産占有から排斥されるべきではない。
 

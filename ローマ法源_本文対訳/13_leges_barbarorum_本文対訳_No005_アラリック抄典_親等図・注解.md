@@ -144,7 +144,7 @@
 > quae in po-
 > teistate est.
 > FORMA H.
-> -
+> \-
 > patrue-
 > lis iuni-
 > tini ah-
@@ -855,7 +855,7 @@
 青年期：「同母の兄弟（ウテリニ）」の項を見よ。
 
 > Aetai vid. V. Ddcrepita, Firmata«
-> -
+> \-
 > .
 > Advocatus.
 > Qnod advocatus alterius esae noa possit, nisi ei per mandantem snum
@@ -2013,7 +2013,7 @@
 > Pueritia usque ad qnatnordecim, Adolescentia usqne viginti unum. Iuventus
 > usqae qaadraginta novem, Sencctus usque septuaginta. Decrepita deinccpe,
 > quae et senium dicitar nsqae ad terminuin vitae. Vir poet annos bis septein
-> - ipsa aetatis necessitate pobescit. Tunc enira moveri incipit ius generationie ία
+> \- ipsa aetatis necessitate pobescit. Tunc enira moveri incipit ius generationie ία
 > masculis. Et tunc pnrgatio feminartim quae biennio pnbertatc aua viros prae-
 > cedere aolent. Ex cod. Beg. Par. 4419. De gradibus aetatis cf. Isid. Orig.
 > XI, 2, 2—8. De Pobertate cf. Macrob. lib. VII. Saturnal. cap. 7 ct nonnulla
@@ -2085,7 +2085,7 @@
 厳しい（セウェルス）とは、本来、言葉に関わるものである。
 
 > Crudelis vero monstratur eliam sanguine: }
-> -
+> \-
 > · de Accus. (IX, 1).
 
 しかし残酷な（クルデリス）者は血によっても示される：（テオドシウス法典）「告発について」（第9巻第1章）への注。
@@ -2193,7 +2193,7 @@
 > Quatuor menses. Dnos videlicet propter fenrorem aestatis et duos ad frnctus colli-
 > gendos.
 > Hoc antiqnitas fiebant, nunc vero non ad integram cnstodiqntar, sed
-> per interposita spatia, sicut in bac sententiadicitur: ad c. 2 C*Th· deFeriis (II, 8).
+> per interposita spatia, sicut in bac sententiadicitur: ad c. 2 C\*Th· deFeriis (II, 8).
 > Antiqnitns enim, quando aliqaa conventio ex consensu fiebat, deum ibi testein in-
 > vocabant. — Nam proprie ad heredes pertinet, qnod ergo de ipsa hereditate
 > ad illum pertinebat qni pactnra irarautare voluit, totum tribaatar aliis heredibus:
@@ -2214,7 +2214,7 @@
 > nsqae ad Ticcsimnm nonam, in ceteris antetn provinciis usqne ad vlcesimnm
 > octavnra datar minoribas reclamandi licentia; onde etiatn in fine bnios senten-
 > tiae dicitnr, qnod ille, qni accnsaverit, spatinm illius hntieat, nti eins successor,
-> sive rainor sive mator stt, h*6ebatnr: ad e. 2 C Tb. de Integr. restit.' (II 16)
+> sive rainor sive mator stt, h\*6ebatnr: ad e. 2 C Tb. de Integr. restit.' (II 16)
 > nnam dicitnr, alternm in dicto intelligatar.
 > Ut si dicas homidem, bipedes ad-
 > vertis; si dicis servnm dominum intendis, unum enim es altero pendet.
@@ -2222,19 +2222,19 @@
 > ult. C. Tb. de Accusat. (IX, 1).
 > :
 > Suffragia, qansi sufferagia, quod coraitiis et electionibus consuluifl popnlis insertie
-> stans sufferat agendo et conclaraando cansam conclamando* Ad c 9 C.Tb. de
+> stans sufferat agendo et conclaraando cansam conclamando\* Ad c 9 C.Tb. de
 > Accusat. (IX, 1).
 > ' . • ' .
-> -
+> \-
 > .>.:,·•·
 > .
-> Uncia tres digitis mensuratur, ut \\%r ad XXXVI digitos perteniat» contiaene
+> Uncia tres digitis mensuratur, ut \\\\%r ad XXXVI digitos perteniat» contiaene
 > duos pedes, ot si filiis legitiinis XI nncias possessionum reliquerit, duodecimam
-> nataraiibns larglri possit, Vel certe, sicut novella sancit, octavara partem pos*·
+> nataraiibns larglri possit, Vel certe, sicut novella sancit, octavara partem pos\*·
 > sessionnm nnciam nostrara et roediam: inanper. Qovdam antiquiornm unciam
 > iunctnra tantum digitorum metiebantur alii paulo plus, nt ad XII tincias manus
 > tratinata libram perficeret.
-> Ad c 1 C* Tb. de Natural- filiis.(lV, 6).
+> Ad c 1 C\* Tb. de Natural- filiis.(lV, 6).
 > Frater nterinos^ si exheredatus ftierit tiotl licet d frangere testameBtnm, quo
 > germani fratres instituti sunt, quamvis qnarta pars dimissa non fuerit; germa-
 > Diis taraen potest, si infamatus fuerlt.j.de pvatis contagione diversae nativitali».

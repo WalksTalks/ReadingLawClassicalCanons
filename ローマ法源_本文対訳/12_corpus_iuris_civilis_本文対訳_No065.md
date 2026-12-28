@@ -240,7 +240,7 @@
 1. ローマで言い渡された判決も、属州総督は、そう命じられたならば、属州において最後まで執行しうる、とわが皇帝はその父君とともに勅答した。
 
 
-> 2. In venditione itaque pignorum captorum facienda <faciendo> primo quidem res mobiles et animales pignori capi iubent, mox distrahi: quarum pretium si suffecerit, bene est, si non suffecerit, etiam soli pignora capi iubent et distrahi. Quod si nulla moventia sint, a pignoribus soli initium faciunt: sic denique interloqui solent, si moventia non sint, ut soli quoque capiantur: nam a pignoribus soli initium faciendum non est. Quod si nec quae soli sunt sufficiant vel nulla sint soli pignora, tunc pervenietur etiam ad iura. Exsequuntur itaque rem iudicatam praesides isto modo.
+> 2. In venditione itaque pignorum captorum facienda \<faciendo> primo quidem res mobiles et animales pignori capi iubent, mox distrahi: quarum pretium si suffecerit, bene est, si non suffecerit, etiam soli pignora capi iubent et distrahi. Quod si nulla moventia sint, a pignoribus soli initium faciunt: sic denique interloqui solent, si moventia non sint, ut soli quoque capiantur: nam a pignoribus soli initium faciendum non est. Quod si nec quae soli sunt sufficiant vel nulla sint soli pignora, tunc pervenietur etiam ad iura. Exsequuntur itaque rem iudicatam praesides isto modo.
 
 2. それゆえ、差し押さえた質物の売却を行う際には、〔総督は〕まず動産と動物を質として差し押さえるよう命じ、ついで売却するよう命じる。その代価が足りればそれでよく、足りなければ、土地も質として差し押さえて売却するよう命じる。動産が何もなければ、土地の質から始める。要するに、動産がなければ土地も差し押さえるように、と中間判断を下すのが通例である。なぜなら、土地の質から始めるべきではないからである。土地も足りないか、土地の質が何もない場合には、そのときは権利にまで及ぶであろう。このようにして総督は既判事項を執行する。
 
@@ -591,7 +591,7 @@
 （首項）防御なき被後見人、国事のために不在の者、または二十五歳未満の者に対して掲示された決定的告示は何らの効力も有しない。
 
 
-> 1. Is, qui <quid> ad maius auditorium vocatus est, si litem inchoatam deseruit, contumax non videtur.
+> 1. Is, qui \<quid> ad maius auditorium vocatus est, si litem inchoatam deseruit, contumax non videtur.
 
 1. 何らかの理由でより上位の法廷に呼び出された者は、開始された訴訟を放棄したとしても、反抗者とはみなされない。
 
@@ -2061,7 +2061,7 @@
 第一順位に指定された相続人たちは、死者の財産が債務の四分の一にもほとんど足りないことに気づき、死者の名声を保つために、債権者の同意のもとに属州総督の権威により、勅法に従って、債権者にはその割合のみを給付するという条件で相続財産を承認した。遺言によって解放された者は、自由と扶養料の両方を得ることができるかが問われた。〔彼は〕解答した。自由は、債権者を詐害して与えられたのでなければ帰属するが、遺贈は、相続財産が支払不能であれば負われない、と。
 
 
-> 42.8.24 Scaevola libro singulari quaestionum publice tractatarum Pupillus patri heres extitit et uni creditorum solvit: mox abstinuit hereditate paterna: bona patris veneunt: an id quod accepit creditor revocandum sit, ne melioris condicionis sit quam ceteri creditores? An distinguimus, per gratificationem acceperit an non, ut, si per gratificationem tutorum, revocetur ad eandem portionem, quam ceteri creditores fuerint laturi: sin vero iuste exegerit, ceteri creditores neglexerint exactionem, interea res deterior facta sit, vel mortalitate vel subductis rebus mobilibus vel rebus soli ad irritum perductis, id quod acceperit creditor revocari nullo pacto potest, quoniam alii creditores suae neglegentiae expensum ferre debeant. Quid ergo, si, cum in eo essent, ut bona debitoris mei venirent, solverit mihi pecuniam, an actione revocari ea possit a me? An distinguendum est, is optulerit mihi an ego illi extorserim invito et <ut> si extorserim invito, revocetur, si non extorseim, non revocetur? Sed vigilavi, meliorem meam condicionem feci, ius civile vigilantibus scriptum est: ideoque non revocatur id quod percepi.
+> 42.8.24 Scaevola libro singulari quaestionum publice tractatarum Pupillus patri heres extitit et uni creditorum solvit: mox abstinuit hereditate paterna: bona patris veneunt: an id quod accepit creditor revocandum sit, ne melioris condicionis sit quam ceteri creditores? An distinguimus, per gratificationem acceperit an non, ut, si per gratificationem tutorum, revocetur ad eandem portionem, quam ceteri creditores fuerint laturi: sin vero iuste exegerit, ceteri creditores neglexerint exactionem, interea res deterior facta sit, vel mortalitate vel subductis rebus mobilibus vel rebus soli ad irritum perductis, id quod acceperit creditor revocari nullo pacto potest, quoniam alii creditores suae neglegentiae expensum ferre debeant. Quid ergo, si, cum in eo essent, ut bona debitoris mei venirent, solverit mihi pecuniam, an actione revocari ea possit a me? An distinguendum est, is optulerit mihi an ego illi extorserim invito et \<ut> si extorserim invito, revocetur, si non extorseim, non revocetur? Sed vigilavi, meliorem meam condicionem feci, ius civile vigilantibus scriptum est: ideoque non revocatur id quod percepi.
 
 **42.8.24**　スカエウォラ『公開討議質疑録』（単巻本）
 被後見人が父の相続人となり、債権者の一人に弁済した。まもなく彼は父の相続財産から離脱した。父の財産が売却される。債権者が受け取ったものは、彼が他の債権者よりも有利な立場とならないよう、取り消されるべきか。それとも、彼が好意によって受け取ったか否かを区別し、後見人の好意によってであれば、他の債権者が得るであろうのと同じ割合まで取り消されるが、彼が正当に取り立て、他の債権者が取立てを怠り、その間に、死亡により、あるいは動産が持ち去られることにより、あるいは土地が無価値になることにより財産が悪化したときは、債権者が受け取ったものはいかなる方法でも取り消されえない、とすべきか。他の債権者は自己の怠慢の責めを負うべきだからである。では、私の債務者の財産が売却されようとしているときに、彼が私に金銭を支払った場合はどうか。それは訴権によって私から取り消されうるか。それとも、彼が私に提供したのか、私が望まない彼から強要したのかを区別し、望まない彼から強要したならば取り消され、強要しなかったならば取り消されない、とすべきか。しかし私は注意深くあり、自己の立場を有利にしたのである。市民法は注意深い者のために書かれている。それゆえ、私が受け取ったものは取り消されない。

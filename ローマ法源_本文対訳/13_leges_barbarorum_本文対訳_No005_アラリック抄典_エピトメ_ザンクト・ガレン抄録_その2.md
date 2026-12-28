@@ -174,7 +174,7 @@
 
 ウァレンティニアヌス。7月の朔日の6日前に発布。解釈。
 
-> Si quis horao de facultate suam quii habet si fnnsitan exinde aut fiscu aut aliut publicu aut laboratura a parentes reddere dcbet R*I ipse tributus ej graves e ad solvendum ipsa facultatu unde illu tributu rcdderc debuit dimittat ad alius suus beredes qui ipsu tributi de ipsa facultatc_reddere debcant . 11. SINE CENSUM L RELIQUI FONDUCAN PARARE* Ν POSSENT.
+> Si quis horao de facultate suam quii habet si fnnsitan exinde aut fiscu aut aliut publicu aut laboratura a parentes reddere dcbet R\*I ipse tributus ej graves e ad solvendum ipsa facultatu unde illu tributu rcdderc debuit dimittat ad alius suus beredes qui ipsu tributi de ipsa facultatc_reddere debcant . 11. SINE CENSUM L RELIQUI FONDUCAN PARARE* Ν POSSENT.
 
 ある人が、持っている自分の財産から、もしたまたま国庫の、または他の公の（負担）、または両親による耕作（の負担）を納めねばならず、その貢租を支払うのが重荷であるならば、その貢租を納めるべきであったその財産を、その財産からその貢租を納めねばならない他の自分の相続人に委ねるべきである。
 第2章　戸口税または未納分なしに土地を購入することはできないこと。
@@ -680,7 +680,7 @@
 
 テオドシウス帝。9月のイドゥスの2日前に発布。解釈。
 
-> Qnicu(\: homo testam faccre voluerit oportct ci ut * VII. psonas eu susscriberc debeant et ipse qni illii tcstanTtu facit si literas scit octavo se sosscribat et si literas nescit roget aliutn qui ,p se suscribat et ipse sinura •{· faciat. X. DE ALUVIONIB; ET PALUTIB; Imp thod. data XI ka! octnBr. Intp.
+> Qnicu(\\: homo testam faccre voluerit oportct ci ut * VII. psonas eu susscriberc debeant et ipse qni illii tcstanTtu facit si literas scit octavo se sosscribat et si literas nescit roget aliutn qui ,p se suscribat et ipse sinura •{· faciat. X. DE ALUVIONIB; ET PALUTIB; Imp thod. data XI ka! octnBr. Intp.
 
 いかなる人であれ遺言をしようと望むならば、7人の人がそれに署名せねばならず、その遺言を作る者自身は、文字を知っているならば8番目に自ら署名し、文字を知らないならば、自分のために署名する他の人に頼み、自らは十字のしるし（†）を付けるべきである。
 第10章　沖積地と沼沢地について。テオドシウス帝。10月の朔日の11日前に発布。解釈。

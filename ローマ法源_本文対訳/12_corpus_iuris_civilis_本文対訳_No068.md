@@ -956,7 +956,7 @@
 （首項）私が「これかあれか、私が望む方を」と問答契約した場合、この選択権は一身的なものであり、それゆえこのような選択権は奴隷や息子に付着する。しかし債務は、選択前に問答契約者が死亡しても、相続人に移転する。
 
 
-> 1. Cum stipulamur "quidquid te dare facere oportet", id quod praesenti die dumtaxat debetur in stipulationem deducitur, non (ut in iudiciis) etiam futurum: et ideo in stipulatione adicitur verbum "oportebit" vel ita "praesens in diemve". Hoc ideo fit, quia qui stipulatur "quidquid te dare oportet" demonstrat eam pecuniam quae iam debetur: quod si totam demonstrare vult, dicit <dici> "oportebitve" vel ita "praesens in diemve".
+> 1. Cum stipulamur "quidquid te dare facere oportet", id quod praesenti die dumtaxat debetur in stipulationem deducitur, non (ut in iudiciis) etiam futurum: et ideo in stipulatione adicitur verbum "oportebit" vel ita "praesens in diemve". Hoc ideo fit, quia qui stipulatur "quidquid te dare oportet" demonstrat eam pecuniam quae iam debetur: quod si totam demonstrare vult, dicit \<dici> "oportebitve" vel ita "praesens in diemve".
 
 1. 「あなたが与えまたは為すべきものはなんであれ」と私たちが問答契約する場合には、即日負われているもののみが問答契約に組み入れられ、（訴訟におけるように）将来のものまでは〔組み入れられ〕ない。それゆえ問答契約には「〔与えまたは為す〕べきであろう」という語が、あるいは「即時にまたは期限付きで」と付け加えられる。こうするのは、「あなたが与えるべきものはなんであれ」と問答契約する者は、すでに負われている金銭を指示するからである。全部を指示しようとするならば、「またはべきであろう」あるいは「即時にまたは期限付きで」と言う。
 
@@ -1171,7 +1171,7 @@
 5. 父の命令によって約束した家息が、奴隷を殺すことによって父の債務を延長するかを検討しなければならない。ポンポニウスは延長すると考える。もちろん、命令する者をいわば付従者として理解するのである。
 
 
-> 6. Effectus huius <huis> constitutionis ille est, ut adhuc homo peti possit: sed et acceptum ei posse ferri creditur et fideiussorem accipi eius obligationis nomine. Novari autem an possit haec obligatio, dubitationis est, quia neque hominem qui non est neque pecuniam quae non debetur stipulari possumus. Ego puto novationem fieri posse, si hoc actum inter partes sit, quod et Iuliano placet.
+> 6. Effectus huius \<huis> constitutionis ille est, ut adhuc homo peti possit: sed et acceptum ei posse ferri creditur et fideiussorem accipi eius obligationis nomine. Novari autem an possit haec obligatio, dubitationis est, quia neque hominem qui non est neque pecuniam quae non debetur stipulari possumus. Ego puto novationem fieri posse, si hoc actum inter partes sit, quod et Iuliano placet.
 
 6. この定めの効果は、なお奴隷を請求しうるということである。またそれについて受領証書を与えることができ、その債務の名目で保証人を受け取ることができると考えられている。しかしこの債務を更改しうるかは疑問である。存在しない奴隷も、負われていない金銭も問答契約することはできないからである。私は、当事者間でそのことが意図されたならば更改がなされうると考える。ユリアヌスもそのように考えている。
 
@@ -1901,7 +1901,7 @@
 同じスティクスについて二人の連帯約束者がなされた場合、一方の行為は他方をも害する。
 
 
-> 45.2.19 Pomponius libro 37 ad Quintum Mucium Cum duo eandem pecuniam debent, si unus capitis deminutione exemptus est obligatione, alter non liberatur. Multum enim interest, utrum res ipsa solvatur an persona liberetur. Cum persona liberatur manente obligatione, alter durat obligatus: et ideo si aqua et igni interdictum est alicuius <alicui> fideiussor postea ab eo datus tenetur.
+> 45.2.19 Pomponius libro 37 ad Quintum Mucium Cum duo eandem pecuniam debent, si unus capitis deminutione exemptus est obligatione, alter non liberatur. Multum enim interest, utrum res ipsa solvatur an persona liberetur. Cum persona liberatur manente obligatione, alter durat obligatus: et ideo si aqua et igni interdictum est alicuius \<alicui> fideiussor postea ab eo datus tenetur.
 
 **45.2.19**　ポンポニウス『クィントゥス・ムキウス註解』第37巻
 二人が同じ金銭を負っている場合、一方が頭格減少によって債務から解放されても、他方は免責されない。物そのものが弁済されるのか、人が免責されるのかでは大きな違いがあるからである。債務が存続したまま人が免責される場合には、他方は債務を負ったまま存続する。それゆえ、ある者に水と火の禁止が科された場合、その後その者によって与えられた保証人は責任を負う。
@@ -2036,7 +2036,7 @@
 私の奴隷が盗人のもとにいたとき、盗人に与えられることを問答契約した。サビヌスは、問答契約した時点でその奴隷は盗人に仕えていたのではないから、盗人には負われないと言う。しかし私もその問答契約に基づいて訴えることはできないであろう。しかし盗人の人格を除いて問答契約したのであれば、私にはたしかに訴権が取得されるが、盗人には委任訴権もその他の訴権も私に対して与えられるべきではない。
 
 
-> 45.3.15 Florentinus libro octavo institutionum Sive mihi sive sibi sive conservo suo sive inpersonaliter dari servus <servi> meus stipuletur, mihi adquiret.
+> 45.3.15 Florentinus libro octavo institutionum Sive mihi sive sibi sive conservo suo sive inpersonaliter dari servus \<servi> meus stipuletur, mihi adquiret.
 
 **45.3.15**　フロレンティヌス『法学提要』第8巻
 私の奴隷が、私に、自分に、自分の同僚奴隷に、あるいは人を特定せずに与えられることを問答契約する場合、私のために取得するであろう。

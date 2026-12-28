@@ -1749,7 +1749,7 @@
 287. コンスタンティヌスと副帝たち……。法の規範に従って完成された贈与は、母が子らに与えたものであっても、撤回することを法は許さない。もっとも、ただ一般的に、問答契約を介して、あるいは握取行為によって全財産の贈与がなされたのであれば、贈与されたものは存続しえない。このような贈与は所有権を移転しうるという効果を持たないからである。それゆえ、この方法であなたが救済されうるかどうかについては、属州長官に申し立てることができよう……（リキニウス5度目とクリスプスの執政官の年……）
 
 
-> 288. (Gregorianus libro XIII tit.) <Dominus> Imp. Probus Massiciae R... Indubitati iuris est, siquidem donaturam te quaedam dixisti neque apud acta instrumenta fecisti aut eundem cui donabas dominum effecisti per rei cessionem perfectam ac solam tibi possessionem retinuisti, eum rem eam uindicare sibi non posse, quando apud te eius rei proprietas mansit... nec functionum pensiones uel per eum cui don[ata res non erat uel ab actoribus ipsius nomine] celebratae nunc tibi obesse a. ... poterunt... ius tum magistrum summarum... cum comminatione uide... praefinitione allega, ut, si praesidi rem probaueris... compellatur. Proposita VI kal. Ian. Messalla et Grato conss. ( = C. I. 8, 53 (54), 4 )
+> 288. (Gregorianus libro XIII tit.) \<Dominus> Imp. Probus Massiciae R... Indubitati iuris est, siquidem donaturam te quaedam dixisti neque apud acta instrumenta fecisti aut eundem cui donabas dominum effecisti per rei cessionem perfectam ac solam tibi possessionem retinuisti, eum rem eam uindicare sibi non posse, quando apud te eius rei proprietas mansit... nec functionum pensiones uel per eum cui don[ata res non erat uel ab actoribus ipsius nomine] celebratae nunc tibi obesse a. ... poterunt... ius tum magistrum summarum... cum comminatione uide... praefinitione allega, ut, si praesidi rem probaueris... compellatur. Proposita VI kal. Ian. Messalla et Grato conss. ( = C. I. 8, 53 (54), 4 )
 
 288. （『グレゴリウス法典』第13巻の章）皇帝プロブスよりマッシキアへ……。疑いのない法であるが、あなたがある物を贈与するつもりだと言っただけで、公の記録に証書を作成せず、また完全な物の譲渡によって贈与の相手を所有者にすることもなく、占有をあなただけに保持していたのであれば、その者はその物を自分のものとして返還請求することはできない。その物の所有権はあなたのもとに残っていたからである……また、贈与がなされていなかった者によって、あるいはその代理人によってその名で行われた公課の納付も、いまあなたの妨げとはならないであろう……（判読不能の箇所あり）……属州長官に事実を証明すれば……強制されるように。（メッサッラとグラトゥスの執政官の年、1月1日の6日前に掲示）（＝『勅法彙纂』8巻53（54）章4法文）
 
@@ -1834,7 +1834,7 @@
 303. 同。しかしこの法においては、贈与の時点で姻族である者が除外される。神君ピウスも同じことを勅答した。かつて姻族であった者をも除外しようとした法律は、明文でそれを定めていたからである。
 
 
-> 304. Item. Excipit tutorem, qui tutelam gerit, si dare uolet, quia tutores quasi parentes proprii pupillorum sunt. <nam permisit eis in infinitum donare>. contra ut possit pupillus donare, non excepit.
+> 304. Item. Excipit tutorem, qui tutelam gerit, si dare uolet, quia tutores quasi parentes proprii pupillorum sunt. \<nam permisit eis in infinitum donare>. contra ut possit pupillus donare, non excepit.
 
 304. 同。〔法は〕後見を行っている後見人が与えようとする場合を除外する。後見人はいわば被後見人の固有の親のようなものだからである。〈すなわち法は彼らに無制限に贈与することを許した〉。逆に、被後見人が贈与できることは除外しなかった。
 
