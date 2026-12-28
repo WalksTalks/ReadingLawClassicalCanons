@@ -186,7 +186,7 @@
 1. 裁判長の名は、参照した State Trials の3版ではいずれも Whiston です。[国王文書の要録](https://prod.british-history.ac.uk/node/62351)（1702年10月）は William Whetstone（ウェットストン）としており、Whiston は誤記とみられます。
 2. ヴィンセントとフォッグは、裁く側の名簿にも載っています。カークビーの審理では外れて女王側の証人となり、最後に自分たちが被告となりました。
 3. ハドソンも協議書に署名しましたが、判決はありません。同じ要録は、軍法会議の開始前に死亡したとしています。
-4. カークビーは、1703年4月16日にプリマス沖のブリストル号上で銃殺されました（[Wikipedia](<https://en.wikipedia.org/wiki/Richard_Kirkby_(Royal_Navy_officer)>)による。一次史料では未確認）。
+4. カークビーは、1703年4月16日にプリマス沖のブリストル号上で銃殺されました（執行したアクトン艦長の当日の手紙による。[植民地関係国家文書要録](https://archive.org/stream/calendarofstatep1703grea/calendarofstatep1703grea_djvu.txt)の1702–1703年巻 第583号、C.O. 318/3, No. 15）。
 5. 日付は、原文のまま当時のイングランドの暦（ユリウス暦）です。
 
 ### 適用された戦時服務規程
