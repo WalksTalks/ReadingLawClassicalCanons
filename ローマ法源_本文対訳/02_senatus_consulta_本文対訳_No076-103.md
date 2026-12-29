@@ -236,7 +236,7 @@ Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-1916, n. 8794 ; Dittenberge
 
 ### 【版】Mommsen
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Macedionanum.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Macedionanum.htm</small>
 
 
 > Digesta, XIV, 6 ( Mommsen & Krueger, Berlin, 1954 ).
@@ -271,7 +271,7 @@ Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-1916, n. 8794 ; Dittenberge
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Macedionanum_bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Macedionanum_bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 203, n. 57 ).
@@ -457,7 +457,7 @@ Lafranchi, Il diritto nei retori romani, Milano, 1938, pp. 370-372 ; Lemercier, 
 
 ### 【版】Mommsen
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Rubrianum.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Rubrianum.htm</small>
 
 
 > Digesta, XL, 5 ( Mommsen & Krueger, Berlin, 1954 ).
@@ -477,7 +477,7 @@ Lafranchi, Il diritto nei retori romani, Milano, 1938, pp. 370-372 ; Lemercier, 
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Rubrianum_bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Rubrianum_bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 204, n. 58 ).
@@ -511,7 +511,7 @@ Lafranchi, Il diritto nei retori romani, Milano, 1938, pp. 370-372 ; Lemercier, 
 
 ### 【版】Frankel
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Pergamenos_Frankel.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Pergamenos_Frankel.gr.html</small>
 
 
 > ( M. Fränkel, Die Inschriften von Pergamon, Berlin, 1895, n. 269 ).
@@ -538,7 +538,7 @@ CIL III, Suppl., n. 7086 ; Fränkel, Die Inschriften von Pergamon, Berlin, 1895,
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Pergamenos_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Pergamenos_CIL.htm</small>
 
 
 > CIL III, Suppl., n. 7086 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -726,7 +726,7 @@ CIL III, Suppl., n. 7086 ; Fränkel, Die Inschriften von Pergamon, Berlin, 1895,
 
 ### 【版】Mommsen
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Iuventianum.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Iuventianum.htm</small>
 
 
 > Digesta, V, 3 ( Mommsen & Krueger, Berlin, 1954 ).
@@ -748,7 +748,7 @@ Di Marzo, Studi Senesi per Moriani, 1900, pp. 25 ss. ; Messina Vitrano, BIDR, 20
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Iuventianum_bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Iuventianum_bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, pp. 204-205, n. 60 ).
@@ -845,7 +845,7 @@ Di Marzo, Studi Senesi per Moriani, 1900, pp. 25 ss. ; Messina Vitrano, BIDR, 20
 
 ### 【版】B
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/collegiis_bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/collegiis_bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 194, n. 49 / p. 389, n. 175 ).
@@ -868,7 +868,7 @@ Ratti, Atti dell'Accademia pontaniana, 2, 1825, pp. 437 ss. ; Moschini, Monument
 
 ### 【版】R
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/collegiis.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/collegiis.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, p. 291, n. 46 ).
@@ -896,7 +896,7 @@ Ratti, Atti dell'Accademia pontaniana, 2, 1825, pp. 437 ss. ; Moschini, Monument
 
 ### 【版】A
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/collegiis_Ausbuttel.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/collegiis_Ausbuttel.htm</small>
 
 
 > ( F. Ausbüttel, Untersuchungen zu den Vereinen im Westen..., Kallmünz, 1982, pp. 25-29 ).
@@ -919,7 +919,7 @@ Ratti, Atti dell'Accademia pontaniana, 2, 1825, pp. 437 ss. ; Moschini, Monument
 
 ### 【版】D
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/collegiis_de_Ligt.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/collegiis_de_Ligt.htm</small>
 
 
 > ( L. de Ligt in E. Lo Cascio, Mercati permanenti..., Bari, 2000, pp. 246-247 ).
@@ -942,7 +942,7 @@ Ratti, Atti dell'Accademia pontaniana, 2, 1825, pp. 437 ss. ; Moschini, Monument
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/collegiis_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/collegiis_CIL.htm</small>
 
 
 > CIL XIV, n. 2112, ll. 10-13 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -974,7 +974,7 @@ Ratti, Atti dell'Accademia pontaniana, 2, 1825, pp. 437 ss. ; Moschini, Monument
 
 ### 【版】Riccobono
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Beguensis.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Beguensis.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 291-293, n. 47 ).
@@ -1017,7 +1017,7 @@ Guérin, Voyage archéologique dans la Régence de Tunis, I, Paris, 1862, p. 391
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Beguensis_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Beguensis_Girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 323-324, n. 14 ).
@@ -1060,7 +1060,7 @@ Guérin, Voyage archéologique dans la Régence de Tunis, I, Paris, 1862, p. 391
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Beguensis_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Beguensis_CIL.htm</small>
 
 
 > CIL VIII, n. 270 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1094,7 +1094,7 @@ Guérin, Voyage archéologique dans la Régence de Tunis, I, Paris, 1862, p. 391
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Cyzicen.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Cyzicen.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, pp. 206-207, n. 62 ).
@@ -1132,7 +1132,7 @@ Mommsen, EE, III (1877), pp. 156 ss. ; Perrot, RA, 31, 1877, pp. 350 ss. ; CIL I
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/collegiis.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/collegiis.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, p. 291, n. 46 ).
@@ -1160,7 +1160,7 @@ Ratti, Atti dell'Accademia pontaniana, 2, 1825, pp. 437 ss. ; Moschini, Monument
 
 ### 【版】Riccobono
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Cyzicen_riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Cyzicen_riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 293-294, n. 48 ).
@@ -1193,7 +1193,7 @@ Mommsen, EE, III (1877), pp. 156 ss. ; Perrot, RA, 31, 1877, pp. 350 ss. ; CIL I
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Cyzicen_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Cyzicen_CIL.htm</small>
 
 
 > CIL III, n. 7060 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1288,7 +1288,7 @@ Mommsen, EE, III (1877), pp. 156 ss. ; Perrot, RA, 31, 1877, pp. 350 ss. ; CIL I
 
 ### 【版】Riccobono
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/gladiator.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/gladiator.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 294-300, n. 49 ).
@@ -1336,7 +1336,7 @@ CIL II, Suppl. (1892), n. 6278 ; Dessau, Inscriptiones Latinae Selectae, Berlin,
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/gladiator_girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/gladiator_girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 325-330, n. 15 ).
@@ -1387,7 +1387,7 @@ CIL II, Suppl. (1892), n. 6278 ; Dessau, Inscriptiones Latinae Selectae, Berlin,
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/gladiator_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/gladiator_CIL.htm</small>
 
 
 > CIL II, Suppl., n. 6278 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1438,7 +1438,7 @@ CIL II, Suppl. (1892), n. 6278 ; Dessau, Inscriptiones Latinae Selectae, Berlin,
 
 ### 【版】Mommsen
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Orfitianum.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Orfitianum.htm</small>
 
 
 > Digesta, XXXVIII, 17 ( Mommsen & Krueger, Berlin, 1954 ).
@@ -1500,7 +1500,7 @@ CIL II, Suppl. (1892), n. 6278 ; Dessau, Inscriptiones Latinae Selectae, Berlin,
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Orfitianum_bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Orfitianum_bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 211, n. 64 ).
@@ -1544,7 +1544,7 @@ CIL II, Suppl. (1892), n. 6278 ; Dessau, Inscriptiones Latinae Selectae, Berlin,
 
 ### 【版】Mommsen
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Iuncianum.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Iuncianum.htm</small>
 
 
 > Digesta, XL, 5 ( Mommsen & Krueger, Berlin, 1954 ).
@@ -1569,7 +1569,7 @@ CIL II, Suppl. (1892), n. 6278 ; Dessau, Inscriptiones Latinae Selectae, Berlin,
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Iuncianum_bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Iuncianum_bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 204, n. 59 ).

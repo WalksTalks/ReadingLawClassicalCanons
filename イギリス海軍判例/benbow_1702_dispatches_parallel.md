@@ -15,7 +15,7 @@
 | カークビーとウェイドの処分を仰ぐ手紙 | 1702年10月20日 | C.O. 137/45, No. 25 | 1702年巻 第1066号 |
 | ベンボウの死の報告（ウェットストン少将） | 1702年11月25日 | C.O. 137/45, No. 27 | 1702年巻 第1191号 |
 
-底本は、手書き原本を活字にした史料集『植民地関係国家文書要録（アメリカ・西インド）』（Calendar of State Papers, Colonial Series, America and West Indies）です。[1702年巻](https://archive.org/stream/sim_great-britain-public-record-america-and-the-west-indies_january-december-1-1702/sim_great-britain-public-record-america-and-the-west-indies_january-december-1-1702_djvu.txt)と[1702–1703年巻](https://archive.org/stream/sim_great-britain-public-record-america-and-the-west-indies_december-1-1702-1703/sim_great-britain-public-record-america-and-the-west-indies_december-1-1702-1703_djvu.txt)を使いました。
+底本は、手書き原本を活字にした史料集『植民地関係国家文書要録（アメリカ・西インド）』（Calendar of State Papers, Colonial Series, America and West Indies）です。[1702年巻](https://archive.org/stream/sim_great-britain-public-record-america-and-the-west-indies_january-december-1-1702/sim_great-britain-public-record-america-and-the-west-indies_january-december-1-1702_djvu.txt)（⚠️海外サイト）と[1702–1703年巻](https://archive.org/stream/sim_great-britain-public-record-america-and-the-west-indies_december-1-1702-1703/sim_great-britain-public-record-america-and-the-west-indies_december-1-1702-1703_djvu.txt)（⚠️海外サイト）を使いました。
 
 **原文がどこまで原本どおりか。** ここに収めた手紙は、一人称で当時の綴りのまま載っており、要約ではなく書き写しとみられます。ただし、要録は一般に省略を含むことがあり、手書き原本とは照合していません。編者が書いた部分は、原文欄で *斜体* にしました。角括弧 [ ] の中も編者の補いです。
 
@@ -241,11 +241,11 @@
 
 要録の編者は序文（1702年巻 xii頁の注）で、カークビーとウェイドは1703年**4月6日**、プリマス湾に着いたブリストル号上で銃殺されたとし、出典に S.P. Naval 7 と C.O. 318/3, No. 15 を挙げています。しかし、正しくは**4月16日**とみられます。
 
-根拠は、序文が出典に挙げる C.O. 318/3, No. 15 そのものです。二人を運んだブリストル号のアクトン艦長が処刑当日に書いた手紙で、[植民地関係国家文書要録](https://archive.org/stream/calendarofstatep1703grea/calendarofstatep1703grea_djvu.txt)の1702–1703年巻 第583号に載っています。手紙は、到着を「今月14日水曜日」、処刑を「本日」午後6時とし、要録はこれを4月16日付としています。当時の暦で1703年4月14日は水曜日にあたり、到着前の4月6日に処刑することはできません。手書き原本とは照合していません。
+根拠は、序文が出典に挙げる C.O. 318/3, No. 15 そのものです。二人を運んだブリストル号のアクトン艦長が処刑当日に書いた手紙で、[植民地関係国家文書要録](https://archive.org/stream/calendarofstatep1703grea/calendarofstatep1703grea_djvu.txt)（⚠️海外サイト）の1702–1703年巻 第583号に載っています。手紙は、到着を「今月14日水曜日」、処刑を「本日」午後6時とし、要録はこれを4月16日付としています。当時の暦で1703年4月14日は水曜日にあたり、到着前の4月6日に処刑することはできません。手書き原本とは照合していません。
 
 ### 校訂
 
 - 綴りは底本に従い、行末のハイフンと、明らかな文字認識の誤りだけを直しました。引用符と句読点の前の空白は、軍法会議録の対訳に揃えました。艦名の斜体は省きました。
-- 本文は、同じ巻の別のスキャン（[1702年巻](https://archive.org/stream/calendarofstatep1702grea/calendarofstatep1702grea_djvu.txt)、[1702–1703年巻](https://archive.org/stream/calendarofstatep1703grea/calendarofstatep1703grea_djvu.txt)）とも照合しました。
+- 本文は、同じ巻の別のスキャン（[1702年巻](https://archive.org/stream/calendarofstatep1702grea/calendarofstatep1702grea_djvu.txt)（⚠️海外サイト）、[1702–1703年巻](https://archive.org/stream/calendarofstatep1703grea/calendarofstatep1703grea_djvu.txt)（⚠️海外サイト））とも照合しました。
 - 艦名の Bredah は「ブレダ」、Defyance は「デファイアンス」、Du Cass は「デュ・カス」と、軍法会議録の対訳に揃えました。
 - luff out は「艦首を風上に向けて離れる」、tack は「上手回し」、double-headed shot は「双頭弾」、chain shot は「鎖弾」としました。partridge は小さな弾を多数込めた散弾です。

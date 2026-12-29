@@ -135,7 +135,7 @@
 
 ### 【版】Klaff
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Varia/Aetoliorum.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Varia/Aetoliorum.gr.html</small>
 
 
 > ( G. Klaffenbach, Inscriptiones Graecae, IX, 1, 2nd ed., Fasc. 2, Berlin, 1957 ).
@@ -158,7 +158,7 @@ Klaffenbach, Sb. Akad. Berlin, 1954 ; Piraino, Atti dell' Accad. di Sc., Lett. e
 
 ### 【版】Nisard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Varia/Aetoliorum_Nisard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Varia/Aetoliorum_Nisard.htm</small>
 
 
 > Livius, XXVI, 24, 8-14 ( Nisard, Paris, 1864 ).
@@ -293,7 +293,7 @@ Avram in Funck, Hellenismus : Beiträge zur Erforschung von Akkulturation und po
 
 ### 【版】Buck
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Varia/Cippus_Abellanus_Buck.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Varia/Cippus_Abellanus_Buck.htm</small>
 
 
 > ( C. D. Buck, A Grammar Of Oscan And Umbrian..., Boston, 1904, pp. 226-230, n. 1 ).
@@ -386,7 +386,7 @@ Donaldson, Varronianus : A Critical and Historical Introduction to the Ethnograp
 
 ### 【版】La Regina
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Varia/Cippus_Abellanus_LaRegina.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Varia/Cippus_Abellanus_LaRegina.htm</small>
 
 
 > ( A. La Regina in Studi sull’Italia dei Sanniti, Milano, 2000 ).
@@ -890,7 +890,7 @@ Conze, Reise auf der Insel Lesbos, Hannover, 1865, Tab. XI, 3 ; Cichorius, RhMus
 
 ### 【版】Holleaux
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Varia/Magnesia.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Varia/Magnesia.gr.html</small>
 
 
 > ( M. Holleaux, Hermes, 39, 1904, pp. 78-83 ).
@@ -913,7 +913,7 @@ Boeckh et al., Corpus Inscriptionum Graecarum, Berlin, 1828-77, n. 2561 b ; Pash
 
 ### 【版】Guard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Varia/Itanios.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Varia/Itanios.gr.html</small>
 
 
 > ( M. Guarducci, Inscriptiones Creticae, III, 4, Roma, 1942, n. 9 ).
@@ -993,7 +993,7 @@ Boeckh et al., Corpus Inscriptionum Graecarum, Berlin, 1828-77, n. 2485, and add
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Varia/Callatinum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Varia/Callatinum_CIL.htm</small>
 
 
 > CIL I2, n. 2676 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1016,7 +1016,7 @@ AE 1933, n. 106 ; Warmington, Remains of Old Latin, Cambridge, 1940, p. 292 ; AE
 
 ### 【版】Avram
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Varia/Callatinum_Avram.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Varia/Callatinum_Avram.htm</small>
 
 
 > ( A. Avram, Inscriptiones Daciae et Scythiae Minoris antiquae, Bucuresti, 2000, n. 1 ).
@@ -1075,7 +1075,7 @@ Cousin, BCH, 10, 1886, p. 165 ; Viereck, Sermo Graecus, Göttingen, 1888, p. 45,
 
 ### 【版】Jardé
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Varia/Cnidiorum.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Varia/Cnidiorum.gr.html</small>
 
 
 > ( A. Jardé, Mélanges Cagnat, Paris, 1912, pp. 51-57 ).
@@ -1103,7 +1103,7 @@ Matsas, Athena, 11, 1899, pp. 283-288 ; BE 1902, 77-78 ; Jardé, Mél. Cagnat, P
 
 ### 【版】Blümel
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Varia/Cnidiorum1.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Varia/Cnidiorum1.gr.html</small>
 
 
 > ( W. Blümel, Die Inschriften von Knidos I, Bonn, 1992, n. 33 ).

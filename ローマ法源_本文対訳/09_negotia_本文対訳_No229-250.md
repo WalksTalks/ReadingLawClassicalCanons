@@ -22,7 +22,7 @@
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Artemidori_Bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Artemidori_Bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 335, n. 136 ).
@@ -54,7 +54,7 @@ Gale, Philosophical Transactions, 39, 1733, p. 212 ; Muratori, Novus thesaurus v
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_CIL.htm</small>
 
 
 > CIL III, p. 924 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -76,7 +76,7 @@ Huschke, ZGR, 12, 1845, pp. 173-219 ; CIL III (1873), p. 924 ; Marquardt, Manuel
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Silvani_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Silvani_CIL.html</small>
 
 
 > CIL X, n. 444 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -98,7 +98,7 @@ Henzen & Orelli, Inscriptionum Latinarum amplissima collectio, III, Zürich, 185
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Arae_urbanae_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Arae_urbanae_CIL.htm</small>
 
 
 > CIL VI, n. 826 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -120,7 +120,7 @@ Gruter, Inscriptionum Romanarum Corpus absolutissimum, Heidelberg, 1602, p. 61 ;
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Ferentinatis_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Ferentinatis_CIL.html</small>
 
 
 > CIL X, n. 5853 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -142,7 +142,7 @@ Mommsen, Hermes, 12, 1877, pp. 123 ss. = GS, III, p. 257 ; Huschke, ZVRW, 1, 187
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Artemidori_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Artemidori_CIL.htm</small>
 
 
 > CIL VI, n. 10241 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -329,7 +329,7 @@ Muhs, Worp & van der Vliet, BASP, 43, 2006, pp. 9-58.
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Hominis_nomine_Arangio.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Hominis_nomine_Arangio.gr.html</small>
 
 
 > ( V. Arangio-Ruiz, Studi in onore di Ugo Enrico Paoli, Firenze, 1955, pp. 3-4 ).
@@ -356,7 +356,7 @@ Sanders, Michigan Papyri, VII, Ann Arbor, 1947, n. 462 ; Gilliam, AJP, 71, 1950,
 
 ### 【版】Worp
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Hominis_nomine_worp.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Hominis_nomine_worp.gr.html</small>
 
 
 > ( P. van Minnen & K. A. Worp, BASP, 46, 2009, pp. 15-22 ).
@@ -387,7 +387,7 @@ Sanders, Michigan Papyri, VII, Ann Arbor, 1947, n. 462 ; Gilliam, AJP, 71, 1950,
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Metallis2_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Metallis2_Girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 590-595, n. 2 ).
@@ -419,7 +419,7 @@ Soromenho, La table de bronze d'Aljustrel, Lisbonne, 1876 ; Giraud, JS, 1877, pp
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Metallis2_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Metallis2_CIL.htm</small>
 
 
 > CIL II, n. 5181 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -735,7 +735,7 @@ Sijpesteijn, The Wisconsin Papyri, I, Leiden, 1967, n. 13 ; Boswinkel & Sijpeste
 
 ### 【版】Abbott
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_honorarius7_Abbott.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_honorarius7_Abbott.htm</small>
 
 
 > ( Abbott & Johnson, Municipal Administration in the Roman Empire, Princeton, 1926, p. 451, n. 126 ).
@@ -772,7 +772,7 @@ AE 1916, n. 120 ; Rev. arch., 3, 1916, p. 339 ; Abbott & Johnson, Municipal Admi
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_patronatus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_patronatus_CIL.htm</small>
 
 
 > CIL V, n. 4919 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -794,7 +794,7 @@ CIL V, n. 4919 ; Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-1916, n. 6
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum3_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum3_AE.htm</small>
 
 
 > AE 1904, n. 59 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -816,7 +816,7 @@ CIL III, n. 14149, 21 ; Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-191
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_honorarius4_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_honorarius4_CIL.htm</small>
 
 
 > CIL II, n. 5941 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -839,7 +839,7 @@ Beltrán, RABM, 1949, pp. 541-542 ; Vives, Inscripciones latinas de la España r
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum4_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum4_AE.htm</small>
 
 
 > AE 1904, n. 21 = ILS 9374 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -861,7 +861,7 @@ Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-1916, n. 9374 ; AE 1904, n.
 
 ### 【版】AE
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_honorarius7_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_honorarius7_AE.htm</small>
 
 
 > AE 1916, n. 120 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -996,7 +996,7 @@ Spiess, Papyri Iandanae, IV, Leipzig, 1914, n. 54 ; Straus, CdE, 46, 1971, p. 36
 
 ### 【版】Belloc
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Brigetio_Belloc.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Brigetio_Belloc.htm</small>
 
 
 > ( H. Belloc & Ph. Moreau, RPh, 77, 2003, pp. 79-95 ).
@@ -1018,7 +1018,7 @@ Holéczy, Tudományos Gyüjtemény, 1829/4, pp. 122-123 ; Fényes, A magyar biro
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Brigetio_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Brigetio_CIL.html</small>
 
 
 > CIL III, n. 4346 ( Epigraphik Datenbank Clauss/Slaby ).

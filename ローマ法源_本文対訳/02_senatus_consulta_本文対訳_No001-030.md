@@ -63,7 +63,7 @@ Giannopoulos, Ἐφημερἱς 'Αρχαιολογικὴ, 1934-35, n. 1, pp. 
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Montano_Bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Montano_Bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 189, n. 44 ).
@@ -93,7 +93,7 @@ Carcaterra, Annali dell'Università di Bari, 5, 1942, pp. 59 ss. ; Luzzatto, Pro
 
 ### 【版】Ricc
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Montano_Riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Montano_Riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 272-273, n. 39 ).
@@ -118,7 +118,7 @@ Carcaterra, Annali dell'Università di Bari, 5, 1942, pp. 59 ss. ; Luzzatto, Pro
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Montano_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Montano_Girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 292-293, n. 6 ).
@@ -153,7 +153,7 @@ Carcaterra, Annali dell'Università di Bari, 5, 1942, pp. 59 ss. ; Luzzatto, Pro
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Montano_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Montano_CIL.htm</small>
 
 
 > CIL VI, n. 3823 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -267,7 +267,7 @@ Dittenberger et al., Sylloge inscriptionum graecarum, 3rd ed., Leipzig, 1915-24,
 
 ### 【版】B
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Bacchanal_Bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Bacchanal_Bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, pp. 164-166, n. 36 ).
@@ -315,7 +315,7 @@ Fabretti, Inscriptionum antiquarum quae in aedibus paternis asservantur explicat
 
 ### 【版】R
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Bacchanal_Riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Bacchanal_Riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 240-241, n. 30 ).
@@ -363,7 +363,7 @@ Fabretti, Inscriptionum antiquarum quae in aedibus paternis asservantur explicat
 
 ### 【版】E
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Bacchanal_Ernout.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Bacchanal_Ernout.htm</small>
 
 
 > ( A. Ernout, Recueil de textes latins archaïques, Paris, 1947, pp. 58-68 ).
@@ -387,7 +387,7 @@ Fabretti, Inscriptionum antiquarum quae in aedibus paternis asservantur explicat
 
 ### 【版】G
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Bacchanal_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Bacchanal_Girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 270-273, n. 1 ).
@@ -425,7 +425,7 @@ Fabretti, Inscriptionum antiquarum quae in aedibus paternis asservantur explicat
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Bacchanal_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Bacchanal_CIL.htm</small>
 
 
 > CIL X, n. 104 = ILS 18 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -448,7 +448,7 @@ Fabretti, Inscriptionum antiquarum quae in aedibus paternis asservantur explicat
 
 ### 【版】Nisard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Bacchanal_nisard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Bacchanal_nisard.htm</small>
 
 
 > Livius, XXXIX ( Nisard, Paris, 1864 ).
@@ -875,7 +875,7 @@ Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 170, n. 38 ; Riccobon
 
 ### 【版】Riccobono
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Tiburti_riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Tiburti_riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 247-248, n. 33 ).
@@ -898,7 +898,7 @@ Gruter, Inscriptionum Romanarum Corpus absolutissimum, Heidelberg, 1602, p. 499 
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Tiburti_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Tiburti_Girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, p. 280, n. 3 ).
@@ -921,7 +921,7 @@ Gruter, Inscriptionum Romanarum Corpus absolutissimum, Heidelberg, 1602, p. 499 
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Tiburti_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Tiburti_CIL.htm</small>
 
 
 > CIL XIV, n. 3584 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -985,7 +985,7 @@ Hicks, The Collection of Ancient Greek Inscriptions in the British Museum, III, 
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/nartha.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/nartha.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 281-285, n. 4 ).
@@ -1004,7 +1004,7 @@ pp. 281-285, n. 4 ; Sherk, ZPE, 84, 1990, p. 258 ; Haensch in Eck, Lokale Autono
 
 ### 【版】Kern
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/nartha1.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/nartha1.gr.html</small>
 
 
 > ( O. Kern, Inscriptiones Graecae, IX, 2, Berlin, 1908, n. 89 ).
@@ -1326,7 +1326,7 @@ Ramsay, Journal of Hellenic Studies, 8, 1887, p. 496 ; Viereck, Sermo Graecus, G
 
 ### 【版】Colin
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Amphictyonum_Colin.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Amphictyonum_Colin.gr.html</small>
 
 
 > ( G. Colin et al., Fouilles de Delphes, III, 4, Paris, 1930-76, n. 160 ).
@@ -1349,7 +1349,7 @@ Couve, BCH, 18, 1894, p. 249 ; Dittenberger et al., Sylloge inscriptionum Graeca
 
 ### 【版】Lefévre
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Amphictyonum_Lefevre.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Amphictyonum_Lefevre.gr.html</small>
 
 
 > ( F. Lefévre, Corpus des inscriptions de Delphes, IV, Paris, 2002, n. 105 ).
@@ -1410,7 +1410,7 @@ Xanthudidis, 'Αρχ. Ἐφ., 1920, pp. 82 ss. ; Crönert in Supplementum Epigra
 
 ### 【版】Colin
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Graecis.gr.html#1</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Graecis.gr.html#1</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 248-255, n. 34 ).
@@ -1513,7 +1513,7 @@ Dittenberger, Sylloge inscriptionum graecarum, 2nd ed., Leipzig, 1898-1901, n. 9
 
 ### 【版】Riccobono
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Graecis.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Graecis.gr.html</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 248-255, n. 34 ).

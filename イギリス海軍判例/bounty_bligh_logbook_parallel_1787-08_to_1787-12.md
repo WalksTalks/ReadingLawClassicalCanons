@@ -9,16 +9,16 @@
 ### 底本と収録範囲
 
 - **第I部　公式航海日誌**：英国立公文書館（The National Archives, Kew）所蔵 `ADM 55/151`「Extract from the logbook HMS Bounty, kept by Captain W Bligh」（1787年8月16日〜1789年8月20日）。同館のPDF画像は有料（£3.50、登録すれば無料）で、無料の公式翻刻は公開されていない。本ファイルでは、この原本から「何も省略していない（Nothing is omitted）」完全翻刻として公開されている Fateful Voyage（Tom Tyler 編）の「The Complete Official Bounty Logbook」全556ページを用いた。日々の航海表（時・ノット・尋、針路、風向、温度計、記事、観測）と記事をすべて含む。
-  - 索引：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/logbookHome.html>
+  - 索引：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/logbookHome.html>（⚠️海外サイト）
   - 各ページ：`https://whalesite.org/pitcairn/fatefulvoyage/logbook/logYYMMDD.html`（各節に個別URLを記載）
-  - 英国立公文書館カタログ：<https://discovery.nationalarchives.gov.uk/details/r/C2976823>
+  - 英国立公文書館カタログ：<https://discovery.nationalarchives.gov.uk/details/r/C2976823>（⚠️海外サイト）
 - **第II部・第III部　ブライ自筆日誌（ニューサウスウェールズ州立図書館 `Safe 1/47`）**：自筆日誌は2巻からなり、第1巻は1787年12月1日〜1788年10月22日、第2巻は1789年4月5日〜1790年3月13日を記録する。Fateful Voyage は、この自筆日誌の画像から、ティモールのクーパンを出港した後の部分、すなわちスクーナー「リソース号」によるバタヴィアへの航海（1789年8月21日〜10月16日）と、オランダ船「フリート（Vlydt）号」による本国への帰航（1789年10月〜1790年3月13日）を「何も省略していない」翻刻として公開しており、本ファイルはこれを収録した。
-  - <https://whalesite.org/pitcairn/fatefulvoyage/resource/index.html>
-  - <https://whalesite.org/pitcairn/fatefulvoyage/vlydt/index.html>
-  - 州立図書館のデジタル画像：<https://collection.sl.nsw.gov.au/digital/05LQbG76ZZv4q> 、記録：<https://collection.sl.nsw.gov.au/record/YoldX8G9>（いずれも本作業環境からの取得では HTTP 403 が返った）
+  - <https://whalesite.org/pitcairn/fatefulvoyage/resource/index.html>（⚠️海外サイト）
+  - <https://whalesite.org/pitcairn/fatefulvoyage/vlydt/index.html>（⚠️海外サイト）
+  - 州立図書館のデジタル画像：<https://collection.sl.nsw.gov.au/digital/05LQbG76ZZv4q>（⚠️海外サイト） 、記録：<https://collection.sl.nsw.gov.au/record/YoldX8G9>（⚠️海外サイト）（いずれも本作業環境からの取得では HTTP 403 が返った）
 - **付録　州立図書館サイト掲載の翻刻**：州立図書館の個別資料ページに、自筆日誌の1789年4月28日の記事の写本6ページ分の翻刻が掲載されている。これを付録として収録した（公式日誌の同日記事とは文言が異なる自筆本の本文である）。
-  - <https://www.sl.nsw.gov.au/collection-items/log-proceedings-his-majestys-ship-bounty-voyage-south-seas-take-breadfruit-plant>（file 62）〜 `-4`（file 67）
-  - 解説ページ：<https://www.sl.nsw.gov.au/stories/william-blighs-bounty-logbook>
+  - <https://www.sl.nsw.gov.au/collection-items/log-proceedings-his-majestys-ship-bounty-voyage-south-seas-take-breadfruit-plant>（⚠️海外サイト）（file 62）〜 `-4`（file 67）
+  - 解説ページ：<https://www.sl.nsw.gov.au/stories/william-blighs-bounty-logbook>（⚠️海外サイト）
 
 ### 公開テキストとして入手できなかった部分
 
@@ -41,7 +41,7 @@
 
 ## THE OFFICIAL LOG OF H.M.A.V. Bounty
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log000.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log000.html>（⚠️海外サイト）
 
 ### THE OFFICIAL LOG OF H.M.A.V. Bounty — 見出し（ブロック 1）
 
@@ -205,7 +205,7 @@
 
 ## Bounty Logbook Dec 1, 1787
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871201.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871201.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 1, 1787 — 見出し（ブロック 17）
 
@@ -481,7 +481,7 @@ H | K | F | Courses | Winds | Rems. Saturday Decr. 1st. 1787. Off the Isle of Wi
 
 ## Bounty Logbook Dec 2, 1787
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871202.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871202.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 2, 1787 — 見出し（ブロック 39）
 
@@ -567,7 +567,7 @@ H | K | F | Courses | Winds | Rems. on Sunday Dec. 2nd 1787 Off the Isle of Wigh
 
 ## Bounty Logbook Dec 3-6, 1787
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871203.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871203.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 3-6, 1787 — 見出し（ブロック 42）
 
@@ -615,7 +615,7 @@ Thursday | 6 | West / Variable / N / NBW | Variable Weather and Winds with Calms
 
 ## Bounty Logbook Dec 7, 1787
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871207.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871207.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 7, 1787 — 見出し（ブロック 45）
 
@@ -703,7 +703,7 @@ Meridn. Altd L.L. 16°51′ | Lat. Observed 50°19′N.
 
 ## Bounty Logbook Dec 8, 1787
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871208.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871208.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 8, 1787 — 見出し（ブロック 48）
 
@@ -789,7 +789,7 @@ H | K | F | Courses | Winds | Rems. Saturday, Dec. 8th. 1787
 
 ## Bounty Logbook Dec 9-17, 1787
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871209.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871209.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 9-17, 1787 — 見出し（ブロック 51）
 
@@ -847,7 +847,7 @@ Monday | 17 | WSW / NW / S | Variable Wr. and Rain. Dryed and Cleaned below. Sig
 
 ## Bounty Logbook Dec 18-23, 1787
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871218.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871218.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 18-23, 1787 — 見出し（ブロック 54）
 
@@ -971,7 +971,7 @@ Sunday | 23 | EBS | Do. Wr. the first and Middle part the latter more Moderate. 
 
 ## Bounty Logbook Dec 24, 1787
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871224.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871224.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 24, 1787 — 見出し（ブロック 64）
 
@@ -1065,7 +1065,7 @@ S56W | 195 |  | 48°..42′N | 6°..36′W
 
 ## Bounty Logbook Dec 25, 1787
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871225.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871225.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 25, 1787 — 見出し（ブロック 67）
 
@@ -1163,7 +1163,7 @@ So.61W. | 143 | 47°..34′N | 47°..36′N | 9°..40′W | 9°..41′Wt |  | 45
 
 ## Bounty Logbook Dec 26, 1787
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871226.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871226.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 26, 1787 — 見出し（ブロック 70）
 
@@ -1261,7 +1261,7 @@ So32W | 162 | None | 45°..16′N | 11°..45′Wt |  |  | 49½°
 
 ## Bounty Logbook Dec 27, 1787
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871227.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871227.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 27, 1787 — 見出し（ブロック 73）
 
@@ -1389,7 +1389,7 @@ So35°Wt | 173 | None | 42°..54′No | 14°..04′W |  |  | 〃
 
 ## Bounty Logbook Dec 28, 1787
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871228.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871228.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 28, 1787 — 見出し（ブロック 79）
 
@@ -1527,7 +1527,7 @@ SW½S | 173 | None | 42°..19′No | 14°..43′W
 
 ## Bounty Logbook Dec 29, 1787
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871229.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871229.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 29, 1787 — 見出し（ブロック 86）
 
@@ -1625,7 +1625,7 @@ S½E | 163 | 39°..35′No | 39°..37′No | 14°..22′Wt | 14°..26′Wt |  | 
 
 ## Bounty Logbook Dec 30, 1787
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871230.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871230.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 30, 1787 — 見出し（ブロック 89）
 
@@ -1723,7 +1723,7 @@ S1W | 116 | 37°..39′N | 37°..49′N | 14°..24′W | 14°..21′W |  | Therm
 
 ## Bounty Logbook Dec 31, 1787
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871231.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log871231.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 31, 1787 — 見出し（ブロック 92）
 

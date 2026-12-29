@@ -4,7 +4,7 @@
 |---|---|
 | 目録番号 | 325 |
 | GRETIL ファイル | sa_prajJApAramitAhRdayasUtrasaMkSiptamAtRkA.xml |
-| URL | https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_prajJApAramitAhRdayasUtrasaMkSiptamAtRkA.xml |
+| URL | ⚠️海外サイト：https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_prajJApAramitAhRdayasUtrasaMkSiptamAtRkA.xml |
 | 底本 | P.L. Vaidya (ed.), *Mahāyāna-sūtra-saṃgrahaḥ*, Part 1, Darbhanga 1961 (Buddhist Sanskrit Texts 17), p. 97 |
 | 入力 | Digital Sanskrit Buddhist Canon Input Project（頁付は Klaus Wille） |
 | 取得元 | GRETIL の GitHub 公開ミラー（2026年2月時点） |

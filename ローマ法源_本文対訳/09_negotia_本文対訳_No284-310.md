@@ -22,7 +22,7 @@
 
 ### 【版】Gir
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Metallis1_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Metallis1_Girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 586-589, n. 1 ).
@@ -75,7 +75,7 @@ AE 1906, n. 151 ; Cagnat, JS, 1906, pp. 441-443 and 671 ss. ; Mitteis, ZSS, 27, 
 
 ### 【版】IRCPacen
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Metallis1_IRCP.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Metallis1_IRCP.htm</small>
 
 
 > J. d'Encarnacao, Inscr. Rom. do Conv. Pac., n. 143 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -114,7 +114,7 @@ AE 1906, n. 151 ; Cagnat, JS, 1906, pp. 441-443 and 671 ss. ; Mitteis, ZSS, 27, 
 
 ### 【版】Beltrán
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/rivi1_Lloris.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/rivi1_Lloris.htm</small>
 
 
 > ( F. Beltrán Lloris, The Journal of Roman Studies, 96, 2006, pp. 147-197 ).
@@ -169,7 +169,7 @@ AE 1993, n. 1043 ; HEp, 5, 1995, n. 911 ; Aguilera & Beltrán, Arqueología Arag
 
 ### 【版】AE
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/rivi1_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/rivi1_AE.htm</small>
 
 
 > AE 1993, n. 1043 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -213,7 +213,7 @@ AE 1993, n. 1043 ; HEp, 5, 1995, n. 911 ; Aguilera & Beltrán, Arqueología Arag
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Dschemala_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Dschemala_Girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 569-572, n. 2 ).
@@ -261,7 +261,7 @@ Carcopino, MEFRA, 26, 1906, pp. 365-481 ; Mispoulet, RHD, 30, 1906, pp. 812 ss. 
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Dschemala_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Dschemala_CIL.html</small>
 
 
 > CIL VIII, Suppl. IV, n. 25943 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -296,7 +296,7 @@ Carcopino, MEFRA, 26, 1906, pp. 365-481 ; Mispoulet, RHD, 30, 1906, pp. 812 ss. 
 
 ### 【版】Abbott
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_honorarius4_Abbott.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_honorarius4_Abbott.htm</small>
 
 
 > ( Abbott & Johnson, Municipal Administration..., Princeton, 1926, pp. 417-418, n. 94 ).
@@ -319,7 +319,7 @@ Beltrán, RABM, 1949, pp. 541-542 ; Vives, Inscripciones latinas de la España r
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_patronatus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_patronatus_CIL.htm</small>
 
 
 > CIL V, n. 4919 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -341,7 +341,7 @@ CIL V, n. 4919 ; Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-1916, n. 6
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum3_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum3_AE.htm</small>
 
 
 > AE 1904, n. 59 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -363,7 +363,7 @@ CIL III, n. 14149, 21 ; Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-191
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_honorarius4_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_honorarius4_CIL.htm</small>
 
 
 > CIL II, n. 5941 ( Epigraphik Datenbank Clauss/Slaby ).

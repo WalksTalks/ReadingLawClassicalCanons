@@ -10,7 +10,7 @@
 
 ## 第1部　弁護：鍛冶職人ジョセフ・コールマン（9月15日）
 
-〔出典：https://whalesite.org/pitcairn/fatefulvoyage/trial/trialJColeman.html〕
+〔出典：<https://whalesite.org/pitcairn/fatefulvoyage/trial/trialJColeman.html>（⚠️海外サイト）〕
 
 ### 第1部 ¶1013
 
@@ -146,7 +146,7 @@
 
 ## 第1部　弁護：海軍士官候補生ピーター・ヘイウッド（9月17日）
 
-〔出典：https://whalesite.org/pitcairn/fatefulvoyage/trial/trialKHeywood.html〕
+〔出典：<https://whalesite.org/pitcairn/fatefulvoyage/trial/trialKHeywood.html>（⚠️海外サイト）〕
 
 ### 第1部 ¶1026
 

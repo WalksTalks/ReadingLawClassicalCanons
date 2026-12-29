@@ -330,7 +330,7 @@ Rea, The Oxyrhynchus Papyri, LXIII, London, 1996, n. 4390 ; Gonis, Tyche, 15, 20
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Gesta_aperiundis_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Gesta_aperiundis_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 175-179, n. 58 ).
@@ -412,7 +412,7 @@ Tassin & Toustain, Nouveau traité de diplomatique..., III, Paris, 1757, pp. 706
 
 ### 【版】Tjäder
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Gesta_aperiundis_Tjader.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Gesta_aperiundis_Tjader.htm</small>
 
 
 > P. Ital. I, 4-5 = ChLa XVII, 653 = P. Marini 74 ( Duke Data Bank of Documentary Papyri ).
@@ -610,7 +610,7 @@ Metzger & Harrauer, ZPE, 60, 1985, pp. 243-245 ; Rupprecht & Hengstl, Sammelbuch
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Donatio_Odovacris_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Donatio_Odovacris_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 308-315, n. 99 ).
@@ -728,7 +728,7 @@ Maffei, Istoria Diplomatica..., Mantova, 1727, p. 138 ; Terrasson, Histoire de l
 
 ### 【版】Tjäder
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Donatio_Odovacris_Tjader.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Donatio_Odovacris_Tjader.htm</small>
 
 
 > P. Ital. I, 10-11 = ChLa XX, 703 = P. Marini 82-83 ( Duke Data Bank of Documentary Papyri ).

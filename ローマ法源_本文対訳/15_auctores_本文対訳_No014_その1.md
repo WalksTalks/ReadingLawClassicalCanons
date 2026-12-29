@@ -22,7 +22,7 @@
 
 ### 【版】Ihm
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexSuetonius.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexSuetonius.htm</small>
 
 
 > ~ Latin text : Ihm, 1908 ~ Iulius Augustus Tiberius Caligula Claudius Nero Galba Otho Vitellius Vespasianus Titus Domitianus ~ English text : Rolfe, 1913-14 ~ Julius Augustus Tiberius Caligula Claudius Nero Galba Otho Vitellius Vespasian Titus Domitian ~ French text : Nisard, 1855 / Cabaret-Dupaty, 1893 ~ Jules César Auguste Tibère Caligula Claude Néron Galba Othon Vitellius Vespasien Titus Domitien Also see : The Latin Library.
@@ -32,7 +32,7 @@
 
 ### 【版】本文（ラテン語）1
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius1_lat.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius1_lat.gr.htm</small>
 
 
 > C. Suetoni Tranquilli : Divus Iulius ( Ihm )
@@ -1107,7 +1107,7 @@
 
 ### 【版】本文（ラテン語）2
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius2_lat.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius2_lat.gr.htm</small>
 
 
 > C. Suetoni Tranquilli : Divus Augustus ( Ihm )

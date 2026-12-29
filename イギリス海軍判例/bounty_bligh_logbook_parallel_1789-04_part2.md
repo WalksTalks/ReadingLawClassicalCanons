@@ -10,7 +10,7 @@
 
 ## Bounty Logbook Apr 16, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890416.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890416.html>（⚠️海外サイト）
 
 ### Bounty Logbook Apr 16, 1789 — 見出し（ブロック 3195）
 
@@ -76,7 +76,7 @@ N86°W | 126 | 19°..04′..30″S | 19°..07′S. | 192°..34′E | 193°..03�
 
 ## Bounty Logbook Apr 17, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890417.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890417.html>（⚠️海外サイト）
 
 ### Bounty Logbook Apr 17, 1789 — 見出し（ブロック 3198）
 
@@ -212,7 +212,7 @@ W3°S | 107 | 19°..10′..30″S | 19°..09′S | 190°..41′E | 191°..12′E
 
 ## Bounty Logbook Apr 18, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890418.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890418.html>（⚠️海外サイト）
 
 ### Bounty Logbook Apr 18, 1789 — 見出し（ブロック 3208）
 
@@ -351,7 +351,7 @@ Time Keeper less than Observation= | __ 9..57 W
 
 ## Bounty Logbook Apr 19, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890419.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890419.html>（⚠️海外サイト）
 
 ### Bounty Logbook Apr 19, 1789 — 見出し（ブロック 3217）
 
@@ -417,7 +417,7 @@ S66°W | 133 | 20°..36′S | 20°..25′S | 186°..39′E | 187°..18′E | 187
 
 ## Bounty Logbook Apr 20, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890420.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890420.html>（⚠️海外サイト）
 
 ### Bounty Logbook Apr 20, 1789 — 見出し（ブロック 3220）
 
@@ -483,7 +483,7 @@ N73°W | 24 | 20°..29′S | 20°..32′S | 186°..13′E | 186°..59′[E] | 18
 
 ## Bounty Logbook Apr 21, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890421.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890421.html>（⚠️海外サイト）
 
 ### Bounty Logbook Apr 21, 1789 — 見出し（ブロック 3223）
 
@@ -619,7 +619,7 @@ N71°W | 43 | 20°..15′S | 20°..15′S | 185°..29′Et | 185°..55′E | 186
 
 ## Bounty Logbook Apr 22, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890422.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890422.html>（⚠️海外サイト）
 
 ### Bounty Logbook Apr 22, 1789 — 見出し（ブロック 3233）
 
@@ -735,7 +735,7 @@ H | K | F | Courses | Winds | Ther. | Rems: Wednesday 22nd. April 1789 | Observa
 
 ## Bounty Logbook Apr 23, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890423.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890423.html>（⚠️海外サイト）
 
 ### Bounty Logbook Apr 23, 1789 — 見出し（ブロック 3241）
 
@@ -801,7 +801,7 @@ Course | Dist. | Obsd. | D. R. | D. R. | T. K. | L. & T. K.
 
 ## Bounty Logbook Apr 24, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890424.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890424.html>（⚠️海外サイト）
 
 ### Bounty Logbook Apr 24, 1789 — 見出し（ブロック 3244）
 
@@ -1095,7 +1095,7 @@ Course | Dist. | Obsd. | D. R. | D. R. | T. K. | L. & T. K.
 
 ## Bounty Logbook Apr 25, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890425.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890425.html>（⚠️海外サイト）
 
 ### Bounty Logbook Apr 25, 1789 — 見出し（ブロック 3273）
 
@@ -1399,7 +1399,7 @@ Course | Dist. | Obsd. | D. R. | D. R. | T. K. | L. & T. K.
 
 ## Bounty Logbook Apr 26, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890426.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890426.html>（⚠️海外サイト）
 
 ### Bounty Logbook Apr 26, 1789 — 見出し（ブロック 3303）
 
@@ -1463,7 +1463,7 @@ Course | Dist. | Obsd. | D. R. | D. R. | T. K. | L. & T. K.
 
 ## Bounty Logbook Apr 27, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890427.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890427.html>（⚠️海外サイト）
 
 ### Bounty Logbook Apr 27, 1789 — 見出し（ブロック 3309）
 
@@ -1537,7 +1537,7 @@ Course | Dist. | Obsd. | D. R. | D. R. | T. K. | L. & T. K.
 
 ## Bounty Logbook Apr 28, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890428.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890428.html>（⚠️海外サイト）
 
 ### Bounty Logbook Apr 28, 1789 — 見出し（ブロック 3316）
 
@@ -2403,7 +2403,7 @@ Chas Norman | 26 | Carpenters Mate. 5F..9In High. Fair Complexion, Light brown H
 
 ## Bounty Logbook Apr 29, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890429.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890429.html>（⚠️海外サイト）
 
 ### Bounty Logbook Apr 29, 1789 — 見出し（ブロック 3386）
 
@@ -2447,7 +2447,7 @@ Chas Norman | 26 | Carpenters Mate. 5F..9In High. Fair Complexion, Light brown H
 
 ## Bounty Logbook Apr 30, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890430.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890430.html>（⚠️海外サイト）
 
 ### Bounty Logbook Apr 30, 1789 — 見出し（ブロック 3390）
 

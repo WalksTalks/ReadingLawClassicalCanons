@@ -877,7 +877,7 @@ Swiderek, Festschrift zum 150 jährigen Bestehen Berliner Ägypt. Museums, Berli
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Epistula1_Girard.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Epistula1_Girard.html</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 389-391, n. 10 ).
@@ -910,7 +910,7 @@ Freccia, Marini Frecciae Patricii Neapolitani, ...Commentarii Feudales, in tres 
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Epistula1_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Epistula1_CIL.html</small>
 
 
 > CIL IX, n. 2438 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1051,7 +1051,7 @@ Cagnat, Inscriptiones Graecae ad Res Romanas Pertinentes, III, Paris, 1906, n. 5
 
 ### 【版】Abbott
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Decurionum_Abbott.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Decurionum_Abbott.htm</small>
 
 
 > ( Abbott & Johnson, Municipal Administration..., Princeton, 1926, pp. 483-484, n. 146 ).
@@ -1076,7 +1076,7 @@ Firenze, 1941, p. 396 ; Poinssot, Revue de Tunisie, 1942, p. 128 ; Merlin, Inscr
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Volubilitanorum_IAM.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Volubilitanorum_IAM.htm</small>
 
 
 > Inscriptions antiques du Maroc II, 2, n. 448 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1100,7 +1100,7 @@ AE 1924, n. 99 ; von Beseler, ZSS, 45, 1924, p. 548 ; Chatelain, CRAI, 1924, pp.
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Volubilitanorum_riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Volubilitanorum_riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 416-417, n. 70 ).
@@ -1124,7 +1124,7 @@ AE 1924, n. 99 ; von Beseler, ZSS, 45, 1924, p. 548 ; Chatelain, CRAI, 1924, pp.
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Decurionum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Decurionum_CIL.htm</small>
 
 
 > CIL VIII, Suppl., n. 23956 ( Epigraphik Datenbank Clauss/Slaby ).

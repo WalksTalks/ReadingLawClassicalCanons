@@ -76,7 +76,7 @@ Hiller von Gaertringen, Inscriptiones Graecae, XII, Suppl., Berlin, 1939, p. 15,
 
 ### 【版】Riccobono
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Sepulcrorum_riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Sepulcrorum_riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 414-416, n. 69 ).
@@ -104,7 +104,7 @@ Abel, Revue biblique, 39, 1930, pp. 567 ss. ; Capocci, BIDR, 38, 1930, pp. 215 s
 
 ### 【版】Hondius
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Sepulcrorum_hondius.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Sepulcrorum_hondius.gr.htm</small>
 
 
 > J. E. Hondius, Supplementum Epigraphicum Graecum, VIII, Leiden, 1937, n. 13. διάταγμα Καίσαρος. | ἀρέσκει μοι τάφους τύνβους | τε οἵτινες εἰς θρησκείαν προγόνων | ἐποίησαν ἢ τέκνων ἢ οἰκείων, | τούτους μένειν ἀμετακεινήτους | τὸν αἰῶνα· ἐὰν δέ τις ἐπιδίξῃ τι-|νὰ ἢ καταλελυκότα ἢ ἄλλῳ τινὶ | τρόπῳ τοὺς κεκηδευμένους | ἐξερριφφότα ἢ εἰς ἑτέρους | τόπους δώλῳ {sic} πονηρῷ̣ με-|τατεθεικότα ἐπ’ ἀδικίᾳ τῇ τῶν | κεκηδευμένων ἢ κατόχους ἢ λί-|θους μετατεθεικότα, κατὰ τοῦ | τοιούτου κριτήριον ἐγὼ κελεύω | γενέσθαι, καθάπερ περὶ θεῶν | ε[ἰ]ς τὰς τῶν ἀνθρώπων θρησκ̣-|κε̣ί̣ας· πολὺ γὰρ μᾶλλον δεήσει | τοὺς κεκηδευμένους τειμᾶν· | καθόλου μηδενὶ ἐξέστω μετα-|κεινῆσαι· εἰ δὲ μή, τοῦτον ἐγὼ κε-|φαλῆς κατάκριτον ὀνόματι | τυμβωρυχίας θέλω γενέσθαι.
@@ -168,7 +168,7 @@ Herrmann, MDAIA, 75, 1960, pp. 84-90, n. 4 ; d'Ors, SDHI, 29, 1963, pp. 468-469 
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Venafrum_Girard.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Venafrum_Girard.html</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 404-407, n. 1 ).
@@ -216,7 +216,7 @@ Mommsen, ZGR, 15, 1848, pp. 287 ss. = GS, III, pp. 75 ss. ; Henzen, Annali dell'
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Venafrum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Venafrum_CIL.htm</small>
 
 
 ※ この版は全文が一続きの行で示されているため、Girard & Senn 版の訳を段落順につないで示した（補読の細かな違いは反映していないことがある）。
@@ -280,7 +280,7 @@ Gómez-Pantoja & Martín in Grau & Hoyas, El bronce de Bembibre : Un edicto del 
 
 ### 【版】Costabile
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Paemeiobrigensis.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Paemeiobrigensis.htm</small>
 
 
 > ( F. Costabile & O. Licandro, Tessera Paemeiobrigensis..., Roma, 2000, p. 21 ).
@@ -304,7 +304,7 @@ Rodger, ZPE, 133, 2000, pp. 266-270 ; Rodríguez Colmenero, Cuadernos de Estudio
 
 ### 【版】HEp
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Paemeiobrigensis_HEp.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Paemeiobrigensis_HEp.htm</small>
 
 
 ※ この版は Costabile & Licandro 版と本文がほぼ同じため、その訳を流用した。この版では護民官職権が「第8回」、城塞民の名が「アイイオブリギアエキヌス」と読まれている。
@@ -367,7 +367,7 @@ Parsons, The Oxyrhynchus Papyri, XLII, London, 1974, n. 3020 ; Braund, Augustus 
 
 ### 【版】de Visscher
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/cyrene1_Visscher.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/cyrene1_Visscher.htm</small>
 
 
 > ( F. de Visscher, Les édits d’Auguste découverts a Cyrène, Osnabrück, 1965 ).
@@ -431,7 +431,7 @@ Arangio-Ruiz, Rivista di filologia, 58, 1930, pp. 220-230 ; Dessau, Geschichte d
 
 ### 【版】Ricc
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/cyrene1_riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/cyrene1_riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 403-414, n. 68 ).
@@ -519,7 +519,7 @@ Arangio-Ruiz, Rivista di filologia, 58, 1930, pp. 220-230 ; Dessau, Geschichte d
 
 ### 【版】H. von G
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Astypalaeos.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Astypalaeos.gr.html</small>
 
 
 > ( F. Hiller von Gaertringen, Inscriptiones Graecae, XII, 3, Berlin, 1898, n. 174 ).
@@ -545,7 +545,7 @@ Magie, Roman Rule in Asia Minor, Princeton, 1950, I, p. 480 / II, p. 1342, n. 38
 
 ### 【版】Blümel
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Astypalaeos1.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Astypalaeos1.gr.html</small>
 
 
 ※ この版は Hiller von Gaertringen 版と本文がほぼ同じため、その訳を流用した。
@@ -610,7 +610,7 @@ Buckler & Robinson, AJA, 18, 1914, pp. 322-362 ; Cagnat, Inscriptiones Graecae a
 
 ### 【版】Leiden Mus
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Leersumiana.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Leersumiana.htm</small>
 
 
 > ( National Museum of Antiquities, Leiden, Netherlands ).
@@ -633,7 +633,7 @@ AE 2004, n. 984 ; Halbertsma, Archeobrief jaargang, 8, 2005, pp. 2-7 ; Bazelmans
 
 ### 【版】AE
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Leersumiana_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Leersumiana_AE.htm</small>
 
 
 > AE 2004, n. 984 ( Epigraphik Datenbank Clauss/Slaby ).

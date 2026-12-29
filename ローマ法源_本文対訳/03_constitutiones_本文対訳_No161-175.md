@@ -22,7 +22,7 @@
 
 ### 【版】B
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Philipporum_bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Philipporum_bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 265, n. 93 ).
@@ -56,7 +56,7 @@ Olmstead, CP, 37, 1942, p. 401 ; Wenger, Die Quellen des römischen Rechts, Wien
 
 ### 【版】R
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Philipporum_riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Philipporum_riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 509-510, n. 107 ).
@@ -90,7 +90,7 @@ Olmstead, CP, 37, 1942, p. 401 ; Wenger, Die Quellen des römischen Rechts, Wien
 
 ### 【版】M
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Philipporum_MAMA.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Philipporum_MAMA.gr.html</small>
 
 
 > ( B. Levick et alii, Monumenta Asiae Minoris Antiqua, X, London, 1993, n. 114 ).
@@ -114,7 +114,7 @@ Olmstead, CP, 37, 1942, p. 401 ; Wenger, Die Quellen des römischen Rechts, Wien
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Philipporum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Philipporum_CIL.htm</small>
 
 
 > CIL III, Suppl., n. 14191 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -288,7 +288,7 @@ Reynolds in Roueché, Aphrodisias in Late Antiquity : The Late Roman and Byzanti
 
 ### 【版】Rey-Coquais
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Iovis_Rey.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Iovis_Rey.gr.html</small>
 
 
 > ( J.-P. Rey-Coquais, Inscriptions grecques et latines de la Syrie, VII, Paris, 1970, n. 4028 ).
@@ -338,7 +338,7 @@ Firenze, 1941, p. 398 ; Seyrig, Syria, 28, 1951, pp. 191-206 ; Bourne, Coleman-N
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Iovis_CIL.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Iovis_CIL.gr.html</small>
 
 
 > CIL III, n. 184 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -844,7 +844,7 @@ Papiri greci e latini, I, Firenze, 1912, n. 111 ; Kraemer & Lewis, TAPhA, 68, 19
 
 ### 【版】Magdolna
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Athletis_Magdolna.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Athletis_Magdolna.htm</small>
 
 
 > ( G. Magdolna, A cirkuszi játékok jogi szabályozása az antik Rómában, Miskolc, 2002, p. 52 ).
@@ -877,7 +877,7 @@ Mitteis, Griechische Urkunden der Papyrussammlung zu Leipzig, Leipzig, 1906, n. 
 
 ### 【版】DDBDP
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Athletis_DDBDP.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Athletis_DDBDP.htm</small>
 
 
 > P. Lips. I, 44 = ChLA XII, 526 = CPL 241 = M. Chr. 381 ( Duke Data Bank of Documentary Papyri ).
@@ -1160,7 +1160,7 @@ Oleson, Greek and Roman mechanical water-lifting devices : The history of a tech
 
 ### 【版】Lauffer
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/maximum_lauffer.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/maximum_lauffer.gr.htm</small>
 
 
 > ( S. Lauffer, Diokletians Preisedikt, Berlin, 1971 ).
@@ -1503,7 +1503,7 @@ Firenze, 1941, p. 398 ; Guarducci, Inscriptiones Creticae, III, Roma, 1942, n. 6
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/maximum_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/maximum_CIL.html</small>
 
 
 > p. 820 1913 1915 1919 1924 1933 2208 2209 2210 2328 CIL III, p. 820 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1581,7 +1581,7 @@ Firenze, 1941, p. 398 ; Guarducci, Inscriptiones Creticae, III, Roma, 1942, n. 6
 
 ### 【版】IG
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/maximum_sironen.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/maximum_sironen.gr.html</small>
 
 
 > ( J. Kirchner, Inscriptiones Graecae II et III, I, Berlin, 1913-16, n. 1120 ).

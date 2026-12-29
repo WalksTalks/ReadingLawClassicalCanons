@@ -15,7 +15,7 @@
 
 ### 【版】本文（ラテン語）7
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius7_lat.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius7_lat.gr.htm</small>
 
 
 > C. Suetoni Tranquilli : Galba ( Ihm )
@@ -340,7 +340,7 @@
 
 ### 【版】本文（ラテン語）8
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius8_lat.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius8_lat.gr.htm</small>
 
 
 > C. Suetoni Tranquilli : Otho ( Ihm )
@@ -530,7 +530,7 @@
 
 ### 【版】本文（ラテン語）9
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius9_lat.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius9_lat.gr.htm</small>
 
 
 > C. Suetoni Tranquilli : Vitellius ( Ihm )
@@ -750,7 +750,7 @@
 
 ### 【版】本文（ラテン語）10
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius10_lat.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius10_lat.gr.htm</small>
 
 
 > C. Suetoni Tranquilli : Divus Vespasianus ( Ihm )
@@ -1135,7 +1135,7 @@
 
 ### 【版】本文（ラテン語）11
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius11_lat.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius11_lat.gr.htm</small>
 
 
 > C. Suetoni Tranquilli : Divus Titus ( Ihm )
@@ -1315,7 +1315,7 @@
 
 ### 【版】本文（ラテン語）12
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius12_lat.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius12_lat.gr.htm</small>
 
 
 > C. Suetoni Tranquilli : Domitianus ( Ihm )

@@ -76,7 +76,7 @@ Hicks, The Collection of Ancient Greek Inscriptions in the British Museum, III, 
 
 ### 【版】Gir
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/BANASITANA_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/BANASITANA_Girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 457-459, n. 16 ).
@@ -144,7 +144,7 @@ AE 1961, n. 142 ; Seston, CRAI, 1961, pp. 317-324 ; AE 1962, n. 142 ; AE 1971, n
 
 ### 【版】AE
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/BANASITANA.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/BANASITANA.html</small>
 
 
 ※ この版は大文字の碑文転写と、それに続く分かち書きの校訂本文の二部からなる。訳は一度だけ示した（年齢・人名の読みは校訂本文による）。
@@ -170,7 +170,7 @@ AE 1961, n. 142 ; Seston, CRAI, 1961, pp. 317-324 ; AE 1962, n. 142 ; AE 1971, n
 
 ### 【版】IAM
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/BANASITANA_IAM.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/BANASITANA_IAM.htm</small>
 
 
 > Euzennat, Gascou & Marion, IAM, II, 1, n. 94 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -202,7 +202,7 @@ AE 1961, n. 142 ; Seston, CRAI, 1961, pp. 317-324 ; AE 1962, n. 142 ; AE 1971, n
 
 ### 【版】Riccobono
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Aurelii1_riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Aurelii1_riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, p. 437, n. 83 ).
@@ -226,7 +226,7 @@ Aurelian and the Third Century, London, 2003, pp. 145 and 258 ; Michaud-Fréjavi
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Aurelii1_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Aurelii1_CIL.htm</small>
 
 
 > CIL VI, n. 1016 a-c = 31227 a-c ( Epigraphik Datenbank Clauss/Slaby ).
@@ -328,7 +328,7 @@ Kirchner, Inscriptiones Graecae II et III, I, Berlin, 1913-16, n. 1108 ; Oliver,
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Burunitano_bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Burunitano_bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, pp. 258-260, n. 86 ).
@@ -387,7 +387,7 @@ Cagnat & Fernique, RA, 41, 1881, pp. 94-103 and 138-151 ; CIL VIII (1881), n. 10
 
 ### 【版】Gir
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Burunitano_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Burunitano_Girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 576-579, n. 4 ).
@@ -451,7 +451,7 @@ Cagnat & Fernique, RA, 41, 1881, pp. 94-103 and 138-151 ; CIL VIII (1881), n. 10
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Burunitano_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Burunitano_CIL.htm</small>
 
 
 ※ CIL第10570番の本文は Bruns 版とほぼ同じため、その訳を流用し、読みの異なる箇所のみ改めた。
@@ -560,7 +560,7 @@ Bulletin de l'Académie d'Hippone, 18, 1882, p. 103 ; EE, V (1884), p. 323 ; CIL
 
 ### 【版】Solomonik
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Chersonitanos_Solomonik.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Chersonitanos_Solomonik.gr.html</small>
 
 
 > ( E. I. Solomonik, Латинские надписи Херсонеса Таврического..., Moscow, 1983, n. 1 )
@@ -618,7 +618,7 @@ AE 1893, n. 126 ; Diehl, De m finali epigraphica scripsit Ernestvs Diehl..., Lei
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Chersonitanos_CIL.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Chersonitanos_CIL.gr.html</small>
 
 
 ※ この版はラテン語部分のみを一続きで示すため、Solomonik 版の該当部分の訳を流用した。
@@ -653,7 +653,7 @@ AE 1893, n. 126 ; Diehl, De m finali epigraphica scripsit Ernestvs Diehl..., Lei
 
 ### 【版】Abbott
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Pastores_Abbott.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Pastores_Abbott.htm</small>
 
 
 > ( Abbott & Johnson, Municipal Administration..., Princeton, 1926, pp. 483-484, n. 146 ).
@@ -678,7 +678,7 @@ Firenze, 1941, p. 396 ; Poinssot, Revue de Tunisie, 1942, p. 128 ; Merlin, Inscr
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Appellationes_Riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Appellationes_Riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 452-454, n. 91 ).
@@ -731,7 +731,7 @@ Gradenwitz & Mommsen, Aegyptische Urkunden aus den Königlichen Museen zu Berlin
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Officialium_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Officialium_CIL.htm</small>
 
 
 > CIL VIII, Suppl., n. 17639 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -754,7 +754,7 @@ Farges, Comptes-rendus de l'Académie d'Hippone, 1883, p. 11 ; EE, V (1884), n. 
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Pastores_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Pastores_CIL.html</small>
 
 
 ※ この版は Abbott & Johnson 版と本文がほぼ同じため、その訳を流用した（この版では日付が「最高司令官カエサル・マルクス・アウレリウス・コンモドゥス・アントニヌス・アウグストゥス（第5回）とマニウス・アキリウス・グラブリオ（第2回）が執政官のとき、2月カレンダエの前日」と補われている）。

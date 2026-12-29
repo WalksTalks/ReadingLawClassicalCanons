@@ -10,7 +10,7 @@
 
 ## Bounty Logbook Jan 1, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890101.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890101.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 1, 1789 — 見出し（ブロック 2116）
 
@@ -94,7 +94,7 @@
 
 ## Bounty Logbook Jan 2, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890102.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890102.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 2, 1789 — 見出し（ブロック 2124）
 
@@ -168,7 +168,7 @@
 
 ## Bounty Logbook Jan 3, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890103.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890103.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 3, 1789 — 見出し（ブロック 2131）
 
@@ -232,7 +232,7 @@
 
 ## Bounty Logbook Jan 4, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890104.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890104.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 4, 1789 — 見出し（ブロック 2137）
 
@@ -316,7 +316,7 @@
 
 ## Bounty Logbook Jan 5, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890105.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890105.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 5, 1789 — 見出し（ブロック 2145）
 
@@ -440,7 +440,7 @@
 
 ## Bounty Logbook Jan 6, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890106.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890106.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 6, 1789 — 見出し（ブロック 2157）
 
@@ -514,7 +514,7 @@
 
 ## Bounty Logbook Jan 7, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890107.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890107.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 7, 1789 — 見出し（ブロック 2164）
 
@@ -568,7 +568,7 @@
 
 ## Bounty Logbook Jan 8, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890108.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890108.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 8, 1789 — 見出し（ブロック 2169）
 
@@ -642,7 +642,7 @@
 
 ## Bounty Logbook Jan 9, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890109.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890109.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 9, 1789 — 見出し（ブロック 2176）
 
@@ -716,7 +716,7 @@
 
 ## Bounty Logbook Jan 10, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890110.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890110.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 10, 1789 — 見出し（ブロック 2183）
 
@@ -900,7 +900,7 @@
 
 ## Bounty Logbook Jan 11, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890111.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890111.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 11, 1789 — 見出し（ブロック 2201）
 
@@ -974,7 +974,7 @@
 
 ## Bounty Logbook Jan 12, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890112.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890112.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 12, 1789 — 見出し（ブロック 2208）
 
@@ -1048,7 +1048,7 @@
 
 ## Bounty Logbook Jan 13, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890113.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890113.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 13, 1789 — 見出し（ブロック 2215）
 
@@ -1112,7 +1112,7 @@
 
 ## Bounty Logbook Jan 14, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890114.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890114.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 14, 1789 — 見出し（ブロック 2221）
 
@@ -1186,7 +1186,7 @@
 
 ## Bounty Logbook Jan 15, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890115.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890115.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 15, 1789 — 見出し（ブロック 2228）
 
@@ -1300,7 +1300,7 @@
 
 ## Bounty Logbook Jan 16, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890116.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890116.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 16, 1789 — 見出し（ブロック 2239）
 
@@ -1424,7 +1424,7 @@
 
 ## Bounty Logbook Jan 17, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890117.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890117.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 17, 1789 — 見出し（ブロック 2251）
 
@@ -1498,7 +1498,7 @@
 
 ## Bounty Logbook Jan 18, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890118.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890118.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 18, 1789 — 見出し（ブロック 2258）
 
@@ -1582,7 +1582,7 @@
 
 ## Bounty Logbook Jan 19, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890119.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890119.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 19, 1789 — 見出し（ブロック 2266）
 
@@ -1666,7 +1666,7 @@
 
 ## Bounty Logbook Jan 20, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890120.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890120.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 20, 1789 — 見出し（ブロック 2274）
 
@@ -1730,7 +1730,7 @@
 
 ## Bounty Logbook Jan 21, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890121.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890121.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 21, 1789 — 見出し（ブロック 2280）
 
@@ -1804,7 +1804,7 @@
 
 ## Bounty Logbook Jan 22, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890122.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890122.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 22, 1789 — 見出し（ブロック 2287）
 
@@ -1868,7 +1868,7 @@
 
 ## Bounty Logbook Jan 23, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890123.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890123.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 23, 1789 — 見出し（ブロック 2293）
 
@@ -2002,7 +2002,7 @@
 
 ## Bounty Logbook Jan 24, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890124.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890124.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 24, 1789 — 見出し（ブロック 2306）
 
@@ -2086,7 +2086,7 @@
 
 ## Bounty Logbook Jan 25, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890125.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890125.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 25, 1789 — 見出し（ブロック 2314）
 
@@ -2150,7 +2150,7 @@
 
 ## Bounty Logbook Jan 26, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890126.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890126.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 26, 1789 — 見出し（ブロック 2320）
 
@@ -2274,7 +2274,7 @@
 
 ## Bounty Logbook Jan 27, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890127.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890127.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 27, 1789 — 見出し（ブロック 2332）
 
@@ -2348,7 +2348,7 @@
 
 ## Bounty Logbook Jan 28, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890128.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890128.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 28, 1789 — 見出し（ブロック 2339）
 
@@ -2422,7 +2422,7 @@
 
 ## Bounty Logbook Jan 29, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890129.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890129.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 29, 1789 — 見出し（ブロック 2346）
 
@@ -2516,7 +2516,7 @@
 
 ## Bounty Logbook Jan 30, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890130.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890130.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 30, 1789 — 見出し（ブロック 2355）
 
@@ -2570,7 +2570,7 @@
 
 ## Bounty Logbook Jan 31, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890131.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890131.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 31, 1789 — 見出し（ブロック 2360）
 

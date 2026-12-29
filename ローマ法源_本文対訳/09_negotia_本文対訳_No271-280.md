@@ -22,7 +22,7 @@
 
 ### 【版】Worp
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/SB23_Worp.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/SB23_Worp.gr.html</small>
 
 
 > SB IV, 7274 ( Worp, Studia Humaniora Tartuensia, 11, 2010, p. 2 ).
@@ -54,7 +54,7 @@ Vilhelmson, Acta et Commentationes Universitatis Tartuensis, B, Humaniora, IX, 1
 
 ### 【版】DDBDP
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/SB23_DDBDP.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/SB23_DDBDP.gr.html</small>
 
 
 > SB IV, 7274 ( Duke Data Bank of Documentary Papyri ).
@@ -90,7 +90,7 @@ Vilhelmson, Acta et Commentationes Universitatis Tartuensis, B, Humaniora, IX, 1
 
 ### 【版】Abbott
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum3_Abbott.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum3_Abbott.htm</small>
 
 
 > ( Abbott & Johnson, Municipal Administration in the Roman Empire, Princeton, 1926, p. 389, n. 72 ).
@@ -117,7 +117,7 @@ CIL III, n. 14149, 21 ; Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-191
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_patronatus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_patronatus_CIL.htm</small>
 
 
 > CIL V, n. 4919 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -139,7 +139,7 @@ CIL V, n. 4919 ; Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-1916, n. 6
 
 ### 【版】AE
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum3_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum3_AE.htm</small>
 
 
 > AE 1904, n. 59 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -242,7 +242,7 @@ Van Groningen, Family-archive from Tebtunis (Papyrologica Lugduno-Batava VI), Le
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Locus_publicus_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Locus_publicus_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 363-365, n. 113 ).
@@ -275,7 +275,7 @@ Gude, Antiquæ inscriptiones, quum graecæ tum latinæ, olim a M. Gudio collect�
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_CIL.htm</small>
 
 
 > CIL III, p. 924 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -297,7 +297,7 @@ Huschke, ZGR, 12, 1845, pp. 173-219 ; CIL III (1873), p. 924 ; Marquardt, Manuel
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Silvani_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Silvani_CIL.html</small>
 
 
 > CIL X, n. 444 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -319,7 +319,7 @@ Henzen & Orelli, Inscriptionum Latinarum amplissima collectio, III, Zürich, 185
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Arae_urbanae_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Arae_urbanae_CIL.htm</small>
 
 
 > CIL VI, n. 826 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -341,7 +341,7 @@ Gruter, Inscriptionum Romanarum Corpus absolutissimum, Heidelberg, 1602, p. 61 ;
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Veleiate_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Veleiate_CIL.html</small>
 
 
 > CIL XI, n. 1147 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -415,7 +415,7 @@ Maffei, Museum Veronense, Verona, 1749, pp. 301 ss. ; Muratori, Symbolae Littera
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Locus_publicus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Locus_publicus_CIL.htm</small>
 
 
 > CIL XI, n. 3614 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -499,7 +499,7 @@ Rabel, Sethe, Griffith & Thompson, Aegyptus, 13, 1933, pp. 374-375 ; Bilabel, Sa
 
 ### 【版】Br
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Villae_Magnae_Bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Villae_Magnae_Bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, pp. 295-300, n. 114 ).
@@ -547,7 +547,7 @@ Frank, AJP, 47, 1926, pp. 55 ss. and 153 ss. ; Carrelli, SDHI, 1, 1935, pp. 388 
 
 ### 【版】Gir
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Villae_Magnae_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Villae_Magnae_Girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 561-568, n. 1 ).
@@ -580,7 +580,7 @@ Frank, AJP, 47, 1926, pp. 55 ss. and 153 ss. ; Carrelli, SDHI, 1, 1935, pp. 388 
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Villae_Magnae_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Villae_Magnae_CIL.html</small>
 
 
 > CIL VIII, n. 25902 ( Epigraphik Datenbank Clauss/Slaby ).

@@ -10,7 +10,7 @@
 
 ## 第1部　弁護：水夫（楽師）マイケル・バーン（9月17日）
 
-〔出典：https://whalesite.org/pitcairn/fatefulvoyage/trial/trialLByrn.html〕
+〔出典：<https://whalesite.org/pitcairn/fatefulvoyage/trial/trialLByrn.html>（⚠️海外サイト）〕
 
 ### 第1部 ¶1325
 
@@ -154,7 +154,7 @@
 
 ## 第1部　弁護：掌帆長付ジェームズ・モリソン（9月17日）
 
-〔出典：https://whalesite.org/pitcairn/fatefulvoyage/trial/trialMMorrison.html〕
+〔出典：<https://whalesite.org/pitcairn/fatefulvoyage/trial/trialMMorrison.html>（⚠️海外サイト）〕
 
 ### 第1部 ¶1339
 
@@ -1232,7 +1232,7 @@
 
 ## 第1部　弁護：船大工付チャールズ・ノーマン（9月17日）
 
-〔出典：https://whalesite.org/pitcairn/fatefulvoyage/trial/trialNNorman.html〕
+〔出典：<https://whalesite.org/pitcairn/fatefulvoyage/trial/trialNNorman.html>（⚠️海外サイト）〕
 
 ### 第1部 ¶1446
 
@@ -1470,7 +1470,7 @@
 
 ## 第1部　弁護：水夫トーマス・エリソン（9月17日）
 
-〔出典：https://whalesite.org/pitcairn/fatefulvoyage/trial/trialOEllison.html〕
+〔出典：<https://whalesite.org/pitcairn/fatefulvoyage/trial/trialOEllison.html>（⚠️海外サイト）〕
 
 ### 第1部 ¶1469
 
@@ -1646,7 +1646,7 @@
 
 ## 第1部　弁護：船大工付トーマス・マッキントッシュ（9月17日）
 
-〔出典：https://whalesite.org/pitcairn/fatefulvoyage/trial/trialPMcIntosh.html〕
+〔出典：<https://whalesite.org/pitcairn/fatefulvoyage/trial/trialPMcIntosh.html>（⚠️海外サイト）〕
 
 ### 第1部 ¶1486
 

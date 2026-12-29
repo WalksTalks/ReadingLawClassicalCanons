@@ -332,7 +332,7 @@ Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-1916, n. 705 ; CIL XI (1901
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Pedaneis_iudicibus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Pedaneis_iudicibus_CIL.htm</small>
 
 
 > CIL III, n. 459 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -355,7 +355,7 @@ Philippi, Bull.Inst, 1852, pp. 45-53 ; van Assen, Nieuwe bijdragen voor regtsgel
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Pedaneis_iudicibus1_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Pedaneis_iudicibus1_CIL.htm</small>
 
 
 > CIL III, Suppl. 2, n. 14198 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -387,7 +387,7 @@ CIL III, Suppl. 2 (1902), n. 14198 ; Krueger & Mommsen, Theodosiani libri XVI cu
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Asia_Girard.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Asia_Girard.html</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 582-585, n. 2 ).
@@ -418,7 +418,7 @@ pp. 582-585, n. 2 ; Wankel, Die Inschriften von Ephesos, Ia, Bonn, 1979, n. 42 +
 
 ### 【版】Wankel
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Asia_IK.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Asia_IK.htm</small>
 
 
 > ( H. Wankel, Die Inschriften von Ephesos, Ia, Bonn, 1979, n. 42 ).
@@ -453,7 +453,7 @@ pp. 582-585, n. 2 ; Wankel, Die Inschriften von Ephesos, Ia, Bonn, 1979, n. 42 +
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Asia2_bruns.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Asia2_bruns.html</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, pp. 272-274, n. 97 b ).
@@ -481,7 +481,7 @@ Heberdey, AAWW, 42, 1905, pp. 90-93 ; Heberdey, JÖAI, 8, 1905, Suppl., pp. 74-7
 
 ### 【版】Wankel
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Asia2_wankel.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Asia2_wankel.gr.htm</small>
 
 
 > ( H. Wankel, Die Inschriften von Ephesos, Ia, Bonn, 1979, n. 43 ).
@@ -1585,7 +1585,7 @@ Leemans, Papyri Graeci Musei Antiquarii publici Lugduni-Batavi, II, Leiden, 1885
 
 ### 【版】Blümel
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Prag_sanctio_Blumel.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Prag_sanctio_Blumel.gr.html</small>
 
 
 > ( W. Blümel, Die Inschriften von Mylasa, Bonn, 1987, n. 611 ).
@@ -1613,7 +1613,7 @@ Boeckh et al., Corpus Inscriptionum Graecarum, Berlin, 1828-77, n. 2701 ; CIL II
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/codtheod1.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/codtheod1.htm</small>
 
 
 > Imperatoris Theodosii codex ( Koptev )
@@ -1633,7 +1633,7 @@ Boeckh et al., Corpus Inscriptionum Graecarum, Berlin, 1828-77, n. 2701 ; CIL II
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Prag_sanctio_CIL.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Prag_sanctio_CIL.gr.html</small>
 
 
 > CIL III, n. 448 = 7151 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1714,7 +1714,7 @@ Boeckh et al., Corpus Inscriptionum Graecarum, Berlin, 1828-77, n. 2701 ; CIL II
 
 ### 【版】Mommsen
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/codtheod.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/codtheod.html</small>
 
 
 > Gesta senatus Romani de Theodosiano publicando Praefatio de Theodosiani codicis auctoritate Constitutiones Sirmondianae liber 1 liber 2 liber 3 liber 4 liber 5 liber 6 liber 7 liber 8 liber 9 liber 10 liber 11 liber 12 liber 13 liber 14 liber 15 liber 16
@@ -1724,7 +1724,7 @@ Boeckh et al., Corpus Inscriptionum Graecarum, Berlin, 1828-77, n. 2701 ; CIL II
 
 ### 【版】Koptev
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/codtheod1.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/codtheod1.htm</small>
 
 
 > Imperatoris Theodosii codex ( Koptev )

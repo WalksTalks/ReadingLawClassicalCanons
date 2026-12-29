@@ -143,7 +143,7 @@ Coles et al., The Rendel Harris Papyri of Woodbrooke College, Birmingham, II, Zu
 
 ### 【版】Riccobono
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Tymandenorum_riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Tymandenorum_riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 454-455, n. 92 ).
@@ -166,7 +166,7 @@ Sterrett, Papers of the Amer. School of Class. Studies at Athens, 3, 1884-85, p.
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Tymandenorum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Tymandenorum_CIL.htm</small>
 
 
 > CIL III, n. 6866 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -443,7 +443,7 @@ Coles et al., The Oxyrhynchus Papyri, LX, London, 1994, n. 4068 ; Pestman & Rupp
 
 ### 【版】R
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Tyranos_riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Tyranos_riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 442-444, n. 86 ).
@@ -471,7 +471,7 @@ Becker, Actis societ. hist. et arch. Odessitanae, 2, 1850, pp. 416 ss. ; Brunn, 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Tyranos_riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Tyranos_riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 442-444, n. 86 ).
@@ -499,7 +499,7 @@ Becker, Actis societ. hist. et arch. Odessitanae, 2, 1850, pp. 416 ss. ; Brunn, 
 
 ### 【版】Latyshev
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Tyranos_Latyshev.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Tyranos_Latyshev.gr.html</small>
 
 
 > ( V. Latyshev, Inscriptiones antiquae orae septentrionalis.., I, 2nd ed., St. Petersburg, 1916, n. 4 ).
@@ -537,7 +537,7 @@ Becker, Actis societ. hist. et arch. Odessitanae, 2, 1850, pp. 416 ss. ; Brunn, 
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Tyranos_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Tyranos_CIL.htm</small>
 
 
 > CIL III, n. 781 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -688,7 +688,7 @@ Grenfell & Hunt, The Oxyrhynchus Papyri, IV, London, 1904, n. 705 ; Wilcken, Gru
 
 ### 【版】H. von Gaertr
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Severi2.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Severi2.gr.html</small>
 
 
 > ( F. Hiller von Gaertringen, Inscriptiones Graecae, XII, 5, Berlin, 1903-09, n. 132 ).
@@ -726,7 +726,7 @@ Ross, Inscriptiones Graecae ineditae, II, Athens, 1842, n. 152 b ; Wilhelm, JÖA
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Severi2_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Severi2_CIL.htm</small>
 
 
 > CIL III, Suppl., n. 14203, 8 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -758,7 +758,7 @@ Ross, Inscriptiones Graecae ineditae, II, Athens, 1842, n. 152 b ; Wilhelm, JÖA
 
 ### 【版】Ricc
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Severi1_riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Severi1_riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 444-445, n. 87 ).
@@ -786,7 +786,7 @@ Kubitschek, RE, III, 2 (1899), c. 1933 s. ; Kornemann, RE, IV, 1 (1900), c. 395 
 
 ### 【版】ILLPRON
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Severi1_ILLPRON.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Severi1_ILLPRON.htm</small>
 
 
 > Hainzmann & Schubert, ILLPRON, n. 1450 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -818,7 +818,7 @@ Kubitschek, RE, III, 2 (1899), c. 1933 s. ; Kornemann, RE, IV, 1 (1900), c. 395 
 
 ### 【版】R
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Antoniniana_riccobono.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Antoniniana_riccobono.gr.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 445-449, n. 88 ).
@@ -842,7 +842,7 @@ Bikerman, Das Edikt des Kaisers Caracalla in P. Giss. 40 I, Berlin, 1926 ; Kuebl
 
 ### 【版】G
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Antoniniana_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Antoniniana_Girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 478-490, n. 21 ).
@@ -866,7 +866,7 @@ Bikerman, Das Edikt des Kaisers Caracalla in P. Giss. 40 I, Berlin, 1926 ; Kuebl
 
 ### 【版】DDBDP
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Antoniniana_DDBDP.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Antoniniana_DDBDP.gr.htm</small>
 
 
 > P. Giss. I, 40, col. I ( Duke Data Bank of Documentary Papyri ).
@@ -936,7 +936,7 @@ Eger, Kornemann & Meyer, Griechische Papyri im Museum des oberhessischen Geschic
 
 ### 【版】SEG
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Subscriptio_SEG.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Subscriptio_SEG.gr.html</small>
 
 
 > ( Pleket et al., Supplementum Epigraphicum Graecum, XXXVII, Amsterdam, 1990, n. 1186 ).
@@ -1014,7 +1014,7 @@ Sahin & French, Epigraphica Anatolica, 10, 1987, pp. 133-142 ; Pleket et al., Su
 
 ### 【版】AE
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Subscriptio_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Subscriptio_AE.htm</small>
 
 
 > AE 1989, n. 721 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1037,7 +1037,7 @@ Sahin & French, Epigraphica Anatolica, 10, 1987, pp. 133-142 ; Pleket et al., Su
 
 ### 【版】Desteph
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Subscriptio_Destephen.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Subscriptio_Destephen.gr.html</small>
 
 
 > ( S. Destephen, Epigraphica Anatolica, 40, 2007, pp. 160–162 ).
@@ -1456,7 +1456,7 @@ AE 1984, n. 873 ; Oliver, Greek Constitutions of Early Roman Emperors from Inscr
 
 ### 【版】Abbott
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Officialium_Abbott.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Officialium_Abbott.htm</small>
 
 
 > ( Abbott & Johnson, Municipal Administration in the Roman Empire, Princeton, 1926, p. 490, n. 152 ).
@@ -1484,7 +1484,7 @@ Farges, Comptes-rendus de l'Académie d'Hippone, 1883, p. 11 ; EE, V (1884), n. 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Appellationes_Riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Appellationes_Riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 452-454, n. 91 ).
@@ -1537,7 +1537,7 @@ Gradenwitz & Mommsen, Aegyptische Urkunden aus den Königlichen Museen zu Berlin
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Officialium_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Officialium_CIL.htm</small>
 
 
 > CIL VIII, Suppl., n. 17639 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1569,7 +1569,7 @@ Farges, Comptes-rendus de l'Académie d'Hippone, 1883, p. 11 ; EE, V (1884), n. 
 
 ### 【版】G
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Scaptopara_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Scaptopara_Girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 491-493, n. 22 ).
@@ -1613,7 +1613,7 @@ Kontoleon, Ἀνἐκδοτοι Μικρασιαναὶ
 
 ### 【版】Mihailov
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Scaptopara_Mihailov.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Scaptopara_Mihailov.gr.html</small>
 
 
 > ( G. Mihailov, Inscriptiones Graecae in Bulgaria repertae, IV, Sofia, 1966, pp. 198-229, n. 2236 ).
@@ -1637,7 +1637,7 @@ Kontoleon, Ἀνἐκδοτοι Μικρασιαναὶ
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Scaptopara_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Scaptopara_CIL.htm</small>
 
 
 > CIL III, n. 12336 ( Epigraphik Datenbank Clauss/Slaby ).

@@ -4,7 +4,7 @@
 |---|---|
 | 目録番号 | 177（Adhyardhasatika Prajnaparamita, Sanskrit Buddhist Canon Input Project） |
 | GRETIL ファイル | sa_adhyardhazatikA-prajJApAramitA.xml |
-| URL | https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_adhyardhazatikA-prajJApAramitA.xml |
+| URL | ⚠️海外サイト：https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_adhyardhazatikA-prajJApAramitA.xml |
 | 底本 | P. L. Vaidya ed., *Mahāyāna-sūtra-saṃgrahaḥ*, Part 1 (Buddhist Sanskrit Texts 17), Darbhanga 1961, pp. 90–92 |
 | 取得元 | GRETIL の GitHub 公開ミラー（2026年2月時点） |
 | 訳 | Claude による日本語試訳（2026-12-14） |

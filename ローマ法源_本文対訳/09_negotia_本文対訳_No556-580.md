@@ -156,7 +156,7 @@ Hohmann, Zur Chronologie der Papyrusurkunden (Römische Kaiserzeit), Berlin, 191
 
 ### 【版】Worp
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Cair_Isid_worp.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Cair_Isid_worp.gr.html</small>
 
 
 > P. Cair. Isid. 32 ( Worp, ZPE, 172, 2010, p. 173 ).
@@ -183,7 +183,7 @@ Boak & Youtie, The Archive of Aurelius Isidorus in the Egyptian Museum, Cairo-An
 
 ### 【版】DDBDP
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Cair_Isid_DDBDP.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Cair_Isid_DDBDP.gr.html</small>
 
 
 > P. Cair. Isid. 32 ( Duke Data Bank of Documentary Papyri ).
@@ -593,7 +593,7 @@ CIL XIV (1887), n. 255 ; Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-19
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Poena_testamentaria_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Poena_testamentaria_CIL.htm</small>
 
 
 > CIL IX, n. 984 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -615,7 +615,7 @@ Gruter, Inscriptionum Romanarum Corpus absolutissimum, Heidelberg, 1602, p. 810 
 
 ### 【版】Saumagne
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Poena_testamentaria_Saumagne.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Poena_testamentaria_Saumagne.htm</small>
 
 
 > ( C. Saumagne et al., Tablettes Albertini..., Paris, 1952, p. 179 ).
@@ -646,7 +646,7 @@ Gruter, Inscriptionum Romanarum Corpus absolutissimum, Heidelberg, 1602, p. 810 
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Praenestinis_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Praenestinis_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 117-119, n. 43 ) .
@@ -673,7 +673,7 @@ Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-1916, n. 8376 ; Gatti, NSc,
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium1_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium1_CIL.htm</small>
 
 
 > CIL VI, n. 1585 a ( Epigraphik Datenbank Clauss/Slaby ).
@@ -708,7 +708,7 @@ Marini, Gli atti e monumenti de' fratelli Arvali, Roma, 1795, pp. 257 and 423 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Gymnasii_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Gymnasii_CIL.html</small>
 
 
 > CIL XIII, n. 5042 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -730,7 +730,7 @@ Muratori, Novus thesaurus veterum inscriptionum..., II, Milano, 1740, p. 1102 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Irenes_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Irenes_CIL.htm</small>
 
 
 > CIL VI, n. 10247 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -752,7 +752,7 @@ Gruter, Inscriptionum Romanarum Corpus absolutissimum, Heidelberg, 1602, p. 1081
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Testamentum_Iuliani_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Testamentum_Iuliani_CIL.htm</small>
 
 
 > CIL XIV, n. 2934 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -775,7 +775,7 @@ Foggini, Fastorum anni Romani a Verrio Flacco ordinatorum reliquiae, Roma, 1779,
 
 ### 【版】EE
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Praenestinis_EE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Praenestinis_EE.htm</small>
 
 
 > Ephemeris Epigraphica IX, n. 776 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -943,7 +943,7 @@ Grenfell & Hunt, The Oxyrhynchus Papyri, XIV, London, 1920, n. 1708 ; Segrè, Ci
 
 ### 【版】Abbott
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_operis_publici_Abbot.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_operis_publici_Abbot.htm</small>
 
 
 > ( Abbott & Johnson, Municipal Administration in the Roman Empire, Princeton, 1926, p. 491, n. 153 ).
@@ -980,7 +980,7 @@ CIL VIII (1881), n. 210 = 11299 ; Hübner, Exempla scripturae epigraphicae Latin
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_operis_publici_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_operis_publici_CIL.htm</small>
 
 
 > CIL VIII, n. 210 ( Epigraphik Datenbank Clauss/Slaby ).

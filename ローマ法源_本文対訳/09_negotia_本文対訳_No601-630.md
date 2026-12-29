@@ -49,7 +49,7 @@ Coles, The Oxyrhynchus papyri, LX, London 1994, n. 4092 ; Rowlandson, Landowners
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Emptio_pueri_Arangio.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Emptio_pueri_Arangio.gr.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 433-436, n. 135 ).
@@ -83,7 +83,7 @@ Wilcken, Hermes, 19, 1884, pp. 417 ss. ; Wilcken, Tafeln zur älteren griechisch
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Emptio_pueri_Bruns.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Emptio_pueri_Bruns.gr.html</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, pp. 366-368, n. 162 ).
@@ -300,7 +300,7 @@ Mommsen, EE, III (1877), pp. 77-84 = GS, VIII, pp. 312-320 ; CIL VIII (1881), n.
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Denuntiatio3_Arangio.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Denuntiatio3_Arangio.gr.html</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 544-548, n. 175 ).
@@ -360,7 +360,7 @@ Mitteis, Griechische Urkunden der Papyrussammlung zu Leipzig, I, Leipzig, 1906, 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_CIL.htm</small>
 
 
 > CIL III, p. 924 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -382,7 +382,7 @@ Huschke, ZGR, 12, 1845, pp. 173-219 ; CIL III (1873), p. 924 ; Marquardt, Manuel
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Silvani_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Silvani_CIL.html</small>
 
 
 > CIL X, n. 444 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -404,7 +404,7 @@ Henzen & Orelli, Inscriptionum Latinarum amplissima collectio, III, Zürich, 185
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Arae_urbanae_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Arae_urbanae_CIL.htm</small>
 
 
 > CIL VI, n. 826 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -426,7 +426,7 @@ Gruter, Inscriptionum Romanarum Corpus absolutissimum, Heidelberg, 1602, p. 61 ;
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Denuntiatio3_Bruns.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Denuntiatio3_Bruns.gr.html</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, pp. 413-418, n. 191 ).
@@ -675,7 +675,7 @@ Rea, The Oxyrhynchus papyri, LXIII, London 1996, n. 4383.
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Testamentum_Iuliani_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Testamentum_Iuliani_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 165-166, n. 54 ).
@@ -709,7 +709,7 @@ Foggini, Fastorum anni Romani a Verrio Flacco ordinatorum reliquiae, Roma, 1779,
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium1_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium1_CIL.htm</small>
 
 
 > CIL VI, n. 1585 a ( Epigraphik Datenbank Clauss/Slaby ).
@@ -744,7 +744,7 @@ Marini, Gli atti e monumenti de' fratelli Arvali, Roma, 1795, pp. 257 and 423 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Gymnasii_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Gymnasii_CIL.html</small>
 
 
 > CIL XIII, n. 5042 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -766,7 +766,7 @@ Muratori, Novus thesaurus veterum inscriptionum..., II, Milano, 1740, p. 1102 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Irenes_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Irenes_CIL.htm</small>
 
 
 > CIL VI, n. 10247 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -788,7 +788,7 @@ Gruter, Inscriptionum Romanarum Corpus absolutissimum, Heidelberg, 1602, p. 1081
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Testamentum_Iuliani_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Testamentum_Iuliani_CIL.htm</small>
 
 
 > CIL XIV, n. 2934 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -955,7 +955,7 @@ Grenfell & Hunt, The Oxyrhynchus Papyri, VIII, London, 1911, n. 1126 ; Kübler, 
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Dalmatio_Bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Dalmatio_Bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 327, n. 128 ).
@@ -992,7 +992,7 @@ AE 1902, n. 245 ; Mitteis, ZSS, 23, 1902, pp. 443 ss. ; Mommsen, Sitzungs-Berich
 
 ### 【版】Dessau
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Dalmatio_Dessau.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Dalmatio_Dessau.htm</small>
 
 
 > H. Dessau, Inscriptiones Latinae Selectae, n. 8987 ( Epigraphik Datenbank Clauss/Slaby ).

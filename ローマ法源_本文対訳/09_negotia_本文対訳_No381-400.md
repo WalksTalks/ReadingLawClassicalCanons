@@ -218,7 +218,7 @@ Browne et al., The Oxyrhynchus Papyri, XLI, London, 1972, n. 2974 ; Wolff, Das R
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Mutua_pecunia_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Mutua_pecunia_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 393-394, n. 122 ).
@@ -267,7 +267,7 @@ Detlefsen, SB. Wiener Akad., 23, 1857, pp. 625 ss. ; CIL III (1873), pp. 934 ss.
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_CIL.htm</small>
 
 
 > CIL III, p. 924 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -289,7 +289,7 @@ Huschke, ZGR, 12, 1845, pp. 173-219 ; CIL III (1873), p. 924 ; Marquardt, Manuel
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Mutuum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Mutuum_CIL.htm</small>
 
 
 > CIL III, p. 949, n. XII ( Epigraphik Datenbank Clauss/Slaby ).
@@ -312,7 +312,7 @@ Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 353, n. 155 ; Schiapa
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Mutua_pecunia_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Mutua_pecunia_CIL.htm</small>
 
 
 > CIL III, pp. 934 ss., n. v ( Epigraphik Datenbank Clauss/Slaby ).
@@ -345,7 +345,7 @@ Detlefsen, SB. Wiener Akad., 23, 1857, pp. 625 ss. ; CIL III (1873), pp. 934 ss.
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Stipulatio_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Stipulatio_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 394-395, n. 123 ).
@@ -382,7 +382,7 @@ CIL III (1873), pp. 930 ss., n. III ; Bruns, Fontes iuris Romani antiqui, I, Tü
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_CIL.htm</small>
 
 
 > CIL III, p. 924 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -404,7 +404,7 @@ Huschke, ZGR, 12, 1845, pp. 173-219 ; CIL III (1873), p. 924 ; Marquardt, Manuel
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Mutuum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Mutuum_CIL.htm</small>
 
 
 > CIL III, p. 949, n. XII ( Epigraphik Datenbank Clauss/Slaby ).
@@ -427,7 +427,7 @@ Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 353, n. 155 ; Schiapa
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Mutua_pecunia_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Mutua_pecunia_CIL.htm</small>
 
 
 > CIL III, pp. 934 ss., n. v ( Epigraphik Datenbank Clauss/Slaby ).
@@ -451,7 +451,7 @@ Detlefsen, SB. Wiener Akad., 23, 1857, pp. 625 ss. ; CIL III (1873), pp. 934 ss.
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Stipulatio_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Stipulatio_CIL.htm</small>
 
 
 > CIL III, pp. 930 ss., n. III ( Epigraphik Datenbank Clauss/Slaby ).
@@ -525,7 +525,7 @@ Grenfell & Hunt, The Oxyrhynchus Papyri, III, London, 1903, n. 502 ; Otto, Pries
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Locationes_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Locationes_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 466-467, n. 150a ).
@@ -559,7 +559,7 @@ Finály, Az Erdelyi Muzeum-Egylet Evkonyei, 1, 1861, pp. 84 ss. ; CIL III (1873)
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_CIL.htm</small>
 
 
 > CIL III, p. 924 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -581,7 +581,7 @@ Huschke, ZGR, 12, 1845, pp. 173-219 ; CIL III (1873), p. 924 ; Marquardt, Manuel
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Mutuum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Mutuum_CIL.htm</small>
 
 
 > CIL III, p. 949, n. XII ( Epigraphik Datenbank Clauss/Slaby ).
@@ -604,7 +604,7 @@ Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 353, n. 155 ; Schiapa
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Mutua_pecunia_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Mutua_pecunia_CIL.htm</small>
 
 
 > CIL III, pp. 934 ss., n. v ( Epigraphik Datenbank Clauss/Slaby ).
@@ -628,7 +628,7 @@ Detlefsen, SB. Wiener Akad., 23, 1857, pp. 625 ss. ; CIL III (1873), pp. 934 ss.
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Stipulatio_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Stipulatio_CIL.htm</small>
 
 
 > CIL III, pp. 930 ss., n. III ( Epigraphik Datenbank Clauss/Slaby ).
@@ -653,7 +653,7 @@ CIL III (1873), pp. 930 ss., n. III ; Bruns, Fontes iuris Romani antiqui, I, Tü
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Locationes_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Locationes_CIL.htm</small>
 
 
 > CIL III, p. 948, n. X ( Epigraphik Datenbank Clauss/Slaby ).
@@ -720,7 +720,7 @@ Grenfell & Hunt, The Oxyrhynchus Papyri, XIV, London, 1920, n. 1686 ; Festschrif
 
 ### 【版】A
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Servi_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Servi_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 425-427, n. 132 ) .
@@ -751,7 +751,7 @@ Thompson, Archaeologia, 54, 1895, pp. 433 ss. ; AE 1896, n. 21 ; Scialoja, BIDR,
 
 ### 【版】AE
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Servi_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Servi_AE.htm</small>
 
 
 > AE 1896, n. 21 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -773,7 +773,7 @@ Thompson, Archaeologia, 54, 1895, pp. 433 ss. ; AE 1896, n. 21 ; Scialoja, BIDR,
 
 ### 【版】DDBDP
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Servi_DDBDP.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Servi_DDBDP.htm</small>
 
 
 > ChLA III, 200 = P. Lond. II, 229 = CPL 120 = Jur. Pap. 37 ( DDBDP ).
@@ -839,7 +839,7 @@ Viereck & Zucker, Aegyptische Urkunden aus den Königlichen Museen zu Berlin, Gr
 
 ### 【版】Ar
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Documentum_locationem_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Documentum_locationem_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 475-476, n. 154 ).
@@ -866,7 +866,7 @@ Grenfell & Hunt, New Classical Fragments and Other Greek and Latin Papyri, Oxfor
 
 ### 【版】DDBDP
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Documentum_locationem_DDBDP.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Documentum_locationem_DDBDP.htm</small>
 
 
 > CEL I, 156 = ChLA III, 204 = P. Grenf. II, 108 = M. Chr. 339 = CPL 191 ( DDBDP ).
@@ -897,7 +897,7 @@ Grenfell & Hunt, New Classical Fragments and Other Greek and Latin Papyri, Oxfor
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 114-115, n. 41 ).
@@ -924,7 +924,7 @@ Huschke, ZGR, 12, 1845, pp. 173-219 ; CIL III (1873), p. 924 ; Marquardt, Manuel
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_CIL.htm</small>
 
 
 > CIL III, p. 924 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -983,7 +983,7 @@ Bataille et al., Les Papyrus Fouad I, Cairo, 1939, n. 36 ; Wolff, Beiträge zur 
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Mutuum_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Mutuum_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, p. 391, n. 120 ).
@@ -1006,7 +1006,7 @@ Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 353, n. 155 ; Schiapa
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Mutuum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Mutuum_CIL.htm</small>
 
 
 > CIL III, p. 949, n. XII ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1038,7 +1038,7 @@ Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 353, n. 155 ; Schiapa
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Dacica_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Dacica_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 481-482, n. 157 ).
@@ -1062,7 +1062,7 @@ CIL III (1873), p. 950, n. XIII ; Karlowa, Römische Rechtsgeschichte, I, Leipzi
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Dacica_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Dacica_CIL.htm</small>
 
 
 > CIL III, p. 950, n. XIII ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1094,7 +1094,7 @@ CIL III (1873), p. 950, n. XIII ; Karlowa, Römische Rechtsgeschichte, I, Leipzi
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Siccensis_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Siccensis_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 167-168, n. 55b ).
@@ -1132,7 +1132,7 @@ Les cahiers de Tunisie, 27, 1979, p. 123 ; Desanges, Pline l'Ancien, Paris, 1980
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Fideicommissaria_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Fideicommissaria_CIL.htm</small>
 
 
 > CIL VI, n. 29791 = ILS 6034 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1154,7 +1154,7 @@ Friedemann & Seebode, Miscellanea maximam partem critica, I, 4, Hildesheim, 1822
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tarracinensis_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tarracinensis_CIL.htm</small>
 
 
 > CIL X, n. 6328 = ILS 6278 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1176,7 +1176,7 @@ Borghesi, Bullettino dell'Instituto di corrispondenza archeologica, 1839, pp. 15
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Ager_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Ager_CIL.htm</small>
 
 
 > CIL VI, n. 874 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1226,7 +1226,7 @@ AE 1911, n. 64 / 1912, n. 33 / 1919, n. 59 a / 1920, n. 107 / 2004, n. 357 ; Ash
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Siccensis_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Siccensis_CIL.htm</small>
 
 
 > CIL VIII, n. 1641 = ILS 6818 ( Epigraphik Datenbank Clauss/Slaby ).

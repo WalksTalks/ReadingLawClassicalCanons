@@ -10,7 +10,7 @@
 
 ## Bounty Logbook May 1, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890501.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890501.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 1, 1789 — 見出し（ブロック 3397）
 
@@ -54,7 +54,7 @@
 
 ## Bounty Logbook May 2, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890502.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890502.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 2, 1789 — 見出し（ブロック 3401）
 
@@ -148,7 +148,7 @@
 
 ## Bounty Logbook May 3, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890503.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890503.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 3, 1789 — 見出し（ブロック 3410）
 
@@ -302,7 +302,7 @@
 
 ## Bounty Logbook May 4, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890504.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890504.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 4, 1789 — 見出し（ブロック 3425）
 
@@ -346,7 +346,7 @@
 
 ## Bounty Logbook May 5, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890505.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890505.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 5, 1789 — 見出し（ブロック 3429）
 
@@ -450,7 +450,7 @@
 
 ## Bounty Logbook May 6, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890506.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890506.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 6, 1789 — 見出し（ブロック 3439）
 
@@ -556,7 +556,7 @@ N50°W | 84 | 17°..17′ S | 17°..10′ S | 179°..43′ E
 
 ## Bounty Logbook May 7, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890507.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890507.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 7, 1789 — 見出し（ブロック 3446）
 
@@ -663,7 +663,7 @@ N56°W | 79 |  | 16°..33′ So | 178°..34′ E | 16°..29′ So
 
 ## Bounty Logbook May 8, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890508.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890508.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 8, 1789 — 見出し（ブロック 3453）
 
@@ -779,7 +779,7 @@ N62°W | 62 | 16°..04′S | 15°..51′ | 177°..38′E
 
 ## Bounty Logbook May 9, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890509.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890509.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 9, 1789 — 見出し（ブロック 3461）
 
@@ -865,7 +865,7 @@ No75°W | 64 | 15°..47′ S | 15°..39′ S | 176°..35′ Et
 
 ## Bounty Logbook May 10, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890510.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890510.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 10, 1789 — 見出し（ブロック 3466）
 
@@ -951,7 +951,7 @@ N67°W. | 78 | 15°..17′ S | 15°..11′ S | 175°..20′ Et
 
 ## Bounty Logbook May 11, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890511.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890511.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 11, 1789 — 見出し（ブロック 3471）
 
@@ -1027,7 +1027,7 @@ N71°W | 102 | 14°..50′S | 14°..44′S | 173°..41′E
 
 ## Bounty Logbook May 12, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890512.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890512.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 12, 1789 — 見出し（ブロック 3475）
 
@@ -1113,7 +1113,7 @@ WBN | 89 | none | 14°..33′S | 172°..11′E
 
 ## Bounty Logbook May 13, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890513.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890513.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 13, 1789 — 見出し（ブロック 3480）
 
@@ -1209,7 +1209,7 @@ W1N | 79 | 14°..17′S | 14°..17′S | 170°..52′E
 
 ## Bounty Logbook May 14, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890514.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890514.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 14, 1789 — 見出し（ブロック 3486）
 
@@ -1295,7 +1295,7 @@ N63°W | 89 | 13°..29′S | 13°..48′S | 169°..31′Et
 
 ## Bounty Logbook May 15, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890515.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890515.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 15, 1789 — 見出し（ブロック 3491）
 
@@ -1401,7 +1401,7 @@ S80°W | 113 | 13°..55′S | 13°..48′S | 167°..35′E
 
 ## Bounty Logbook May 16, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890516.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890516.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 16, 1789 — 見出し（ブロック 3498）
 
@@ -1487,7 +1487,7 @@ N82°W. | 101 | 13°..33′So | 13°..53′S | 167°..35′E
 
 ## Bounty Logbook May 17, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890517.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890517.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 17, 1789 — 見出し（ブロック 3503）
 
@@ -1563,7 +1563,7 @@ WSW | 100 | None | 14°..11′ So. | 164°..17′. Et.
 
 ## Bounty Logbook May 18, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890518.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890518.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 18, 1789 — 見出し（ブロック 3507）
 
@@ -1669,7 +1669,7 @@ WSW | 106 | None | 14°..52′S | 162°..35′ Et
 
 ## Bounty Logbook May 19, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890519.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890519.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 19, 1789 — 見出し（ブロック 3514）
 
@@ -1745,7 +1745,7 @@ No81°W | 95 | None | 14°..37′S | 160°..50′ Et
 
 ## Bounty Logbook May 20, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890520.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890520.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 20, 1789 — 見出し（ブロック 3518）
 
@@ -1821,7 +1821,7 @@ N88°W | 81 | 14°..49′S | 14°..40′ S | 159°..34′ Et
 
 ## Bounty Logbook May 21, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890521.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890521.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 21, 1789 — 見出し（ブロック 3522）
 
@@ -1897,7 +1897,7 @@ N78°W | 99 | 14°..29′S | 14°..23′S | 157°..55′E
 
 ## Bounty Logbook May 22, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890522.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890522.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 22, 1789 — 見出し（ブロック 3526）
 
@@ -1973,7 +1973,7 @@ N85°W | 130 | 14°..17′S | 14°..12′S | 155°..42′ Et
 
 ## Bounty Logbook May 23, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890523.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890523.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 23, 1789 — 見出し（ブロック 3530）
 
@@ -2049,7 +2049,7 @@ N74°W | 116 | 13°..44′S | 13°..38′S | 153°..48′E
 
 ## Bounty Logbook May 24, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890524.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890524.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 24, 1789 — 見出し（ブロック 3534）
 
@@ -2125,7 +2125,7 @@ N84°W | 114 | 13°..33′S | 13°..33′S | 151°..52′ Et
 
 ## Bounty Logbook May 25, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890525.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890525.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 25, 1789 — 見出し（ブロック 3538）
 
@@ -2221,7 +2221,7 @@ W1°N | 108 | 13°..32′S | 13°..32′S | 150°..01′ Et
 
 ## Bounty Logbook May 26, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890526.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890526.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 26, 1789 — 見出し（ブロック 3544）
 
@@ -2307,7 +2307,7 @@ S85W | 112 | 13°..41′S | 13°..37′S | 148°..07′ Et.
 
 ## Bounty Logbook May 27, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890527.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890527.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 27, 1789 — 見出し（ブロック 3549）
 
@@ -2413,7 +2413,7 @@ N82°W | 209 | 13°..26′S | 13°..27′S | 146°..16′E
 
 ## Bounty Logbook May 28, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890528.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890528.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 28, 1789 — 見出し（ブロック 3556）
 
@@ -2579,7 +2579,7 @@ N64°W | 80 | 12°..46′S | 12°..52′S | 145°..02′E | the channel having e
 
 ## Bounty Logbook May 29, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890529.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890529.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 29, 1789 — 見出し（ブロック 3569）
 
@@ -2825,7 +2825,7 @@ N66°W | 18 | 12°..39′S | 12°..39′S | 144°..44′E
 
 ## Bounty Logbook May 30, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890530.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890530.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 30, 1789 — 見出し（ブロック 3590）
 
@@ -2899,7 +2899,7 @@ N66°W | 18 | 12°..39′S | 12°..39′S | 144°..44′E
 
 ## Bounty Logbook May 31, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890531.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890531.html>（⚠️海外サイト）
 
 ### Bounty Logbook May 31, 1789 — 見出し（ブロック 3597）
 

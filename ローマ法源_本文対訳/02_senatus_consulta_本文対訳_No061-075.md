@@ -22,7 +22,7 @@
 
 ### 【版】Lebek
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Larinum_Lebek.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Larinum_Lebek.htm</small>
 
 
 > ( W. D. Lebek, Zeitschrift für Papyrologie und Epigraphik, 85, 1991, pp. 54-55 ).
@@ -45,7 +45,7 @@ Malavolta, Studi pubblicati dall'Istituto Italiano per la Storia antica, 27, 197
 
 ### 【版】Buonocore
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Larinum_Buonocore.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Larinum_Buonocore.htm</small>
 
 
 > M. Buonocore, Epigrafia..., Roma, 1992, n. 2 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -68,7 +68,7 @@ Malavolta, Studi pubblicati dall'Istituto Italiano per la Storia antica, 27, 197
 
 ### 【版】Ricci
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Larinum_Ricci.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Larinum_Ricci.html</small>
 
 
 > ( C. Ricci, Gladiatori e attori nella Roma Giulio-Claudia, Milano, 2006, pp. 48-49 ).
@@ -100,7 +100,7 @@ Malavolta, Studi pubblicati dall'Istituto Italiano per la Storia antica, 27, 197
 
 ### 【版】Eck
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/piso.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/piso.html</small>
 
 
 > ( Eck, Caballos & Fernández, Das Senatus consultum de Cn. Pisone patre, München, 1996, pp. 38-51 ).
@@ -143,7 +143,7 @@ Eck, EA, 15, 1990, pp. 139-146 ; AE 1993, n. 21a ; Eck, Cahiers du Centre G. Glo
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/piso_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/piso_CIL.html</small>
 
 
 > CIL II2, 5, n. 900 ( Epigraphische Datenbank Heidelberg ).
@@ -220,7 +220,7 @@ Herrmann, MDAIA, 75, 1960, pp. 90-93, n. 5 ; Sherk, Roman Documents from the Gre
 
 ### 【版】Crawford
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/drusi_crawford.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/drusi_crawford.htm</small>
 
 
 > ( M. H. Crawford et al., Roman Statutes, I, London, 1996, pp. 544-545, n. 38 ).
@@ -271,7 +271,7 @@ Fea, Frammenti di fasti consolari e trionfali, Roma, 1820 ; CIL VI (1879), n. 91
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/drusi.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/drusi.htm</small>
 
 
 > CIL VI, n. 912 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -300,7 +300,7 @@ Fea, Frammenti di fasti consolari e trionfali, Roma, 1820 ; CIL VI (1879), n. 91
 
 ### 【版】Fisher
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/drusi_fisher.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/drusi_fisher.htm</small>
 
 
 > Tacitus, Annales, IV, 9 ( Fisher, Oxford, 1906 ).
@@ -353,7 +353,7 @@ Fea, Frammenti di fasti consolari e trionfali, Roma, 1820 ; CIL VI (1879), n. 91
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Claudia1_bruns.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Claudia1_bruns.gr.html</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, pp. 198-200, n. 53 ).
@@ -521,7 +521,7 @@ Scialoja, BIDR, 1896, pp. 177 ss. = Studi giur., 2, pp. 75 ss. ; Blass, Literari
 
 ### 【版】Ric
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Claudia1_Riccobono.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Claudia1_Riccobono.gr.html</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 285-287, n. 44 ).
@@ -569,7 +569,7 @@ Scialoja, BIDR, 1896, pp. 177 ss. = Studi giur., 2, pp. 75 ss. ; Blass, Literari
 
 ### 【版】Gir
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Claudia1.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Claudia1.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 312-315, n. 11 ).
@@ -607,7 +607,7 @@ Scialoja, BIDR, 1896, pp. 177 ss. = Studi giur., 2, pp. 75 ss. ; Blass, Literari
 
 ### 【版】DDBDP
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Claudia1_DDBDP.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Claudia1_DDBDP.htm</small>
 
 
 > BGU II, 611 = ChLA X, 418 ( Duke Data Bank of Documentary Papyri ).
@@ -700,7 +700,7 @@ Scialoja, BIDR, 1896, pp. 177 ss. = Studi giur., 2, pp. 75 ss. ; Blass, Literari
 
 ### 【版】Mommsen
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/volusianum.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/volusianum.htm</small>
 
 
 > Digesta, XVIII, 1 ( Mommsen & Krueger, Berlin, 1954 ).
@@ -715,7 +715,7 @@ Scialoja, BIDR, 1896, pp. 177 ss. = Studi giur., 2, pp. 75 ss. ; Blass, Literari
 
 ### 【版】Ricc
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Hosidianum.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Hosidianum.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 288-290, n. 45 ).
@@ -748,7 +748,7 @@ Capaccio, Neapolitanae historiae, Napoli, 1607, l. 2, c. 9 ; Reinesius, Ad viros
 
 ### 【版】Gir
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Hosidianum_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Hosidianum_Girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 320-322, n. 13 ).
@@ -781,7 +781,7 @@ Capaccio, Neapolitanae historiae, Napoli, 1607, l. 2, c. 9 ; Reinesius, Ad viros
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Hosidianum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Hosidianum_CIL.htm</small>
 
 
 > CIL X, n. 1401 = ILS 6043 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -813,7 +813,7 @@ Capaccio, Neapolitanae historiae, Napoli, 1607, l. 2, c. 9 ; Reinesius, Ad viros
 
 ### 【版】Mommsen
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Vellaeanum.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Vellaeanum.htm</small>
 
 
 > Digesta, XVI, 1 ( Mommsen & Krueger, Berlin, 1954 ).
@@ -843,7 +843,7 @@ Capaccio, Neapolitanae historiae, Napoli, 1607, l. 2, c. 9 ; Reinesius, Ad viros
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Vellaeanum_bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Vellaeanum_bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 194, n. 50 ).
@@ -877,7 +877,7 @@ Capaccio, Neapolitanae historiae, Napoli, 1607, l. 2, c. 9 ; Reinesius, Ad viros
 
 ### 【版】Mommsen
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Ostorianum.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Ostorianum.htm</small>
 
 
 > Digesta, XXXVIII, 4 ( Mommsen & Krueger, Berlin, 1954 ).
@@ -897,7 +897,7 @@ Capaccio, Neapolitanae historiae, Napoli, 1607, l. 2, c. 9 ; Reinesius, Ad viros
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Ostorianum_bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Ostorianum_bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, pp. 194-195, n. 51 ).
@@ -931,7 +931,7 @@ Capaccio, Neapolitanae historiae, Napoli, 1607, l. 2, c. 9 ; Reinesius, Ad viros
 
 ### 【版】Ricc
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Claudia.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Claudia.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 281-285, n. 43 ).
@@ -971,7 +971,7 @@ Paradin de Cuyseaulx, Mémoires de l'histoire de Lyon, Lyon, 1571, pp. 23-25 ; B
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Claudia_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Claudia_Girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 316-319, n. 12 ).
@@ -1021,7 +1021,7 @@ Paradin de Cuyseaulx, Mémoires de l'histoire de Lyon, Lyon, 1571, pp. 23-25 ; B
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Claudia_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Claudia_CIL.htm</small>
 
 
 > CIL XIII, n. 1668 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1046,7 +1046,7 @@ Paradin de Cuyseaulx, Mémoires de l'histoire de Lyon, Lyon, 1571, pp. 23-25 ; B
 
 ### 【版】Fisher
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Claudia_Fisher.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Claudia_Fisher.htm</small>
 
 
 > Tacitus, Annales, XI ( Fisher, Oxford, 1906 ).
@@ -1274,7 +1274,7 @@ Ciapessoni, St. Bonfante, III, Milano, 1930, pp. 651-727 ; Giffard, Précis de d
 
 ### 【版】Mommsen
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Trebellianum.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Trebellianum.htm</small>
 
 
 > Digesta, V, 6 ( Mommsen & Krueger, Berlin, 1954 ).
@@ -1361,7 +1361,7 @@ Beseler, Beiträge zur Kritik der römischen Rechtsquellen, 4, Tübingen, 1920, 
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Trebellianum_bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Trebellianum_bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 202, n. 55 ).

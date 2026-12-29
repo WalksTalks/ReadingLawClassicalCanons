@@ -10,7 +10,7 @@
 
 ## 第2部　バーニー版（1794年）扉・広告・裁判冒頭・ブライのクーパン書簡
 
-〔出典：https://whalesite.org/pitcairn/fatefulvoyage/minutes/minutesAIntro.html〕
+〔出典：<https://whalesite.org/pitcairn/fatefulvoyage/minutes/minutesAIntro.html>（⚠️海外サイト）〕
 
 ### 第2部 ¶1
 
@@ -749,7 +749,7 @@
 
 ## 第2部　バーニー版　結論（Conclusion）
 
-〔出典：https://whalesite.org/pitcairn/fatefulvoyage/minutes/minutesLConclusion.html〕
+〔出典：<https://whalesite.org/pitcairn/fatefulvoyage/minutes/minutesLConclusion.html>（⚠️海外サイト）〕
 
 ### 第2部 ¶69
 
@@ -773,7 +773,7 @@
 
 ## 第2部　エドワード・クリスチャンの付録（Appendix）
 
-〔出典：https://whalesite.org/pitcairn/fatefulvoyage/minutes/minutesMAppendix.html〕
+〔出典：<https://whalesite.org/pitcairn/fatefulvoyage/minutes/minutesMAppendix.html>（⚠️海外サイト）〕
 
 ### 第2部 ¶71
 

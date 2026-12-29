@@ -361,7 +361,7 @@ Cockle, The Oxyrhynchus Papyri, L, London, 1983, n. 3591 ; Cowey, ZPE, 75, 1988,
 
 ### 【版】Ar
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Panis_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Panis_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 452-453, n. 142 ).
@@ -383,7 +383,7 @@ Norsa, Raccolta di Scritti in onore di Giacomo Lumbroso, Milano, 1925, pp. 319-3
 
 ### 【版】DDDBP
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Panis_DDBDP.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Panis_DDBDP.htm</small>
 
 
 > ChLA XLI, 1198 = SB III, 7181 = CPL 137 = CEL I, 205 ( DDBDP ).
@@ -415,7 +415,7 @@ Norsa, Raccolta di Scritti in onore di Giacomo Lumbroso, Milano, 1925, pp. 319-3
 
 ### 【版】A
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Manumissio_Arangio.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Manumissio_Arangio.gr.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 23-25, n. 11 ).
@@ -452,7 +452,7 @@ AE 1904, n. 217 ; de Ricci, PSBA, 26, 1904, pp. 145 ss. ; Wilcken, APF, 3, 1906,
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Fideicommissaria_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Fideicommissaria_CIL.htm</small>
 
 
 > CIL VI, n. 29791 = ILS 6034 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -474,7 +474,7 @@ Friedemann & Seebode, Miscellanea maximam partem critica, I, 4, Hildesheim, 1822
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tarracinensis_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tarracinensis_CIL.htm</small>
 
 
 > CIL X, n. 6328 = ILS 6278 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -496,7 +496,7 @@ Borghesi, Bullettino dell'Instituto di corrispondenza archeologica, 1839, pp. 15
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Ager_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Ager_CIL.htm</small>
 
 
 > CIL VI, n. 874 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -546,7 +546,7 @@ AE 1911, n. 64 / 1912, n. 33 / 1919, n. 59 a / 1920, n. 107 / 2004, n. 357 ; Ash
 
 ### 【版】AE
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Manumissio_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Manumissio_AE.htm</small>
 
 
 > AE 1904, n. 217 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -568,7 +568,7 @@ AE 1904, n. 217 ; de Ricci, PSBA, 26, 1904, pp. 145 ss. ; Wilcken, APF, 3, 1906,
 
 ### 【版】DDDBP
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Manumissio_DDBDP.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Manumissio_DDBDP.gr.html</small>
 
 
 > M. Chr. 362 = CPL 172 = Jur. Pap. 8 ( Duke Data Bank of Documentary Papyri ).
@@ -626,7 +626,7 @@ Viereck & Zucker, Aegyptische Urkunden aus den Königlichen Museen zu Berlin, Gr
 
 ### 【版】Abbott
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_patronatus1_Abbott.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_patronatus1_Abbott.htm</small>
 
 
 > ( Abbott & Johnson, Municipal Administration in the Roman Empire, Princeton, 1926, p. 464, n. 135 ).
@@ -648,7 +648,7 @@ Morcelli, Operum epigraphicorum volumina quinque, I, Padua, 1819, p. 290 ; Orell
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_patronatus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_patronatus_CIL.htm</small>
 
 
 > CIL V, n. 4919 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -670,7 +670,7 @@ CIL V, n. 4919 ; Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-1916, n. 6
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum3_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum3_AE.htm</small>
 
 
 > AE 1904, n. 59 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -692,7 +692,7 @@ CIL III, n. 14149, 21 ; Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-191
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_honorarius4_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_honorarius4_CIL.htm</small>
 
 
 > CIL II, n. 5941 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -715,7 +715,7 @@ Beltrán, RABM, 1949, pp. 541-542 ; Vives, Inscripciones latinas de la España r
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum4_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum4_AE.htm</small>
 
 
 > AE 1904, n. 21 = ILS 9374 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -737,7 +737,7 @@ Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-1916, n. 9374 ; AE 1904, n.
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_patronatus1_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_patronatus1_CIL.htm</small>
 
 
 > CIL VI, n. 1454 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1065,7 +1065,7 @@ Kenyon, Greek Papyri in the British Museum, III, London, 1907, n. 940 ; Eger, Zu
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Lis_fullonum_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Lis_fullonum_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 510-513, n. 165 ).
@@ -1122,7 +1122,7 @@ Fabretti, Inscriptionum antiquarum quae in aedibus paternis asservantur explicat
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Fideicommissaria_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Fideicommissaria_CIL.htm</small>
 
 
 > CIL VI, n. 29791 = ILS 6034 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1144,7 +1144,7 @@ Friedemann & Seebode, Miscellanea maximam partem critica, I, 4, Hildesheim, 1822
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tarracinensis_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tarracinensis_CIL.htm</small>
 
 
 > CIL X, n. 6328 = ILS 6278 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1166,7 +1166,7 @@ Borghesi, Bullettino dell'Instituto di corrispondenza archeologica, 1839, pp. 15
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Ager_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Ager_CIL.htm</small>
 
 
 > CIL VI, n. 874 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1216,7 +1216,7 @@ AE 1911, n. 64 / 1912, n. 33 / 1919, n. 59 a / 1920, n. 107 / 2004, n. 357 ; Ash
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Manumissio_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Manumissio_AE.htm</small>
 
 
 > AE 1904, n. 217 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1238,7 +1238,7 @@ AE 1904, n. 217 ; de Ricci, PSBA, 26, 1904, pp. 145 ss. ; Wilcken, APF, 3, 1906,
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_Geminii_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_Geminii_CIL.htm</small>
 
 
 > CIL VI, n. 33840 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1261,7 +1261,7 @@ Bernabei, NSc, 1887, p. 115 ; Bernabei, Röm. Mitth., 2, 1887, pp. 203-213 ; Mom
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Lis_fullonum_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Lis_fullonum_CIL.html</small>
 
 
 > CIL VI, n. 266 a ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1355,7 +1355,7 @@ Welles, Archives d'Histoire du Droit Oriental, 1, 1937, pp. 261 ss. ; Wilcken, A
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_Geminii_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_Geminii_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 458-460, n. 147 ).
@@ -1378,7 +1378,7 @@ Bernabei, NSc, 1887, p. 115 ; Bernabei, Röm. Mitth., 2, 1887, pp. 203-213 ; Mom
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Fideicommissaria_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Fideicommissaria_CIL.htm</small>
 
 
 > CIL VI, n. 29791 = ILS 6034 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1400,7 +1400,7 @@ Friedemann & Seebode, Miscellanea maximam partem critica, I, 4, Hildesheim, 1822
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tarracinensis_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tarracinensis_CIL.htm</small>
 
 
 > CIL X, n. 6328 = ILS 6278 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1422,7 +1422,7 @@ Borghesi, Bullettino dell'Instituto di corrispondenza archeologica, 1839, pp. 15
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Ager_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Ager_CIL.htm</small>
 
 
 > CIL VI, n. 874 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1472,7 +1472,7 @@ AE 1911, n. 64 / 1912, n. 33 / 1919, n. 59 a / 1920, n. 107 / 2004, n. 357 ; Ash
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Manumissio_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Manumissio_AE.htm</small>
 
 
 > AE 1904, n. 217 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1494,7 +1494,7 @@ AE 1904, n. 217 ; de Ricci, PSBA, 26, 1904, pp. 145 ss. ; Wilcken, APF, 3, 1906,
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_Geminii_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_Geminii_CIL.htm</small>
 
 
 > CIL VI, n. 33840 ( Epigraphik Datenbank Clauss/Slaby ).

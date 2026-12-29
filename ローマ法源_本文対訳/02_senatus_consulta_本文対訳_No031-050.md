@@ -291,7 +291,7 @@ Kalinka, Tituli Asiae Minoris, II, 3, Vienna, 1944, n. 899 ; Magie, Roman Rule i
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Asclepiad_Girard.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Asclepiad_Girard.gr.html</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 286-291, n. 5 ).
@@ -330,7 +330,7 @@ Raggi, ZPE, 135, 2001, pp. 73-116 ; Wulff Alonso, Roma e Italia de la Guerra Soc
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Asclepiad_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Asclepiad_CIL.htm</small>
 
 
 > CIL VI, n. 40890 = CIL I, n. 203 = CIL I2, n. 588 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -354,7 +354,7 @@ Raggi, ZPE, 135, 2001, pp. 73-116 ; Wulff Alonso, Roma e Italia de la Guerra Soc
 
 ### 【版】Moretti
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Asclepiad_Moretti.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Asclepiad_Moretti.gr.html</small>
 
 
 > ( L. Moretti, Inscriptiones graecae urbis Romae, I, Roma, 1968, n. 1 ).
@@ -603,7 +603,7 @@ Hiller von Gaertringen, Inscriptiones Graecae, XII, Suppl., Berlin, 1939, n. 11 
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/sen_girard.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/sen_girard.html</small>
 
 
 > Cicero, Fam., VIII, 8 ( Girard & Senn, Napoli, 1977, pp. 301-303, n. 8 ).
@@ -700,7 +700,7 @@ Mommsen, Römische Geschichte, III, 6th ed., Berlin, 1874-75, p. 365 ; Guiraud, 
 
 ### 【版】Wesenberg
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/sen.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/sen.html</small>
 
 
 > Cicero, Fam., VIII, 8 ( Wesenberg, Leipzig, 1885 ).
@@ -924,7 +924,7 @@ Fabricius, MDAIA, 9, 1884, p. 83 ; Cichorius, Rom und Mytilene, Leipzig, 1888, p
 
 ### 【版】Riccobono
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Aphrodisi_riccobono.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Aphrodisi_riccobono.gr.html</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 269-272, n. 38 ).
@@ -977,7 +977,7 @@ Chishull, Antiquitates Asiaticae Christianam Aeram antecedentes, London, 1728, p
 
 ### 【版】Reynolds
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Aphrodisi_reynolds.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Aphrodisi_reynolds.gr.html</small>
 
 
 > ( J. Reynolds, Aphrodisias and Rome, London, 1982, n. 8 ).

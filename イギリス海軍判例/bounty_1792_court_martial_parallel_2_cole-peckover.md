@@ -10,7 +10,7 @@
 
 ## 第1部　検察側証人：掌帆長ウィリアム・コール（9月12〜13日）
 
-〔出典：https://whalesite.org/pitcairn/fatefulvoyage/trial/trialBCole.html〕
+〔出典：<https://whalesite.org/pitcairn/fatefulvoyage/trial/trialBCole.html>（⚠️海外サイト）〕
 
 ### 第1部 ¶153
 
@@ -1694,7 +1694,7 @@
 
 ## 第1部　検察側証人：砲術長ウィリアム・ペコヴァー（9月13日）
 
-〔出典：https://whalesite.org/pitcairn/fatefulvoyage/trial/trialCPeckover.html〕
+〔出典：<https://whalesite.org/pitcairn/fatefulvoyage/trial/trialCPeckover.html>（⚠️海外サイト）〕
 
 ### 第1部 ¶321
 

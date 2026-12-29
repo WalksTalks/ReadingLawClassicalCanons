@@ -22,7 +22,7 @@
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Apochae_testationes_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Apochae_testationes_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 405-406, n. 128 a ).
@@ -123,7 +123,7 @@ De Petra, Le tavolette cerate di Pompei rinvenute a' 3 e 5 luglio 1875, Roma, 18
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Apochae_testationes_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Apochae_testationes_CIL.htm</small>
 
 
 > CIL IV, n. 3340, I ( Epigraphik Datenbank Clauss/Slaby ).
@@ -240,7 +240,7 @@ Hunt, The Oxyrhynchus Papyri, VIII, London, 1911, n. 1124 ; Moulton & Milligan, 
 
 ### 【版】Abbott
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_patronatus_Abbott.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_patronatus_Abbott.htm</small>
 
 
 > ( Abbott & Johnson, Municipal Administration in the Roman Empire, Princeton, 1926, p. 343, n. 44 ).
@@ -262,7 +262,7 @@ CIL V, n. 4919 ; Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-1916, n. 6
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_patronatus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_patronatus_CIL.htm</small>
 
 
 > CIL V, n. 4919 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -293,7 +293,7 @@ CIL V, n. 4919 ; Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-1916, n. 6
 
 ### 【版】Fin
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Bovis_Frisica_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Bovis_Frisica_CIL.htm</small>
 
 
 > H. Finke, BRGK, 17, 1927, n. 372 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -315,7 +315,7 @@ Vollgraff, Annales de la Société de Frise, 1917, pp. 71 ss. ; Vollgraff, Mnem,
 
 ### 【版】Ar
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Bovis_Frisica_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Bovis_Frisica_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 438-439, n. 137 ).
@@ -342,7 +342,7 @@ Vollgraff, Annales de la Société de Frise, 1917, pp. 71 ss. ; Vollgraff, Mnem,
 
 ### 【版】Worp
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Bovis_Frisica_worp.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Bovis_Frisica_worp.htm</small>
 
 
 > ( A. K. Bowman, R. S. O. Tomlin & K. A. Worp, JRS, 99, 2009, p. 161 ).
@@ -599,7 +599,7 @@ Parsons, The Oxyrhynchus Papyri, XXXIV, London, 1968, n. 2720 ; Boswinkel, Pestm
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Atinatis_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Atinatis_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 168-169, n. 55 c ).
@@ -621,7 +621,7 @@ Mommsen, Inscriptiones regni Neapolitani Latinae, Leipzig, 1852, n. 4546 ; CIL X
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_CIL.htm</small>
 
 
 > CIL III, p. 924 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -643,7 +643,7 @@ Huschke, ZGR, 12, 1845, pp. 173-219 ; CIL III (1873), p. 924 ; Marquardt, Manuel
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Silvani_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Silvani_CIL.html</small>
 
 
 > CIL X, n. 444 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -665,7 +665,7 @@ Henzen & Orelli, Inscriptionum Latinarum amplissima collectio, III, Zürich, 185
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Atinatis_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Atinatis_CIL.htm</small>
 
 
 > CIL X, n. 5056 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -727,7 +727,7 @@ Aegyptische Urkunden aus den Königlichen Museen zu Berlin, Griechische Urkunden
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Nomen_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Nomen_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 396-397, n. 124 ).
@@ -749,7 +749,7 @@ Zdekauer, Bull.Inst., 1882, pp. 252 ss. ; CIL XIV (1887), n. 3471 ; Peltier, De 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
 
 
 > CIL II, n. 5042 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -771,7 +771,7 @@ Hübner, Hermes, 3, 1868, pp. 283-289 ; CIL II (1869), n. 5042 = Suppl., 5406 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Minuciorum_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Minuciorum_CIL.html</small>
 
 
 > CIL V, n. 7749 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -793,7 +793,7 @@ Serra, Mem. Accad. imper. Genova, 2, 1809, pp. 89 ss. ; Rudorff, Q. et M. Minuci
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Nomen_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Nomen_CIL.html</small>
 
 
 > CIL XIV, n. 3471 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -967,7 +967,7 @@ Bilabel, Sammelbuch griechischer Urkunden aus Aegypten, V, Heidelberg, 1934, n. 
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Professio_censualis_Arangio.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Professio_censualis_Arangio.gr.html</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 18-19, n. 8 ).
@@ -994,7 +994,7 @@ Wilcken, Grundzüge und Chrestomathie der Papyruskunde, Leipzig-Berlin, 1912, Ch
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
 
 
 > CIL II, n. 5042 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1016,7 +1016,7 @@ Hübner, Hermes, 3, 1868, pp. 283-289 ; CIL II (1869), n. 5042 = Suppl., 5406 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Minuciorum_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Minuciorum_CIL.html</small>
 
 
 > CIL V, n. 7749 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1038,7 +1038,7 @@ Serra, Mem. Accad. imper. Genova, 2, 1809, pp. 89 ss. ; Rudorff, Q. et M. Minuci
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Nomen_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Nomen_CIL.html</small>
 
 
 > CIL XIV, n. 3471 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1060,7 +1060,7 @@ Zdekauer, Bull.Inst., 1882, pp. 252 ss. ; CIL XIV (1887), n. 3471 ; Peltier, De 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Apochae_chirographa_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Apochae_chirographa_CIL.htm</small>
 
 
 > CIL IV, n. 3340, XLV ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1146,7 +1146,7 @@ De Petra, Le tavolette cerate di Pompei rinvenute a' 3 e 5 luglio 1875, Roma, 18
 
 ### 【版】DDBDP
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Professio_censualis_PSI.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Professio_censualis_PSI.gr.html</small>
 
 
 > PSI XI, 1183 ( Duke Data Bank of Documentary Papyri ).

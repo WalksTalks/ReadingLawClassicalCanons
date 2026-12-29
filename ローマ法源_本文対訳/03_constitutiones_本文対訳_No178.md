@@ -42,6 +42,8 @@
 
 > C l a u s s - S l a b y Epigraphik-Datenbank Clauss-Slaby : http://www.manfredclauss.de/ D ü m m l e r - G u n d l a c h 1892 E. Dümmler & W. Gundlach, Epistolae Merowingici et Karolini aevi, tom. 1 (Berlin, Weidmann, 1892).
 
+（⚠️海外サイト：上の引用にあるURLは海外サイトのものです）
+
 （文献略号：原文のまま）
 
 

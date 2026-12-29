@@ -134,7 +134,7 @@ Parsons, The Oxyrhynchus Papyri, XXXI, London, 1966, n. 2582 ; Bieżuńska-Mało
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Apochae_chirographa_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Apochae_chirographa_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 411-413, n. 130 a ).
@@ -390,7 +390,7 @@ De Petra, Le tavolette cerate di Pompei rinvenute a' 3 e 5 luglio 1875, Roma, 18
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
 
 
 > CIL II, n. 5042 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -412,7 +412,7 @@ Hübner, Hermes, 3, 1868, pp. 283-289 ; CIL II (1869), n. 5042 = Suppl., 5406 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Minuciorum_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Minuciorum_CIL.html</small>
 
 
 > CIL V, n. 7749 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -434,7 +434,7 @@ Serra, Mem. Accad. imper. Genova, 2, 1809, pp. 89 ss. ; Rudorff, Q. et M. Minuci
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Nomen_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Nomen_CIL.html</small>
 
 
 > CIL XIV, n. 3471 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -456,7 +456,7 @@ Zdekauer, Bull.Inst., 1882, pp. 252 ss. ; CIL XIV (1887), n. 3471 ; Peltier, De 
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Apochae_chirographa_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Apochae_chirographa_CIL.htm</small>
 
 
 > CIL IV, n. 3340, XLV ( Epigraphik Datenbank Clauss/Slaby ).
@@ -551,7 +551,7 @@ De Petra, Le tavolette cerate di Pompei rinvenute a' 3 e 5 luglio 1875, Roma, 18
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Apochae_rei_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Apochae_rei_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 418-419, n. 131 a ).
@@ -744,7 +744,7 @@ De Petra, Le tavolette cerate di Pompei rinvenute a' 3 e 5 luglio 1875, Roma, 18
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Apochae_rei_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Apochae_rei_CIL.htm</small>
 
 
 > CIL IV, n. 3340, CXXXVIII ( Epigraphik Datenbank Clauss/Slaby ).
@@ -945,7 +945,7 @@ Wilcken, Aegyptische Urkunden aus den Königlichen Museen zu Berlin, Griechische
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Silvani_ArangioR.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Silvani_ArangioR.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 109-111, n. 37 ).
@@ -972,7 +972,7 @@ Paribeni, NSc, 1928, pp. 387 ss. ; AE 1929, n. 161 ; AE 1930, n. 131 ; de Robert
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
 
 
 > CIL II, n. 5042 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -994,7 +994,7 @@ Hübner, Hermes, 3, 1868, pp. 283-289 ; CIL II (1869), n. 5042 = Suppl., 5406 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Minuciorum_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Minuciorum_CIL.html</small>
 
 
 > CIL V, n. 7749 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1016,7 +1016,7 @@ Serra, Mem. Accad. imper. Genova, 2, 1809, pp. 89 ss. ; Rudorff, Q. et M. Minuci
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Nomen_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Nomen_CIL.html</small>
 
 
 > CIL XIV, n. 3471 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1038,7 +1038,7 @@ Zdekauer, Bull.Inst., 1882, pp. 252 ss. ; CIL XIV (1887), n. 3471 ; Peltier, De 
 
 ### 【版】AE
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Silvani_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Silvani_AE.htm</small>
 
 
 > AE 1929, n. 161 ( Epigraphik Datenbank Clauss/Slaby ).

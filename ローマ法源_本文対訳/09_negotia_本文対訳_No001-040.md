@@ -114,7 +114,7 @@ Rubensohn, Aegyptische Urkunden aus den Königlichen Museen in Berlin : Griechis
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Spoletina_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Spoletina_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, p. 223, n. 71 a ).
@@ -136,7 +136,7 @@ Bormann, Instituto archaeologico C semestria feliciter peracta gratulati sunt iu
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
 
 
 > CIL II, n. 5042 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -158,7 +158,7 @@ Hübner, Hermes, 3, 1868, pp. 283-289 ; CIL II (1869), n. 5042 = Suppl., 5406 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Minuciorum_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Minuciorum_CIL.html</small>
 
 
 > CIL V, n. 7749 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -180,7 +180,7 @@ Serra, Mem. Accad. imper. Genova, 2, 1809, pp. 89 ss. ; Rudorff, Q. et M. Minuci
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Spoletina_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Spoletina_CIL.htm</small>
 
 
 > CIL XI, n. 4766 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -211,7 +211,7 @@ Bormann, Instituto archaeologico C semestria feliciter peracta gratulati sunt iu
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Lucerina_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Lucerina_Girard.htm</small>
 
 
 > ( P. F. Girard, Textes de droit romain, 2nd ed., Paris, 1895, pp. 22-23, n. 1 ).
@@ -233,7 +233,7 @@ D'Amelj, Storia della città di Lucera, Lucera, 1861, App., n. 80 ; Mommsen, EE,
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Lucerina_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Lucerina_CIL.htm</small>
 
 
 > CIL IX, n. 782 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -513,7 +513,7 @@ Hunt, Smyly & Edgar, The Tebtunis Papyri III.2, London, 1938, n. 974 ; Vatin, Re
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Vota_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Vota_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 232-233, n. 77 ).
@@ -540,7 +540,7 @@ Gruter, Inscriptionum Romanarum Corpus absolutissimum, Heidelberg, 1602, p. 96 ;
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Fideicommissaria_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Fideicommissaria_CIL.htm</small>
 
 
 > CIL VI, n. 29791 = ILS 6034 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -562,7 +562,7 @@ Friedemann & Seebode, Miscellanea maximam partem critica, I, 4, Hildesheim, 1822
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium_CIL.htm</small>
 
 
 > CIL IV, n. 807 = ILS 6036 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -584,7 +584,7 @@ CIL IV, n. 807 ; Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-1916, n. 6
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Obligatio_praediorum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Obligatio_praediorum_CIL.htm</small>
 
 
 > CIL XI, n. 419 = ILS 6663 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -606,7 +606,7 @@ Gruter, Inscriptionum Romanarum Corpus absolutissimum, Heidelberg, 1602, p. 1100
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Pecuniae_indicii_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Pecuniae_indicii_CIL.htm</small>
 
 
 > CIL IV, n. 64 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -639,7 +639,7 @@ Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 361, n. 159/2 ; Dessa
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Vota_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Vota_CIL.htm</small>
 
 
 > CIL IX, n. 4672 = CIL I2, n. 632 = ILS 3410 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1513,7 +1513,7 @@ Wilcken & Gallazzi, Griechische Ostraka, Cairo, 1983, n. 9531 ; Gallazzi, Pintau
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Minuciorum_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Minuciorum_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 504-509, n. 163 ).
@@ -1580,7 +1580,7 @@ Serra, Mem. Accad. imper. Genova, 2, 1809, pp. 89 ss. ; Rudorff, Q. et M. Minuci
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
 
 
 > CIL II, n. 5042 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1602,7 +1602,7 @@ Hübner, Hermes, 3, 1868, pp. 283-289 ; CIL II (1869), n. 5042 = Suppl., 5406 ; 
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Minuciorum_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Minuciorum_CIL.html</small>
 
 
 > CIL V, n. 7749 ( Epigraphik Datenbank Clauss/Slaby ).

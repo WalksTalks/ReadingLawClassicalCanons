@@ -15,7 +15,7 @@
 
 ### 【版】本文（ラテン語）3
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Valere3_lat.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Valere3_lat.htm</small>
 
 
 > ( C. Kempf, Valerii Maximi Factorum et dictorum memorabilium libri novem, 2nd ed., Leipzig, 1888 ).
@@ -627,7 +627,7 @@
 
 ### 【版】本文（ラテン語）4
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Valere4_lat.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Valere4_lat.htm</small>
 
 
 > ( C. Kempf, Valerii Maximi Factorum et dictorum memorabilium libri novem, 2nd ed., Leipzig, 1888 ).

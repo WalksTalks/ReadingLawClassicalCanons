@@ -10,7 +10,7 @@
 
 ## 第1部　検察側証人：海軍大尉（当時海軍士官候補生）ジョン・ハレット（9月14日）
 
-〔出典：https://whalesite.org/pitcairn/fatefulvoyage/trial/trialFHallett.html〕
+〔出典：<https://whalesite.org/pitcairn/fatefulvoyage/trial/trialFHallett.html>（⚠️海外サイト）〕
 
 ### 第1部 ¶799
 
@@ -994,7 +994,7 @@
 
 ## 第1部　検察側証人：水夫ジョン・スミス（9月14日）
 
-〔出典：https://whalesite.org/pitcairn/fatefulvoyage/trial/trialGSmith.html〕
+〔出典：<https://whalesite.org/pitcairn/fatefulvoyage/trial/trialGSmith.html>（⚠️海外サイト）〕
 
 ### 第1部 ¶897
 
@@ -1718,7 +1718,7 @@
 
 ## 第1部　検察側証人：パンドラ号艦長エドワード・エドワーズ（9月14日）
 
-〔出典：https://whalesite.org/pitcairn/fatefulvoyage/trial/trialHEdwards.html〕
+〔出典：<https://whalesite.org/pitcairn/fatefulvoyage/trial/trialHEdwards.html>（⚠️海外サイト）〕
 
 ### 第1部 ¶969
 
@@ -1882,7 +1882,7 @@
 
 ## 第1部　検察側証人：パンドラ号一等海尉ジョン・ラーキン（9月14日）
 
-〔出典：https://whalesite.org/pitcairn/fatefulvoyage/trial/trialILarkin.html〕
+〔出典：<https://whalesite.org/pitcairn/fatefulvoyage/trial/trialILarkin.html>（⚠️海外サイト）〕
 
 ### 第1部 ¶985
 
@@ -1936,7 +1936,7 @@
 
 ## 第1部　検察側証人：パンドラ号二等海尉ロバート・コーナー（9月14日）
 
-〔出典：https://whalesite.org/pitcairn/fatefulvoyage/trial/trialIRCorner.html〕
+〔出典：<https://whalesite.org/pitcairn/fatefulvoyage/trial/trialIRCorner.html>（⚠️海外サイト）〕
 
 ### 第1部 ¶990
 

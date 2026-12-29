@@ -22,7 +22,7 @@
 
 ### 【版】Abbott
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Volubilitanorum_Abbott.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Volubilitanorum_Abbott.htm</small>
 
 
 > ( Abbott & Johnson, Municipal Administration..., Princeton, 1926, pp. 356-358, n. 53 ).
@@ -46,7 +46,7 @@ AE 1924, n. 99 ; von Beseler, ZSS, 45, 1924, p. 548 ; Chatelain, CRAI, 1924, pp.
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Volubilitanorum_IAM.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Volubilitanorum_IAM.htm</small>
 
 
 > Inscriptions antiques du Maroc II, 2, n. 448 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -70,7 +70,7 @@ AE 1924, n. 99 ; von Beseler, ZSS, 45, 1924, p. 548 ; Chatelain, CRAI, 1924, pp.
 
 ### 【版】R
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Volubilitanorum_riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Volubilitanorum_riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 416-417, n. 70 ).
@@ -94,7 +94,7 @@ AE 1924, n. 99 ; von Beseler, ZSS, 45, 1924, p. 548 ; Chatelain, CRAI, 1924, pp.
 
 ### 【版】IAM
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Volubilitanorum_IAM.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Volubilitanorum_IAM.htm</small>
 
 
 > Inscriptions antiques du Maroc II, 2, n. 448 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -146,7 +146,7 @@ AE 1924, n. 99 ; von Beseler, ZSS, 45, 1924, p. 548 ; Chatelain, CRAI, 1924, pp.
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Anauni_Bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Anauni_Bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, pp. 253-254, n. 79 ).
@@ -169,7 +169,7 @@ Mommsen, Hermes, 4, 1869, pp. 99-120 ; Schupfer, AG, 3, 1869, pp. 559-591 ; Momm
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Appellationes_Riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Appellationes_Riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 452-454, n. 91 ).
@@ -222,7 +222,7 @@ Gradenwitz & Mommsen, Aegyptische Urkunden aus den Königlichen Museen zu Berlin
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Anauni_Girard.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Anauni_Girard.html</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 425-427, n. 4 ).
@@ -245,7 +245,7 @@ Mommsen, Hermes, 4, 1869, pp. 99-120 ; Schupfer, AG, 3, 1869, pp. 559-591 ; Momm
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Anauni_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Anauni_CIL.html</small>
 
 
 > CIL V, n. 5050 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -386,7 +386,7 @@ Sammelbuch griechischer Urkunden aus Aegypten, X, Wiesbaden, 1969-71, n. 10615 ;
 
 ### 【版】Cham
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Vanacini_Chamillart.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Vanacini_Chamillart.htm</small>
 
 
 > ( E. Chamillart, Dissertations..., Paris, 1711, pp. 101-102 ).
@@ -409,7 +409,7 @@ Dissertations du Révérend Père Étienne Chamillart, de la Compagnie de Jésus
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Vanacini_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Vanacini_CIL.html</small>
 
 
 > CIL X, n. 8038 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -432,7 +432,7 @@ Dissertations du Révérend Père Étienne Chamillart, de la Compagnie de Jésus
 
 ### 【版】Gir
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Vanacini_Girard.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Vanacini_Girard.html</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 428-429, n. 5 )
@@ -455,7 +455,7 @@ Dissertations du Révérend Père Étienne Chamillart, de la Compagnie de Jésus
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Vanacini_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Vanacini_CIL.html</small>
 
 
 > CIL X, n. 8038 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -514,7 +514,7 @@ CIL II (1869), n. 1631 ; CIL II, 5 (1998), n. 615 ; Gimeno Pascual & Stylow in A
 
 ### 【版】Abbott
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Igabrensis_Abbott.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Igabrensis_Abbott.htm</small>
 
 
 > ( Abbott & Johnson, Municipal Administration in the Roman Empire, Princeton, 1926, p. 364, n. 60 ).
@@ -538,7 +538,7 @@ Abbott & Johnson, Municipal Administration in the Roman Empire, Princeton, 1926,
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Volubilitanorum_IAM.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Volubilitanorum_IAM.htm</small>
 
 
 > Inscriptions antiques du Maroc II, 2, n. 448 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -562,7 +562,7 @@ AE 1924, n. 99 ; von Beseler, ZSS, 45, 1924, p. 548 ; Chatelain, CRAI, 1924, pp.
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Volubilitanorum_riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Volubilitanorum_riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 416-417, n. 70 ).
@@ -586,7 +586,7 @@ AE 1924, n. 99 ; von Beseler, ZSS, 45, 1924, p. 548 ; Chatelain, CRAI, 1924, pp.
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Igabrensis_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Igabrensis_CIL.htm</small>
 
 
 > CIL II, 5, n. 308 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -673,7 +673,7 @@ CIL II (1869), n. 2096 ; RHD, 3, 1879, p. 112 ; Hübner, Exempla scripturae epig
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Saborenses_Girard.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Saborenses_Girard.html</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 433-434, n. 7 )
@@ -696,7 +696,7 @@ Gruter, Inscriptionum Romanarum Corpus absolutissimum, Heidelberg, 1602, p. 164 
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Saborenses_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Saborenses_CIL.html</small>
 
 
 > CIL II, 5, n. 871 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -728,7 +728,7 @@ Gruter, Inscriptionum Romanarum Corpus absolutissimum, Heidelberg, 1602, p. 164 
 
 ### 【版】Martin
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Munigua_Martin.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Munigua_Martin.htm</small>
 
 
 > ( F. Martín, in Roma y las provincias : Realidad administrativa, Madrid, 1994, pp. 171-172 ).
@@ -751,7 +751,7 @@ Grünhagen, Crónica del VI CAN, Oviedo, 1959 ; d'Ors, SDHI, 26, 1960, pp. 485 s
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Saborenses_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Saborenses_CIL.html</small>
 
 
 > CIL II, 5, n. 871 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -774,7 +774,7 @@ Gruter, Inscriptionum Romanarum Corpus absolutissimum, Heidelberg, 1602, p. 164 
 
 ### 【版】AE
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Munigua_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Munigua_AE.htm</small>
 
 
 > AE 1962, n. 288 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -833,7 +833,7 @@ AE 1958, n. 236 ; Jalabert & Mouterde, Inscriptions grecques et latines de la Sy
 
 ### 【版】Abbott
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Titulus_honorarius8_Abbott.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Titulus_honorarius8_Abbott.htm</small>
 
 
 > ( Abbott & Johnson, Municipal Administration in the Roman Empire, Princeton, 1926, p. 383, n. 66 ).
@@ -857,7 +857,7 @@ Chastagnol, MEFRA, 102, 1990, p. 580 ; Gallego Franco, Espacio, Tiempo y Forma, 
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Titulus_honorarius8_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Titulus_honorarius8_CIL.htm</small>
 
 
 > CIL II, n. 1945 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -890,7 +890,7 @@ Chastagnol, MEFRA, 102, 1990, p. 580 ; Gallego Franco, Espacio, Tiempo y Forma, 
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Falerienses_Girard.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Falerienses_Girard.html</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 439-440, n. 9 )
@@ -920,7 +920,7 @@ de Martino, Storia della costituzione romana, IV, 2, Napoli, 1975, p. 689 ; Gira
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Falerienses_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Falerienses_CIL.html</small>
 
 
 > CIL IX, n. 5420 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -981,7 +981,7 @@ AE 1981, n. 496 ; AE 1986, n. 334 a ; Hispania Epigraphica, 1, 1989, n. 292 ; CI
 
 ### 【版】Wilck
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Veteranum_Wilcken.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Veteranum_Wilcken.htm</small>
 
 
 > ( U. Wilcken, Grundzüge und Chrestomathie..., Leipzig-Berlin, 1912, Chrest., pp. 546-550, n. 463 ).
@@ -1019,7 +1019,7 @@ Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-1916, n. 9059 ; AE 1910, n.
 
 ### 【版】Gir
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Veteranum_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Veteranum_Girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 441-444, n. 10 ).
@@ -1067,7 +1067,7 @@ Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-1916, n. 9059 ; AE 1910, n.
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Veteranum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Veteranum_CIL.htm</small>
 
 
 > CIL XVI, App. 12 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1126,7 +1126,7 @@ Haussoullier, BCH, 6, 1882, p. 452, n. 83 ; Lafoscade, De Epistulis Imperatorum 
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Medicis_Girard.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Medicis_Girard.html</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, p. 445, n. 11 )
@@ -1149,7 +1149,7 @@ Herzog, Sitz..-Ber. der preuss. Akad. d. Wiss., Phil.-Hist. Kl., 32, 1935, pp. 9
 
 ### 【版】AE
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Medicis_AE.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Medicis_AE.html</small>
 
 
 > AE 1936, n. 128 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1374,7 +1374,7 @@ Tod, A Catalogue of the Sparta Museum, Oxford, 1906, p. 84, n. 782 ; Kolbe, Insc
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Appellationes_Bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Appellationes_Bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, pp. 251-253, n. 78 ).
@@ -1472,7 +1472,7 @@ Gradenwitz & Mommsen, Aegyptische Urkunden aus den Königlichen Museen zu Berlin
 
 ### 【版】Ricc
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Appellationes_Riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Appellationes_Riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 452-454, n. 91 ).
@@ -1525,7 +1525,7 @@ Gradenwitz & Mommsen, Aegyptische Urkunden aus den Königlichen Museen zu Berlin
 
 ### 【版】Gir
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Appellationes_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Appellationes_Girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 460-463, n. 17 ).

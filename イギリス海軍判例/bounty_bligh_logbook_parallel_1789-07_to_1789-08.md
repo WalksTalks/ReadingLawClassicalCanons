@@ -10,7 +10,7 @@
 
 ## Bounty Logbook Jul 2, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890702.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890702.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jul 2, 1789 — 見出し（ブロック 3837）
 
@@ -134,7 +134,7 @@
 
 ## Bounty Logbook Jul 3-5, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890703.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890703.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jul 3-5, 1789 — 見出し（ブロック 3849）
 
@@ -198,7 +198,7 @@
 
 ## Bounty Logbook Jul 6, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890706.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890706.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jul 6, 1789 — 見出し（ブロック 3855）
 
@@ -242,7 +242,7 @@
 
 ## Bounty Logbook Jul 7, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890707.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890707.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jul 7, 1789 — 見出し（ブロック 3859）
 
@@ -336,7 +336,7 @@
 
 ## Bounty Logbook Jul 8-9, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890708.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890708.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jul 8-9, 1789 — 見出し（ブロック 3868）
 
@@ -390,7 +390,7 @@
 
 ## Bounty Logbook Jul 10-13, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890710.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890710.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jul 10-13, 1789 — 見出し（ブロック 3873）
 
@@ -474,7 +474,7 @@
 
 ## Bounty Logbook Jul 14, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890714.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890714.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jul 14, 1789 — 見出し（ブロック 3881）
 
@@ -608,7 +608,7 @@
 
 ## Bounty Logbook Jul 15-16, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890715.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890715.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jul 15-16, 1789 — 見出し（ブロック 3894）
 
@@ -662,7 +662,7 @@
 
 ## Bounty Logbook Jul 17, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890717.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890717.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jul 17, 1789 — 見出し（ブロック 3899）
 
@@ -778,7 +778,7 @@ Batavia – Casteel Diamans ................ 6 .. 10 ..... 122 .. 47
 
 ## Bounty Logbook Jul 18-20, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890718.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890718.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jul 18-20, 1789 — 見出し（ブロック 3907）
 
@@ -822,7 +822,7 @@ Batavia – Casteel Diamans ................ 6 .. 10 ..... 122 .. 47
 
 ## Bounty Logbook Jul 21-22, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890721.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890721.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jul 21-22, 1789 — 見出し（ブロック 3911）
 
@@ -906,7 +906,7 @@ Batavia – Casteel Diamans ................ 6 .. 10 ..... 122 .. 47
 
 ## Bounty Logbook Jul 23, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890723.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890723.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jul 23, 1789 — 見出し（ブロック 3919）
 
@@ -990,7 +990,7 @@ Batavia – Casteel Diamans ................ 6 .. 10 ..... 122 .. 47
 
 ## Bounty Logbook Jul 24-28, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890724.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890724.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jul 24-28, 1789 — 見出し（ブロック 3927）
 
@@ -1074,7 +1074,7 @@ Batavia – Casteel Diamans ................ 6 .. 10 ..... 122 .. 47
 
 ## Bounty Logbook Jul 29, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890729.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890729.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jul 29, 1789 — 見出し（ブロック 3935）
 
@@ -1298,7 +1298,7 @@ Batavia – Casteel Diamans ................ 6 .. 10 ..... 122 .. 47
 
 ## Bounty Logbook Jul 30-31, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890730.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890730.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jul 30-31, 1789 — 見出し（ブロック 3957）
 
@@ -1372,7 +1372,7 @@ Batavia – Casteel Diamans ................ 6 .. 10 ..... 122 .. 47
 
 ## Bounty Logbook Aug 1, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890801.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890801.html>（⚠️海外サイト）
 
 ### Bounty Logbook Aug 1, 1789 — 見出し（ブロック 3964）
 
@@ -1476,7 +1476,7 @@ Batavia – Casteel Diamans ................ 6 .. 10 ..... 122 .. 47
 
 ## Bounty Logbook Aug 2-5, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890802.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890802.html>（⚠️海外サイト）
 
 ### Bounty Logbook Aug 2-5, 1789 — 見出し（ブロック 3974）
 
@@ -1540,7 +1540,7 @@ Batavia – Casteel Diamans ................ 6 .. 10 ..... 122 .. 47
 
 ## Bounty Logbook Aug 6-8, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890806.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890806.html>（⚠️海外サイト）
 
 ### Bounty Logbook Aug 6-8, 1789 — 見出し（ブロック 3980）
 
@@ -1604,7 +1604,7 @@ Batavia – Casteel Diamans ................ 6 .. 10 ..... 122 .. 47
 
 ## Bounty Logbook Aug 9-11, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890809.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890809.html>（⚠️海外サイト）
 
 ### Bounty Logbook Aug 9-11, 1789 — 見出し（ブロック 3986）
 
@@ -1678,7 +1678,7 @@ Batavia – Casteel Diamans ................ 6 .. 10 ..... 122 .. 47
 
 ## Bounty Logbook Aug 12-13, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890812.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890812.html>（⚠️海外サイト）
 
 ### Bounty Logbook Aug 12-13, 1789 — 見出し（ブロック 3993）
 
@@ -1812,7 +1812,7 @@ Batavia – Casteel Diamans ................ 6 .. 10 ..... 122 .. 47
 
 ## Bounty Logbook Aug 14-18, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890814.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890814.html>（⚠️海外サイト）
 
 ### Bounty Logbook Aug 14-18, 1789 — 見出し（ブロック 4006）
 
@@ -1866,7 +1866,7 @@ Batavia – Casteel Diamans ................ 6 .. 10 ..... 122 .. 47
 
 ## Bounty Logbook Aug 19-20, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890819.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890819.html>（⚠️海外サイト）
 
 ### Bounty Logbook Aug 19-20, 1789 — 見出し（ブロック 4011）
 

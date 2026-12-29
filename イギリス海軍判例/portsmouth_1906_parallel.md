@@ -16,7 +16,7 @@
 |---|---|---|---|---|---|
 | **ADM 1/7895** | C4779223 | `Courts Martial: Lieutenant Bernard S T G COLLARD, HMS Excelent, 3 Dec 1906; E A MOODY, Stoker, HMS Victory, 23 Nov 1906`（艦名 "Excelent" はカタログ原文のまま） | 1906 | **なし**（digitised: false） | 公開（closureStatus: O） |
 
-- カタログ URL：https://discovery.nationalarchives.gov.uk/details/r/C4779223
+- カタログ URL：⚠️海外サイト：https://discovery.nationalarchives.gov.uk/details/r/C4779223
 - 上位項目：parentId C151075（ADM 1 系列「Admiralty, and Ministry of Defence, Navy Department: Correspondence and Papers」）。
 - カタログの記述は「Courts Martial」とあり、コラード大尉とムーディ火夫の軍法会議に関する書類がこの巻に収められていることを示しています。ただし、逐語的な議事録（証言・尋問の全文）が含まれているかどうかは、カタログからは判断できません。原本の閲覧か複製の取り寄せが必要です。
 - 同系列の1906年の項目のうち、ADM 1/7894 は `Courts Martial`（1906年1月〜9月）、ADM 1/7861・ADM 1/7862 は `From Admirals: A Portsmouth …` と記述されていますが、本件との関係はカタログ上は示されていません。
@@ -35,27 +35,27 @@
 
 | # | 日付 | 院 | 出典表記 | ローカル原本 | URL |
 |---|---|---|---|---|---|
-| 1 | 1906年11月8日 | 下院 | HC Deb 08 November 1906 vol 164 cc728-9 | src/hs_1906_nov_08_the-disturbances-at-portsmouth-naval | https://api.parliament.uk/historic-hansard/commons/1906/nov/08/the-disturbances-at-portsmouth-naval |
-| 2 | 1906年11月8日 | 上院 | HL Deb 08 November 1906 vol 164 cc653-4 | src/hs_lords_1906_nov_08_the-disturbances-at-the-naval-barracks | https://api.parliament.uk/historic-hansard/lords/1906/nov/08/the-disturbances-at-the-naval-barracks |
-| 3 | 1906年11月12日 | 下院 | HC Deb 12 November 1906 vol 164 cc1032-3 | src/hs_1906_nov_12_disturbances-at-portsmouth | https://api.parliament.uk/historic-hansard/commons/1906/nov/12/disturbances-at-portsmouth |
-| 4 | 1906年11月13日 | 下院 | HC Deb 13 November 1906 vol 164 cc1283-4 | src/hs_1906_nov_13_the-disturbance-at-portsmouth-barracks | https://api.parliament.uk/historic-hansard/commons/1906/nov/13/the-disturbance-at-portsmouth-barracks |
-| 5 | 1906年11月15日 | 下院 | HC Deb 15 November 1906 vol 165 c89 | src/hs_1906_nov_15_the-disturbances-at-portsmouth | https://api.parliament.uk/historic-hansard/commons/1906/nov/15/the-disturbances-at-portsmouth |
-| 6 | 1906年11月19日 | 下院 | HC Deb 19 November 1906 vol 165 c381 | src/hs_1906_nov_19_the-disturbances-at-portsmouth | https://api.parliament.uk/historic-hansard/commons/1906/nov/19/the-disturbances-at-portsmouth |
-| 7 | 1906年11月22日 | 下院 | HC Deb 22 November 1906 vol 165 cc992-3 | src/hs_1906_nov_22_the-portsmouth-disturbances | https://api.parliament.uk/historic-hansard/commons/1906/nov/22/the-portsmouth-disturbances |
-| 8 | 1906年11月27日 | 下院 | HC Deb 27 November 1906 vol 165 cc1414-6 | src/hs_1906_nov_27_the-disturbances-at-portsmouth-naval | https://api.parliament.uk/historic-hansard/commons/1906/nov/27/the-disturbances-at-portsmouth-naval |
-| 9 | 1906年11月28日 | 下院 | HC Deb 28 November 1906 vol 166 c35（リー議員・ムーディの刑） | src/hs_1906_nov_28_the-disturbances-at-portsmouth | https://api.parliament.uk/historic-hansard/commons/1906/nov/28/the-disturbances-at-portsmouth |
-| 10 | 1906年11月28日 | 下院 | HC Deb 28 November 1906 vol 166 cc35-6（ダルジール議員・コラード大尉） | src/hs_1906_nov_28_lieutenant-collard | https://api.parliament.uk/historic-hansard/commons/1906/nov/28/lieutenant-collard |
-| 11 | 1906年11月29日 | 下院 | HC Deb 29 November 1906 vol 166 cc282-3 | src/hs_1906_nov_29_the-disturbance-at-portsmouth | https://api.parliament.uk/historic-hansard/commons/1906/nov/29/the-disturbance-at-portsmouth |
-| 12 | 1906年12月3日 | 下院 | HC Deb 03 December 1906 vol 166 cc567-8 | src/hs_1906_dec_03_disturbance-at-portsmouth | https://api.parliament.uk/historic-hansard/commons/1906/dec/03/disturbance-at-portsmouth |
-| 13 | 1906年12月3日 | 下院 | HC Deb 03 December 1906 vol 166 c568（軍法会議の公開） | src/hs_1906_dec_03_publicity-of-courts-martial | https://api.parliament.uk/historic-hansard/commons/1906/dec/03/publicity-of-courts-martial |
-| 14 | 1906年12月5日 | 下院 | HC Deb 05 December 1906 vol 166 cc923-4 | src/hs_1906_dec_05_portsmouth-naval-barracks-court-martial | https://api.parliament.uk/historic-hansard/commons/1906/dec/05/portsmouth-naval-barracks-court-martial |
-| 15 | 1906年12月6日 | 下院 | HC Deb 06 December 1906 vol 166 cc1165-6 | src/hs_1906_dec_06_the-portsmouth-courts-martial | https://api.parliament.uk/historic-hansard/commons/1906/dec/06/the-portsmouth-courts-martial |
-| 16 | 1906年12月12日 | 下院 | HC Deb 12 December 1906 vol 167 c348 | src/hs_1906_dec_12_the-disturbances-at-portsmouth | https://api.parliament.uk/historic-hansard/commons/1906/dec/12/the-disturbances-at-portsmouth |
-| 17 | 1906年12月13日 | 上院 | HL Deb 13 December 1906 vol 167 c521 | src/hs_lords_1906_dec_13_navy-disturbances-at-portsmouth | https://api.parliament.uk/historic-hansard/lords/1906/dec/13/navy-disturbances-at-portsmouth |
-| 18 | 1906年12月14日 | 下院 | HC Deb 14 December 1906 vol 167 c824 | src/hs_1906_dec_14_navy-disturbances-at-portsmouth | https://api.parliament.uk/historic-hansard/commons/1906/dec/14/navy-disturbances-at-portsmouth |
-| 19 | 1906年12月17日 | 下院 | HC Deb 17 December 1906 vol 167 cc1008-10（海軍本部議事録） | src/hs_1906_dec_17_the-disturbances-at-portsmouth-admiralty | https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturbances-at-portsmouth-admiralty |
-| 20 | 1906年12月18日 | 下院 | HC Deb 18 December 1906 vol 167 c1242 | src/hs_1906_dec_18_the-collard-court-martial | https://api.parliament.uk/historic-hansard/commons/1906/dec/18/the-collard-court-martial |
-| 21 | 1906年12月20日 | 下院 | HC Deb 20 December 1906 vol 167 cc1696-7 | src/hs_1906_dec_20_the-disturbances-at-portsmouth | https://api.parliament.uk/historic-hansard/commons/1906/dec/20/the-disturbances-at-portsmouth |
+| 1 | 1906年11月8日 | 下院 | HC Deb 08 November 1906 vol 164 cc728-9 | src/hs_1906_nov_08_the-disturbances-at-portsmouth-naval | ⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/nov/08/the-disturbances-at-portsmouth-naval |
+| 2 | 1906年11月8日 | 上院 | HL Deb 08 November 1906 vol 164 cc653-4 | src/hs_lords_1906_nov_08_the-disturbances-at-the-naval-barracks | ⚠️海外サイト：https://api.parliament.uk/historic-hansard/lords/1906/nov/08/the-disturbances-at-the-naval-barracks |
+| 3 | 1906年11月12日 | 下院 | HC Deb 12 November 1906 vol 164 cc1032-3 | src/hs_1906_nov_12_disturbances-at-portsmouth | ⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/nov/12/disturbances-at-portsmouth |
+| 4 | 1906年11月13日 | 下院 | HC Deb 13 November 1906 vol 164 cc1283-4 | src/hs_1906_nov_13_the-disturbance-at-portsmouth-barracks | ⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/nov/13/the-disturbance-at-portsmouth-barracks |
+| 5 | 1906年11月15日 | 下院 | HC Deb 15 November 1906 vol 165 c89 | src/hs_1906_nov_15_the-disturbances-at-portsmouth | ⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/nov/15/the-disturbances-at-portsmouth |
+| 6 | 1906年11月19日 | 下院 | HC Deb 19 November 1906 vol 165 c381 | src/hs_1906_nov_19_the-disturbances-at-portsmouth | ⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/nov/19/the-disturbances-at-portsmouth |
+| 7 | 1906年11月22日 | 下院 | HC Deb 22 November 1906 vol 165 cc992-3 | src/hs_1906_nov_22_the-portsmouth-disturbances | ⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/nov/22/the-portsmouth-disturbances |
+| 8 | 1906年11月27日 | 下院 | HC Deb 27 November 1906 vol 165 cc1414-6 | src/hs_1906_nov_27_the-disturbances-at-portsmouth-naval | ⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/nov/27/the-disturbances-at-portsmouth-naval |
+| 9 | 1906年11月28日 | 下院 | HC Deb 28 November 1906 vol 166 c35（リー議員・ムーディの刑） | src/hs_1906_nov_28_the-disturbances-at-portsmouth | ⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/nov/28/the-disturbances-at-portsmouth |
+| 10 | 1906年11月28日 | 下院 | HC Deb 28 November 1906 vol 166 cc35-6（ダルジール議員・コラード大尉） | src/hs_1906_nov_28_lieutenant-collard | ⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/nov/28/lieutenant-collard |
+| 11 | 1906年11月29日 | 下院 | HC Deb 29 November 1906 vol 166 cc282-3 | src/hs_1906_nov_29_the-disturbance-at-portsmouth | ⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/nov/29/the-disturbance-at-portsmouth |
+| 12 | 1906年12月3日 | 下院 | HC Deb 03 December 1906 vol 166 cc567-8 | src/hs_1906_dec_03_disturbance-at-portsmouth | ⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/dec/03/disturbance-at-portsmouth |
+| 13 | 1906年12月3日 | 下院 | HC Deb 03 December 1906 vol 166 c568（軍法会議の公開） | src/hs_1906_dec_03_publicity-of-courts-martial | ⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/dec/03/publicity-of-courts-martial |
+| 14 | 1906年12月5日 | 下院 | HC Deb 05 December 1906 vol 166 cc923-4 | src/hs_1906_dec_05_portsmouth-naval-barracks-court-martial | ⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/dec/05/portsmouth-naval-barracks-court-martial |
+| 15 | 1906年12月6日 | 下院 | HC Deb 06 December 1906 vol 166 cc1165-6 | src/hs_1906_dec_06_the-portsmouth-courts-martial | ⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/dec/06/the-portsmouth-courts-martial |
+| 16 | 1906年12月12日 | 下院 | HC Deb 12 December 1906 vol 167 c348 | src/hs_1906_dec_12_the-disturbances-at-portsmouth | ⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/dec/12/the-disturbances-at-portsmouth |
+| 17 | 1906年12月13日 | 上院 | HL Deb 13 December 1906 vol 167 c521 | src/hs_lords_1906_dec_13_navy-disturbances-at-portsmouth | ⚠️海外サイト：https://api.parliament.uk/historic-hansard/lords/1906/dec/13/navy-disturbances-at-portsmouth |
+| 18 | 1906年12月14日 | 下院 | HC Deb 14 December 1906 vol 167 c824 | src/hs_1906_dec_14_navy-disturbances-at-portsmouth | ⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/dec/14/navy-disturbances-at-portsmouth |
+| 19 | 1906年12月17日 | 下院 | HC Deb 17 December 1906 vol 167 cc1008-10（海軍本部議事録） | src/hs_1906_dec_17_the-disturbances-at-portsmouth-admiralty | ⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturbances-at-portsmouth-admiralty |
+| 20 | 1906年12月18日 | 下院 | HC Deb 18 December 1906 vol 167 c1242 | src/hs_1906_dec_18_the-collard-court-martial | ⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/dec/18/the-collard-court-martial |
+| 21 | 1906年12月20日 | 下院 | HC Deb 20 December 1906 vol 167 cc1696-7 | src/hs_1906_dec_20_the-disturbances-at-portsmouth | ⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/dec/20/the-disturbances-at-portsmouth |
 
 - 上の URL は、Historic Hansard の日付別索引ページ（day_1906_*.html）に載っているリンク、またはファイル名の日付と議題名（slug）から組み立てたものです。1件ずつ開いて確かめてはいません。
 - 1906年11月20日の「Seamen, Marines, and Stokers in Royal Naval Barracks」（vol 165 c596）は、取得済みテキストで答弁中の人数表が欠けているため、対訳に含めていません。
@@ -79,7 +79,7 @@
 
 出典：HC Deb 17 December 1906 vol 167 cc1008-10（作業指示では cc1047-9 とされていましたが、取得済みの原本の表記は cc1008-10 です）
 ローカル原本：`src/hs_1906_dec_17_the-disturbances-at-portsmouth-admiralty.clean`
-URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturbances-at-portsmouth-admiralty
+URL：⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturbances-at-portsmouth-admiralty
 
 | English (verbatim) | 日本語訳 |
 |---|---|
@@ -104,7 +104,7 @@ URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturb
 
 ### 3.1　1906年11月8日 下院「The Disturbances at Portsmouth Naval Barracks」
 
-出典：HC Deb 08 November 1906 vol 164 cc728-9　URL：https://api.parliament.uk/historic-hansard/commons/1906/nov/08/the-disturbances-at-portsmouth-naval
+出典：HC Deb 08 November 1906 vol 164 cc728-9　URL：⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/nov/08/the-disturbances-at-portsmouth-naval
 
 | English (verbatim) | 日本語訳 |
 |---|---|
@@ -123,7 +123,7 @@ URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturb
 
 ### 3.2　1906年11月8日 上院「The Disturbances at the Naval Barracks」
 
-出典：HL Deb 08 November 1906 vol 164 cc653-4　URL：https://api.parliament.uk/historic-hansard/lords/1906/nov/08/the-disturbances-at-the-naval-barracks
+出典：HL Deb 08 November 1906 vol 164 cc653-4　URL：⚠️海外サイト：https://api.parliament.uk/historic-hansard/lords/1906/nov/08/the-disturbances-at-the-naval-barracks
 
 | English (verbatim) | 日本語訳 |
 |---|---|
@@ -132,7 +132,7 @@ URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturb
 
 ### 3.3　1906年11月12日 下院「Disturbances at Portsmouth」
 
-出典：HC Deb 12 November 1906 vol 164 cc1032-3　URL：https://api.parliament.uk/historic-hansard/commons/1906/nov/12/disturbances-at-portsmouth
+出典：HC Deb 12 November 1906 vol 164 cc1032-3　URL：⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/nov/12/disturbances-at-portsmouth
 
 | English (verbatim) | 日本語訳 |
 |---|---|
@@ -146,7 +146,7 @@ URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturb
 
 ### 3.4　1906年11月13日 下院「The Disturbance at Portsmouth Barracks」
 
-出典：HC Deb 13 November 1906 vol 164 cc1283-4　URL：https://api.parliament.uk/historic-hansard/commons/1906/nov/13/the-disturbance-at-portsmouth-barracks
+出典：HC Deb 13 November 1906 vol 164 cc1283-4　URL：⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/nov/13/the-disturbance-at-portsmouth-barracks
 
 | English (verbatim) | 日本語訳 |
 |---|---|
@@ -161,7 +161,7 @@ URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturb
 
 ### 3.5　1906年11月15日 下院「The Disturbances at Portsmouth」
 
-出典：HC Deb 15 November 1906 vol 165 c89　URL：https://api.parliament.uk/historic-hansard/commons/1906/nov/15/the-disturbances-at-portsmouth
+出典：HC Deb 15 November 1906 vol 165 c89　URL：⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/nov/15/the-disturbances-at-portsmouth
 
 | English (verbatim) | 日本語訳 |
 |---|---|
@@ -170,7 +170,7 @@ URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturb
 
 ### 3.6　1906年11月19日 下院「The Disturbances at Portsmouth」
 
-出典：HC Deb 19 November 1906 vol 165 c381　URL：https://api.parliament.uk/historic-hansard/commons/1906/nov/19/the-disturbances-at-portsmouth
+出典：HC Deb 19 November 1906 vol 165 c381　URL：⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/nov/19/the-disturbances-at-portsmouth
 
 | English (verbatim) | 日本語訳 |
 |---|---|
@@ -180,7 +180,7 @@ URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturb
 
 ### 3.7　1906年11月22日 下院「The Portsmouth Disturbances」
 
-出典：HC Deb 22 November 1906 vol 165 cc992-3　URL：https://api.parliament.uk/historic-hansard/commons/1906/nov/22/the-portsmouth-disturbances
+出典：HC Deb 22 November 1906 vol 165 cc992-3　URL：⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/nov/22/the-portsmouth-disturbances
 
 | English (verbatim) | 日本語訳 |
 |---|---|
@@ -190,7 +190,7 @@ URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturb
 
 ### 3.8　1906年11月27日 下院「The Disturbances at Portsmouth Naval Barracks」
 
-出典：HC Deb 27 November 1906 vol 165 cc1414-6　URL：https://api.parliament.uk/historic-hansard/commons/1906/nov/27/the-disturbances-at-portsmouth-naval
+出典：HC Deb 27 November 1906 vol 165 cc1414-6　URL：⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/nov/27/the-disturbances-at-portsmouth-naval
 
 | English (verbatim) | 日本語訳 |
 |---|---|
@@ -217,7 +217,7 @@ URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturb
 
 ### 3.9　1906年11月28日 下院「The Disturbances at Portsmouth」（リー議員・ムーディの刑）
 
-出典：HC Deb 28 November 1906 vol 166 c35　URL：https://api.parliament.uk/historic-hansard/commons/1906/nov/28/the-disturbances-at-portsmouth
+出典：HC Deb 28 November 1906 vol 166 c35　URL：⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/nov/28/the-disturbances-at-portsmouth
 
 | English (verbatim) | 日本語訳 |
 |---|---|
@@ -226,7 +226,7 @@ URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturb
 
 ### 3.10　1906年11月28日 下院「Lieutenant Collard」（ダルジール議員）
 
-出典：HC Deb 28 November 1906 vol 166 cc35-6　URL：https://api.parliament.uk/historic-hansard/commons/1906/nov/28/lieutenant-collard
+出典：HC Deb 28 November 1906 vol 166 cc35-6　URL：⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/nov/28/lieutenant-collard
 
 | English (verbatim) | 日本語訳 |
 |---|---|
@@ -235,7 +235,7 @@ URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturb
 
 ### 3.11　1906年11月29日 下院「The Disturbance at Portsmouth」
 
-出典：HC Deb 29 November 1906 vol 166 cc282-3　URL：https://api.parliament.uk/historic-hansard/commons/1906/nov/29/the-disturbance-at-portsmouth
+出典：HC Deb 29 November 1906 vol 166 cc282-3　URL：⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/nov/29/the-disturbance-at-portsmouth
 
 | English (verbatim) | 日本語訳 |
 |---|---|
@@ -248,7 +248,7 @@ URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturb
 
 ### 3.12　1906年12月3日 下院「Disturbance at Portsmouth」
 
-出典：HC Deb 03 December 1906 vol 166 cc567-8　URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/03/disturbance-at-portsmouth
+出典：HC Deb 03 December 1906 vol 166 cc567-8　URL：⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/dec/03/disturbance-at-portsmouth
 
 | English (verbatim) | 日本語訳 |
 |---|---|
@@ -257,7 +257,7 @@ URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturb
 
 ### 3.13　1906年12月3日 下院「Publicity of Courts-Martial」
 
-出典：HC Deb 03 December 1906 vol 166 c568　URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/03/publicity-of-courts-martial
+出典：HC Deb 03 December 1906 vol 166 c568　URL：⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/dec/03/publicity-of-courts-martial
 
 | English (verbatim) | 日本語訳 |
 |---|---|
@@ -266,7 +266,7 @@ URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturb
 
 ### 3.14　1906年12月5日 下院「Portsmouth Naval Barracks Court-Martial」
 
-出典：HC Deb 05 December 1906 vol 166 cc923-4　URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/05/portsmouth-naval-barracks-court-martial
+出典：HC Deb 05 December 1906 vol 166 cc923-4　URL：⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/dec/05/portsmouth-naval-barracks-court-martial
 
 | English (verbatim) | 日本語訳 |
 |---|---|
@@ -276,7 +276,7 @@ URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturb
 
 ### 3.15　1906年12月6日 下院「The Portsmouth Courts-Martial」
 
-出典：HC Deb 06 December 1906 vol 166 cc1165-6　URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/06/the-portsmouth-courts-martial
+出典：HC Deb 06 December 1906 vol 166 cc1165-6　URL：⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/dec/06/the-portsmouth-courts-martial
 
 | English (verbatim) | 日本語訳 |
 |---|---|
@@ -298,7 +298,7 @@ URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturb
 
 ### 3.16　1906年12月12日 下院「The Disturbances at Portsmouth」
 
-出典：HC Deb 12 December 1906 vol 167 c348　URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/12/the-disturbances-at-portsmouth
+出典：HC Deb 12 December 1906 vol 167 c348　URL：⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/dec/12/the-disturbances-at-portsmouth
 
 | English (verbatim) | 日本語訳 |
 |---|---|
@@ -309,7 +309,7 @@ URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturb
 
 ### 3.17　1906年12月13日 上院「Navy (Disturbances at Portsmouth)」
 
-出典：HL Deb 13 December 1906 vol 167 c521　URL：https://api.parliament.uk/historic-hansard/lords/1906/dec/13/navy-disturbances-at-portsmouth
+出典：HL Deb 13 December 1906 vol 167 c521　URL：⚠️海外サイト：https://api.parliament.uk/historic-hansard/lords/1906/dec/13/navy-disturbances-at-portsmouth
 
 | English (verbatim) | 日本語訳 |
 |---|---|
@@ -318,7 +318,7 @@ URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturb
 
 ### 3.18　1906年12月14日 下院「Navy—Disturbances at Portsmouth」
 
-出典：HC Deb 14 December 1906 vol 167 c824　URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/14/navy-disturbances-at-portsmouth
+出典：HC Deb 14 December 1906 vol 167 c824　URL：⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/dec/14/navy-disturbances-at-portsmouth
 
 | English (verbatim) | 日本語訳 |
 |---|---|
@@ -326,7 +326,7 @@ URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturb
 
 ### 3.19　1906年12月18日 下院「The Collard Court-Martial」
 
-出典：HC Deb 18 December 1906 vol 167 c1242　URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/18/the-collard-court-martial
+出典：HC Deb 18 December 1906 vol 167 c1242　URL：⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/dec/18/the-collard-court-martial
 
 | English (verbatim) | 日本語訳 |
 |---|---|
@@ -335,7 +335,7 @@ URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturb
 
 ### 3.20　1906年12月20日 下院「The Disturbances at Portsmouth」
 
-出典：HC Deb 20 December 1906 vol 167 cc1696-7　URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/20/the-disturbances-at-portsmouth
+出典：HC Deb 20 December 1906 vol 167 cc1696-7　URL：⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1906/dec/20/the-disturbances-at-portsmouth
 
 | English (verbatim) | 日本語訳 |
 |---|---|
@@ -348,7 +348,7 @@ URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturb
 
 ## 第4節　コラード大尉の軍法会議の訴因および判決（二次資料による転載）
 
-**出典と性格**：以下は、英国国立公文書館の原本ではなく、William J. Drinkwater による記事「The mutiny at Portsmouth Barracks: How a seemingly harmless order led to a near riot and a nationwide scandal」に引用された文言です（刊行時期・掲載誌は不明。PDF：https://www.commsmuseum.co.uk/publications/mutiny.pdf 、ローカル：`/workspace/naval_trials/mutiny.txt`）。著者は引用符を付けてこれらを掲げていますが、どの一次記録から採ったかは示していません。したがって、軍法会議記録の原文そのものとしてではなく、**同時代の報道などを転載した二次資料**として扱うべきです。Drinkwater の記事によれば、軍法会議は HMS *Victory* で1906年11月26日に始まり10日間続き、コラード大尉の審理は最終日に行われました。
+**出典と性格**：以下は、英国国立公文書館の原本ではなく、William J. Drinkwater による記事「The mutiny at Portsmouth Barracks: How a seemingly harmless order led to a near riot and a nationwide scandal」に引用された文言です（刊行時期・掲載誌は不明。PDF：⚠️海外サイト：https://www.commsmuseum.co.uk/publications/mutiny.pdf 、ローカル：`/workspace/naval_trials/mutiny.txt`）。著者は引用符を付けてこれらを掲げていますが、どの一次記録から採ったかは示していません。したがって、軍法会議記録の原文そのものとしてではなく、**同時代の報道などを転載した二次資料**として扱うべきです。Drinkwater の記事によれば、軍法会議は HMS *Victory* で1906年11月26日に始まり10日間続き、コラード大尉の審理は最終日に行われました。
 
 ### 4.1 訴因
 
@@ -363,7 +363,7 @@ URL：https://api.parliament.uk/historic-hansard/commons/1906/dec/17/the-disturb
 | Following the evidence the court sat with closed doors practically the whole afternoon considering its findings. At twenty minutes to six the finding was announced :- | 証拠調べののち、軍法会議は午後のほぼ全体にわたり非公開で審理を行い、認定を検討した。6時20分前に、認定が次のように言い渡された。 |
 | "The court finds the first charge is partly proved inasmuchas it proved that an act of prejudice to good order was committed by Lieutenant Collard in ordering one single man to go "on the knee" in order to reprove him, contrary to the custom of the service, but does not consider that this constitutes a punishment and that the part of the charge of using abusive language is not proved. "The court finds that the second charge is not proved. The court accordingly orders Lieutenant Collard to be reprimanded and acquits him of using abusive language." | 「軍法会議は、第一の訴因は一部立証されたと認定する。すなわち、コラード大尉が、海軍の慣例に反して、1名の兵員を叱責するためにその者一人に「on the knee」を命じたことにより、良き秩序を害する行為を行ったことが立証された。ただし、これが懲罰を構成するとは認めず、また、侮辱的言辞を用いたとの訴因の部分は立証されていないと認める。」「軍法会議は、第二の訴因は立証されていないと認定する。したがって軍法会議は、コラード大尉を譴責に処し、侮辱的言辞を用いたことについては同人を無罪とする。」 |
 
-- 参考（二次資料）：Anthony Carew「The Stoker, the Gunnery Lieutenant and Issues of Naval Discipline around the 1906 Portsmouth Barracks Mutiny」（https://anthonycarew.org/takeknee.html 、ローカル：`carew.txt`）も、コラードは「単一の兵員を『On the Knee』の号令で処罰したこと（『海軍の慣例に反して』）」について譴責され、侮辱的言辞の否定は認められ、体育館での号令については処罰がなかったと述べています。ただし同論考は、判決文そのものは引用していません。
+- 参考（二次資料）：Anthony Carew「The Stoker, the Gunnery Lieutenant and Issues of Naval Discipline around the 1906 Portsmouth Barracks Mutiny」（⚠️海外サイト：https://anthonycarew.org/takeknee.html 、ローカル：`carew.txt`）も、コラードは「単一の兵員を『On the Knee』の号令で処罰したこと（『海軍の慣例に反して』）」について譴責され、侮辱的言辞の否定は認められ、体育館での号令については処罰がなかったと述べています。ただし同論考は、判決文そのものは引用していません。
 
 ---
 

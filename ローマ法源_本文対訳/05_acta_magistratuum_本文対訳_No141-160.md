@@ -131,7 +131,7 @@ Coles et al., The Oxyrhynchus Papyri, XXXVI, London, 1970, n. 2754 ; Volterra, I
 
 ### 【版】Plassart
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Nigrini.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Nigrini.gr.html</small>
 
 
 > ( A. Plassart, Fouilles de Delphes, III, 4, 3, Paris, 1970, n. 290-296 ).
@@ -175,7 +175,7 @@ Mémoires de l'Académie Impériale des Sciences de St. Pétersbourg, VIII, 1822
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Nigrini_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Nigrini_CIL.htm</small>
 
 
 > CIL III, n. 567 = Suppl., n. 7303 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -3062,7 +3062,7 @@ Broneer, Hesperia, 8, 1939, p. 182 ; Johnson, Coleman-Norton & Bourne, Ancient R
 
 ### 【版】Abbott
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Claudii_Quartini_Abbott.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Claudii_Quartini_Abbott.htm</small>
 
 
 > ( Abbott & Johnson, Municipal Administration..., Princeton, 1926, pp. 397-398, n. 77 ).
@@ -3085,7 +3085,7 @@ Sandoval, Catalogo de los obispos de Pamplona, Pamplona, 1614, fol. 3 ; Oihenart
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Feminarum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Feminarum_CIL.htm</small>
 
 
 > CIL VI, n. 877, ll. 110-114 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -3108,7 +3108,7 @@ CIL VI, n. 877 ; AE 1892, n. 1 ; Dessau, Inscriptiones Latinae Selectae, Berlin,
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Centumvirorum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Centumvirorum_CIL.htm</small>
 
 
 > CIL XI, n. 3805 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -3133,7 +3133,7 @@ Bitto, Accademia Peloritana dei Pericolanti, 55, 1979, pp. 91-143 ; Nicolet, CRA
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Rustici_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Rustici_AE.htm</small>
 
 
 > AE 1925, n. 126 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -3156,7 +3156,7 @@ Ramsay, JRS, 14, 1924, pp. 179 ss. ; Robinson, TAPhA, 55, 1924, pp. 5 ss. ; AE 1
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Claudii_Quartini_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Claudii_Quartini_CIL.htm</small>
 
 
 > CIL II, n. 2959 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -3188,7 +3188,7 @@ Sandoval, Catalogo de los obispos de Pamplona, Pamplona, 1614, fol. 3 ; Oihenart
 
 ### 【版】DDBDP
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Aegypti62_.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Aegypti62_.gr.html</small>
 
 
 > P. Oxy. XX, 2265 ( Duke Data Bank of Documentary Papyri ).
@@ -3211,7 +3211,7 @@ Wegener, The Oxyrhynchus Papyri, XX, London, 1952, n. 2265 ; Lewis, AJP, 76, 195
 
 ### 【版】Worp
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Aegypti62_worp_.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Aegypti62_worp_.gr.html</small>
 
 
 > ( P. van Minnen & K. A. Worp, BASP, 46, 2009, p. 20 ).
@@ -3359,7 +3359,7 @@ Lafoscade, De Epistulis Imperatorum Magistratuumque Romanorum, Paris, 1902, n. 1
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Avidii_Quieti_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Avidii_Quieti_CIL.htm</small>
 
 
 > CIL III, n. 355 = Suppl., n. 7003 = Suppl., n. 14191, 1 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -3382,7 +3382,7 @@ Keppel, Narrative of a journey across the Balcan, by the two passes of Selimno a
 
 ### 【版】Laffi
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Avidii_Quieti_Laffi.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Avidii_Quieti_Laffi.htm</small>
 
 
 > ( U. Laffi, « I terreni del tempio di Zeus ad Aizanoi », Athenaeum, 49, 1971, pp. 9-11 ).

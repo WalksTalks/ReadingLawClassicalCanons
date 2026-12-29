@@ -21,7 +21,7 @@
 
 ### 【版】Cholodniak
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexCensorinus.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexCensorinus.htm</small>
 
 
 > Latin text ( Cholodniak, 1889 )
@@ -41,7 +41,7 @@
 
 ### 【版】本文（ラテン語）
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Censorinus_lat.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Censorinus_lat.gr.html</small>
 
 
 > ( Based upon the Latin text of Cholodniak's edition, St. Petersburg, 1889 ).

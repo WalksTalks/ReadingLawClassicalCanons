@@ -22,7 +22,7 @@
 
 ### 【版】Mommsen
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Novellae_theod_Mommsen.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Novellae_theod_Mommsen.htm</small>
 
 
 > Liber Legum Novellarum Divi Theodosii A.
@@ -62,7 +62,7 @@
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/codtheod1.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/codtheod1.htm</small>
 
 
 > Imperatoris Theodosii codex ( Koptev )
@@ -82,7 +82,7 @@
 
 ### 【版】Koptev
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Novellae_theod_Koptev.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Novellae_theod_Koptev.htm</small>
 
 
 > Liber Legum Novellarum Divi Theodosii A.
@@ -273,7 +273,7 @@ Hondius, Supplementum Epigraphicum Graecum, IX, Leiden, 1938, n. 414 ; Goodchild
 
 ### 【版】Ricc
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Justiniani2_riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Justiniani2_riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 466-467, n. 97 ).
@@ -296,7 +296,7 @@ Diehl, BCH, 17, 1893, pp. 501-520 ; AE 1894, n. 68 ; Scialoja, BIDR, 1896-97, p.
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Justiniani2_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Justiniani2_CIL.htm</small>
 
 
 > CIL III, Suppl., n. 13640 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -319,7 +319,7 @@ Diehl, BCH, 17, 1893, pp. 501-520 ; AE 1894, n. 68 ; Scialoja, BIDR, 1896-97, p.
 
 ### 【版】Diehl
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Justiniani2_Diehl.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Justiniani2_Diehl.gr.htm</small>
 
 
 > ( Ch. Diehl, Bulletin de correspondance hellénique, 17, 1893, pp. 501-520 ).

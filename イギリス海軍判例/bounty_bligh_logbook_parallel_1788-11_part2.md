@@ -10,7 +10,7 @@
 
 ## Bounty Logbook Nov 16, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881116.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881116.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 16, 1788 — 見出し（ブロック 1666）
 
@@ -134,7 +134,7 @@
 
 ## Bounty Logbook Nov 17, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881117.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881117.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 17, 1788 — 見出し（ブロック 1678）
 
@@ -218,7 +218,7 @@
 
 ## Bounty Logbook Nov 18, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881118.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881118.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 18, 1788 — 見出し（ブロック 1686）
 
@@ -372,7 +372,7 @@
 
 ## Bounty Logbook Nov 19, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881119.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881119.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 19, 1788 — 見出し（ブロック 1701）
 
@@ -476,7 +476,7 @@
 
 ## Bounty Logbook Nov 20, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881120.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881120.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 20, 1788 — 見出し（ブロック 1711）
 
@@ -640,7 +640,7 @@
 
 ## Bounty Logbook Nov 21, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881121.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881121.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 21, 1788 — 見出し（ブロック 1727）
 
@@ -754,7 +754,7 @@
 
 ## Bounty Logbook Nov 22, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881122.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881122.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 22, 1788 — 見出し（ブロック 1738）
 
@@ -858,7 +858,7 @@
 
 ## Bounty Logbook Nov 23, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881123.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881123.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 23, 1788 — 見出し（ブロック 1748）
 
@@ -952,7 +952,7 @@
 
 ## Bounty Logbook Nov 24, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881124.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881124.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 24, 1788 — 見出し（ブロック 1757）
 
@@ -1036,7 +1036,7 @@
 
 ## Bounty Logbook Nov 25, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881125.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881125.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 25, 1788 — 見出し（ブロック 1765）
 
@@ -1170,7 +1170,7 @@
 
 ## Bounty Logbook Nov 26, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881126.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881126.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 26, 1788 — 見出し（ブロック 1778）
 
@@ -1234,7 +1234,7 @@
 
 ## Bounty Logbook Nov 27, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881127.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881127.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 27, 1788 — 見出し（ブロック 1784）
 
@@ -1348,7 +1348,7 @@
 
 ## Bounty Logbook Nov 28, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881128.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881128.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 28, 1788 — 見出し（ブロック 1795）
 
@@ -1452,7 +1452,7 @@
 
 ## Bounty Logbook Nov 29, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881129.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881129.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 29, 1788 — 見出し（ブロック 1805）
 
@@ -1546,7 +1546,7 @@
 
 ## Bounty Logbook Nov 30, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881130.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881130.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 30, 1788 — 見出し（ブロック 1814）
 

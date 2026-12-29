@@ -250,7 +250,7 @@
 
 ### 【版】Fränkel
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Pergamenos_Frankel.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Pergamenos_Frankel.gr.html</small>
 
 
 > ( M. Fränkel, Die Inschriften von Pergamon, Berlin, 1895, n. 269 ).
@@ -277,7 +277,7 @@ CIL III, Suppl., n. 7086 ; Fränkel, Die Inschriften von Pergamon, Berlin, 1895,
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Pergamenos_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Pergamenos_CIL.htm</small>
 
 
 > CIL III, Suppl., n. 7086 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -365,7 +365,7 @@ Migliorati, Cassio Dione e l'impero romano da Nerva ad Antonino Pio : alla luce 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Astypalaeensibus.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Astypalaeensibus.gr.html</small>
 
 
 > ( F. Hiller von Gaertringen, Inscriptiones Graecae, XII, 3, Berlin, 1898, n. 175 ).
@@ -390,7 +390,7 @@ Migliorati, Cassio Dione e l'impero romano da Nerva ad Antonino Pio : alla luce 
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Traiani1_bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Traiani1_bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 256, n. 83 ).
@@ -424,7 +424,7 @@ Firenze, 1941, p. 396 ; d'Orgeval, L'empereur Hadrien : Œuvre législative et a
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Traiani1_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Traiani1_CIL.htm</small>
 
 
 > CIL II, Suppl., n. 5368 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -576,7 +576,7 @@ AE 1984, n. 869 ; Oliver, Greek Constitutions of Early Roman Emperors from Inscr
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Epistula2_Bruns.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Epistula2_Bruns.gr.html</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, pp. 421-422, n. 196 ).
@@ -620,7 +620,7 @@ Wilcken, Aegyptische Urkunden aus den Königlichen Museen zu Berlin, Griechische
 
 ### 【版】Riccobono
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Epistula2_riccobono.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Epistula2_riccobono.gr.html</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 428-430, n. 78 ).
@@ -782,7 +782,7 @@ Curtius, Hermes, 4, 1870, pp. 178-181 ; Waddington, Fastes des provinces asiatiq
 
 ### 【版】Gir
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Atheniensi_Girard.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Atheniensi_Girard.gr.html</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 449-450, n. 13 ).
@@ -816,7 +816,7 @@ Kaiser, Das Römische Privatrecht, I, München, 1971, p. 687 ; Follet, Athènes 
 
 ### 【版】Miller
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Atheniensi_Miller.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Atheniensi_Miller.gr.html</small>
 
 
 > ( M. C. J. Miller, Inscriptiones Atticae : Supplementum..., VI, Chicago, 1992, n. 57 ).
@@ -840,7 +840,7 @@ Kaiser, Das Römische Privatrecht, I, München, 1971, p. 687 ; Follet, Athènes 
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Atheniensi_CIL.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Atheniensi_CIL.gr.html</small>
 
 
 > CIL III, Suppl., n. 12283 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1231,7 +1231,7 @@ Delamarre, Inscriptiones Graecae, XII, 7, Berlin, 1908, n. 242 ; Abbott & Johnso
 
 ### 【版】R
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Smyrnaeos_Riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Smyrnaeos_Riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 435-436, n. 82 ).
@@ -1274,7 +1274,7 @@ Smith, Opuscula ex itinere ipsius Turcico praecipue enata..., Rotterdam, 1716, p
 
 ### 【版】G
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Smyrnaeos_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Smyrnaeos_Girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 455-456, n. 15 ).
@@ -1307,7 +1307,7 @@ Smith, Opuscula ex itinere ipsius Turcico praecipue enata..., Rotterdam, 1716, p
 
 ### 【版】P
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Smyrnaeos_Petzl.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Smyrnaeos_Petzl.gr.html</small>
 
 
 > ( G. Petzl, Die Inschriften von Smyrna, Bonn, 1982-90, n. 597 ).
@@ -1365,7 +1365,7 @@ Smith, Opuscula ex itinere ipsius Turcico praecipue enata..., Rotterdam, 1716, p
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Smyrnaeos_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Smyrnaeos_CIL.htm</small>
 
 
 > CIL III, n. 411 ( Epigraphik Datenbank Clauss/Slaby ).

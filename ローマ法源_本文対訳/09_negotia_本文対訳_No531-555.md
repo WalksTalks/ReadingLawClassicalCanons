@@ -22,7 +22,7 @@
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Irenes_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Irenes_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 301-303, n. 95 ).
@@ -64,7 +64,7 @@ Gruter, Inscriptionum Romanarum Corpus absolutissimum, Heidelberg, 1602, p. 1081
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium1_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium1_CIL.htm</small>
 
 
 > CIL VI, n. 1585 a ( Epigraphik Datenbank Clauss/Slaby ).
@@ -99,7 +99,7 @@ Marini, Gli atti e monumenti de' fratelli Arvali, Roma, 1795, pp. 257 and 423 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Gymnasii_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Gymnasii_CIL.html</small>
 
 
 > CIL XIII, n. 5042 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -121,7 +121,7 @@ Muratori, Novus thesaurus veterum inscriptionum..., II, Milano, 1740, p. 1102 ; 
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Irenes_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Irenes_CIL.htm</small>
 
 
 > CIL VI, n. 10247 ( Epigraphik Datenbank Clauss/Slaby ).

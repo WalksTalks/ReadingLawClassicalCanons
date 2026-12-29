@@ -21,7 +21,7 @@
 
 ### 【版】Thulin
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexFrontinus1.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexFrontinus1.htm</small>
 
 
 > De agrorum qualitate ( Thulin, 1913 )
@@ -51,7 +51,7 @@
 
 ### 【版】本文（ラテン語）1
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Frontinus_corpus1.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Frontinus_corpus1.htm</small>
 
 
 > ( C. O. Thulin, Corpus Agrimensorum Romanorum, I, Leipzig, 1913 ).
@@ -81,7 +81,7 @@
 
 ### 【版】本文（ラテン語）2
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Frontinus_corpus2.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Frontinus_corpus2.htm</small>
 
 
 > ( C. O. Thulin, Corpus Agrimensorum Romanorum, I, Leipzig, 1913 ).
@@ -126,7 +126,7 @@
 
 ### 【版】本文（ラテン語）3
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Frontinus_corpus3.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Frontinus_corpus3.htm</small>
 
 
 > ( C. O. Thulin, Corpus Agrimensorum Romanorum, I, Leipzig, 1913 ).
@@ -211,7 +211,7 @@
 
 ### 【版】本文（ラテン語）4
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Frontinus_corpus4.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Frontinus_corpus4.htm</small>
 
 
 > ( C. O. Thulin, Corpus Agrimensorum Romanorum, I, Leipzig, 1913 ).
@@ -265,7 +265,7 @@
 
 ### 【版】Krohn
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexFrontinus.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexFrontinus.htm</small>
 
 
 > Latin text ( Krohn, 1922 )
@@ -280,7 +280,7 @@
 
 ### 【版】本文（ラテン語）
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Frontinus.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Frontinus.htm</small>
 
 
 > ( F. Krohn, de Aquaeductu urbis Romae, Leipzig, 1922 ).

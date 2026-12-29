@@ -22,7 +22,7 @@
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Liberatio_Arangio.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Liberatio_Arangio.gr.html</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 69-71, n. 26 ).
@@ -59,7 +59,7 @@ Kenyon, Greek Papyri in the British Museum, II, London, 1898, p. 212, n. 470 ; M
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Liberatio_Bruns.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Liberatio_Bruns.gr.html</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 361, n. 158 ).
@@ -141,7 +141,7 @@ Johnson, Martin & Hunt, Catalogue of the Greek and Latin Papyri in the John Ryla
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Pecunia_rei_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Pecunia_rei_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 303-304, n. 96 ) .
@@ -168,7 +168,7 @@ Tychsen & Heeren, Bibliothek der alten Litteratur und Kunst, X, Göttingen, 1794
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Pecunia_rei_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Pecunia_rei_CIL.htm</small>
 
 
 > CIL XIV, n. 2793 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -289,7 +289,7 @@ Grenfell & Hunt, The Oxyrhynchus Papyri, VI, London, 1908, n. 905 ; Frese, Aus d
 
 ### 【版】A
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Cretio_Valeriae_Arangio.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Cretio_Valeriae_Arangio.gr.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 181-182, n. 60 ).
@@ -322,7 +322,7 @@ De Ricci, RHD, 28, 1906, pp. 479 ss. ; Girard, RHD, 28, 1906, pp. 490 ss. ; Marc
 
 ### 【版】B
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Cretio_Valeriae_Bruns.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Cretio_Valeriae_Bruns.gr.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, pp. 319-320, n. 124 ).
@@ -369,7 +369,7 @@ De Ricci, RHD, 28, 1906, pp. 479 ss. ; Girard, RHD, 28, 1906, pp. 490 ss. ; Marc
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Cretio_Valeriae_Arangio.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Cretio_Valeriae_Arangio.gr.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 181-182, n. 60 ).
@@ -402,7 +402,7 @@ De Ricci, RHD, 28, 1906, pp. 479 ss. ; Girard, RHD, 28, 1906, pp. 490 ss. ; Marc
 
 ### 【版】DDBDP
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Cretio_Valeriae_DDBDP.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Cretio_Valeriae_DDBDP.gr.html</small>
 
 
 > M. Chr. 327 = CPL 214-215 = Jur. Pap. 26 ( Duke Data Bank of Documentary Papyri ).
@@ -690,7 +690,7 @@ Boak, JEA, 18, 1932, pp. 69-76 ; Solazzi, Atti R. Sc. Mor. Pol. Napoli, 55, 1933
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Codicilli_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Codicilli_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, p. 170, n. 56 ) .
@@ -712,7 +712,7 @@ Bulletin des Sciences, févr. 1827, p. 152 ; Orelli, Inscriptionum Latinarum amp
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Codicilli_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Codicilli_CIL.html</small>
 
 
 > CIL X, n. 7457 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1110,7 +1110,7 @@ Wace & Woodward, Annual of the British School at Athens, 18, 1911-12, pp. 139-14
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Donationis_Augustalibus_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Donationis_Augustalibus_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 119-120, n. 44 ).
@@ -1132,7 +1132,7 @@ Novell. lett. Fiorent., 1780, p. 599 ; Henzen & Orelli, Inscriptionum Latinarum 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium1_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium1_CIL.htm</small>
 
 
 > CIL VI, n. 1585 a ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1167,7 +1167,7 @@ Marini, Gli atti e monumenti de' fratelli Arvali, Roma, 1795, pp. 257 and 423 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Fabrum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Fabrum_CIL.htm</small>
 
 
 > CIL XI, n. 970 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1190,7 +1190,7 @@ Gruter, Inscriptionum Romanarum Corpus absolutissimum, Heidelberg, 1602, p. 1101
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Donationis_Augustalibus_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Donationis_Augustalibus_CIL.html</small>
 
 
 > CIL XIV, n. 367 ( Epigraphik Datenbank Clauss/Slaby ).

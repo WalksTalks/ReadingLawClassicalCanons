@@ -22,7 +22,7 @@
 
 ### 【版】Shipley
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexVelleiusPaterculus.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexVelleiusPaterculus.htm</small>
 
 
 > ~ Latin text : Shipley, 1924 ~ Liber I Liber II ~ English text : Shipley, 1924 ~ Book I Book II ~ French text : Hainsselin & Watelet, 1932 ~ Livre I Livre II Also see : Bibliotheca Augustana.
@@ -32,7 +32,7 @@
 
 ### 【版】本文（ラテン語）1
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/VelleiusPaterculus1.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/VelleiusPaterculus1.htm</small>
 
 
 > ( F. W. Shipley, Velleius Paterculus, Compendium of Roman History, London, 1924 ).

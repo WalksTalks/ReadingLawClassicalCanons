@@ -1506,7 +1506,7 @@ Probus, Hoc in volumine haec continentur M. Val. Probus de Notis Roma(norum) ex 
 
 ### 【版】Huschke
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Responsa/Pomponius_Huschke.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Responsa/Pomponius_Huschke.htm</small>
 
 
 > ( P. E. Huschke, Iurisprudentiae anteiustinianae quae supersunt, Leipzig, 1886, pp. 146-147 ).
@@ -1529,7 +1529,7 @@ Ferrandus, Arnoldi Ferroni... in posteriorem partem consuetudinum Burdegalensium
 
 ### 【版】Gir
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Responsa/Pomponii_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Responsa/Pomponii_Girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Textes de droit romain, I, Paris, 1967, p. 17, n. 2 ).
@@ -1832,7 +1832,7 @@ Meyer, ZSS, 42, 1921, pp. 42-57 ; Girard, Textes de droit romain, 6th ed., Paris
 
 ### 【版】Huschke
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Responsa/Iudiciis_Huschke.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Responsa/Iudiciis_Huschke.htm</small>
 
 
 > ( P. E. Huschke, Iurisprudentiae anteiustinianae quae supersunt, Leipzig, 1886, pp. 623-624 ).
@@ -1880,7 +1880,7 @@ Mommsen, Monatsberichte d. königl. Akad. d. Wiss. zu Berlin, 1879, pp. 501-518 
 
 ### 【版】Gir
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Responsa/Iudiciis_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Responsa/Iudiciis_Girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Textes de droit romain, I, Paris, 1967, pp. 458-459, n. 19 ).

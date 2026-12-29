@@ -22,7 +22,7 @@
 
 ### 【版】Clark
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexAgraria.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexAgraria.htm</small>
 
 
 > ~ Latin text : Clark, 1909 ~ Oratio Prima Oratio Secunda Oratio Tertia ~ French text : Nisard, 1840 ~ Discours I Discours II Discours III Also see : The Latin Library.
@@ -32,7 +32,7 @@
 
 ### 【版】本文（ラテン語）1
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Lege_Agraria1.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Lege_Agraria1.htm</small>
 
 
 > ( A. Clark, Cicero, Orationes, Oxford, 1909 ).
@@ -200,7 +200,7 @@
 
 ### 【版】本文（ラテン語）2
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Lege_Agraria2.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Lege_Agraria2.htm</small>
 
 
 > ( A. Clark, Cicero, Orationes, Oxford, 1909 ).
@@ -647,7 +647,7 @@
 
 ### 【版】本文（ラテン語）3
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Lege_Agraria3.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Lege_Agraria3.htm</small>
 
 
 > ( A. Clark, Cicero, Orationes, Oxford, 1909 ).
@@ -713,7 +713,7 @@
 
 ### 【版】Lesage
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexproArchia.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexproArchia.htm</small>
 
 
 > Latin text ( Lesage, 1854 )
@@ -733,7 +733,7 @@
 
 ### 【版】本文（ラテン語）
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/pro_archia_lat.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/pro_archia_lat.htm</small>
 
 
 > ( M. Lesage, Les auteurs latins expliqués d'après une méthode nouvelle, Paris, 1854 ).
@@ -959,7 +959,7 @@
 
 ### 【版】Clark
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexproBalbo.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexproBalbo.htm</small>
 
 
 > Latin text ( Clark, 1909 )
@@ -979,7 +979,7 @@
 
 ### 【版】本文（ラテン語）
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/pro_balbo.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/pro_balbo.htm</small>
 
 
 > ( A. Clark, Cicero, Orationes, Oxford, 1909 ).

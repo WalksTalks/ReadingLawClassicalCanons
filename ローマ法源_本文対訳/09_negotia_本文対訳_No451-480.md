@@ -22,7 +22,7 @@
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Ouassel_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Ouassel_Girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 573-575, n. 3 ).
@@ -50,7 +50,7 @@ AE 1892, n. 90 and 124 ; Cagnat, RA, 19, 1892, p. 399 / 20, p. 148 ; Carton, RA,
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Metallis2_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Metallis2_CIL.htm</small>
 
 
 > CIL II, n. 5181 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -72,7 +72,7 @@ Soromenho, La table de bronze d'Aljustrel, Lisbonne, 1876 ; Giraud, JS, 1877, pp
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Ouassel_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Ouassel_CIL.html</small>
 
 
 > CIL VIII, Suppl. IV, n. 26416 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -157,7 +157,7 @@ Römer, The Oxyrhynchus Papyri, XLIX, London, 1982, n. 3500 ; RHD, 61, 1983, pp.
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Gymnasii_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Gymnasii_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 304-305, n. 97 ).
@@ -179,7 +179,7 @@ Muratori, Novus thesaurus veterum inscriptionum..., II, Milano, 1740, p. 1102 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium1_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium1_CIL.htm</small>
 
 
 > CIL VI, n. 1585 a ( Epigraphik Datenbank Clauss/Slaby ).
@@ -214,7 +214,7 @@ Marini, Gli atti e monumenti de' fratelli Arvali, Roma, 1795, pp. 257 and 423 ; 
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Gymnasii_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Gymnasii_CIL.html</small>
 
 
 > CIL XIII, n. 5042 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -543,7 +543,7 @@ Viereck & Zucker, Aegyptische Urkunden aus den Königlichen Museen zu Berlin, Gr
 
 ### 【版】Cagnat
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Zraia_Cagnat.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Zraia_Cagnat.gr.htm</small>
 
 
 > ( R. Cagnat, Étude historique sur les impôts indirects chez les Romains..., Paris, 1882, pp. 113-115 ).
@@ -830,7 +830,7 @@ Renier, Inscriptions romaines de l'Algérie..., Paris, 1855-86, p. 502, n. 4111 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Zraia_Cagnat.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Zraia_Cagnat.gr.htm</small>
 
 
 > ( R. Cagnat, Étude historique sur les impôts indirects chez les Romains..., Paris, 1882, pp. 113-115 ).
@@ -1117,7 +1117,7 @@ Renier, Inscriptions romaines de l'Algérie..., Paris, 1855-86, p. 502, n. 4111 
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Zraia_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Zraia_CIL.htm</small>
 
 
 > CIL VIII, n. 4508 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1174,7 +1174,7 @@ Brashear, Aegyptische Urkunden aus den Königlichen Museen zu Berlin, Griechisch
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Cornicinum_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Cornicinum_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 97-99, n. 34 ).
@@ -1206,7 +1206,7 @@ Renier, Inscriptions romaines de l'Algérie..., Paris, 1855, p. 15, n. 70 ; Henz
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium1_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium1_CIL.htm</small>
 
 
 > CIL VI, n. 1585 a ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1241,7 +1241,7 @@ Marini, Gli atti e monumenti de' fratelli Arvali, Roma, 1795, pp. 257 and 423 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Gymnasii_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Gymnasii_CIL.html</small>
 
 
 > CIL XIII, n. 5042 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1263,7 +1263,7 @@ Muratori, Novus thesaurus veterum inscriptionum..., II, Milano, 1740, p. 1102 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Consecrato_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Consecrato_CIL.html</small>
 
 
 > CIL XIV, n. 4570 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1286,7 +1286,7 @@ CIL XIV, n. 4570 ; Calza, NSc, 1921, pp. 235-240 ; AE 1922, n. 93 ; Wickert, Abh
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Cornicinum_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Cornicinum_CIL.html</small>
 
 
 > CIL VIII, n. 2557 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1441,7 +1441,7 @@ Grenfell & Hunt, The Oxyrhynchus Papyri, XIV, London, 1920, n. 1707 ; Segrè, Ci
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Consecrato_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Consecrato_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 231-232, n. 76 ).
@@ -1463,7 +1463,7 @@ CIL XIV, n. 4570 ; Calza, NSc, 1921, pp. 235-240 ; AE 1922, n. 93 ; Wickert, Abh
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium1_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium1_CIL.htm</small>
 
 
 > CIL VI, n. 1585 a ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1498,7 +1498,7 @@ Marini, Gli atti e monumenti de' fratelli Arvali, Roma, 1795, pp. 257 and 423 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Gymnasii_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Gymnasii_CIL.html</small>
 
 
 > CIL XIII, n. 5042 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1520,7 +1520,7 @@ Muratori, Novus thesaurus veterum inscriptionum..., II, Milano, 1740, p. 1102 ; 
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Consecrato_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Consecrato_CIL.html</small>
 
 
 > CIL XIV, n. 4570 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1607,7 +1607,7 @@ Preisigke, Sammelbuch griechischer Urkunden aus Aegypten, I, Strassburg-Berlin, 
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Emptio_areae_Bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Emptio_areae_Bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 363, n. 160 ).
@@ -1639,7 +1639,7 @@ Reinesius, Syntagma inscriptionum antiquarum cumprimis Romae veteris..., Leipzig
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Emptio_areae_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Emptio_areae_CIL.htm</small>
 
 
 > CIL VI, n. 10233 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1734,7 +1734,7 @@ Grenfell & Hunt, The Oxyrhynchus Papyri, VII, London, 1910, n. 1030 ; Ziemann, D
 
 ### 【版】Ar
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Emancipatio_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Emancipatio_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 31-33, n. 14 ).
@@ -1759,7 +1759,7 @@ Mitteis, Leipziger Jurist. Dekanatsprogramm, Leipzig, 1912, pp. 12 ss. ; de Fran
 
 ### 【版】DDDBP
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Emancipatio_DDBDP.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Emancipatio_DDBDP.htm</small>
 
 
 > ChLA XII, 521 = CPL 206 = Jur. Pap. 9 ( Duke Data Bank of Documentary Papyri ).

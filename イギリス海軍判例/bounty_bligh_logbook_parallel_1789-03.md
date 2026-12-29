@@ -10,7 +10,7 @@
 
 ## Bounty Logbook Mar 1, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890301.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890301.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 1, 1789 — 見出し（ブロック 2655）
 
@@ -86,7 +86,7 @@ Hahoonah | Taawautee | Omootoo
 
 ## Bounty Logbook Mar 2, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890302.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890302.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 2, 1789 — 見出し（ブロック 2661）
 
@@ -200,7 +200,7 @@ Hahoonah | Taawautee | Omootoo
 
 ## Bounty Logbook Mar 3, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890303.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890303.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 3, 1789 — 見出し（ブロック 2672）
 
@@ -304,7 +304,7 @@ Hahoonah | Taawautee | Omootoo
 
 ## Bounty Logbook Mar 4, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890304.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890304.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 4, 1789 — 見出し（ブロック 2682）
 
@@ -418,7 +418,7 @@ Hahoonah | Taawautee | Omootoo
 
 ## Bounty Logbook Mar 5, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890305.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890305.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 5, 1789 — 見出し（ブロック 2693）
 
@@ -532,7 +532,7 @@ Hahoonah | Taawautee | Omootoo
 
 ## Bounty Logbook Mar 6, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890306.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890306.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 6, 1789 — 見出し（ブロック 2704）
 
@@ -646,7 +646,7 @@ Hahoonah | Taawautee | Omootoo
 
 ## Bounty Logbook Mar 7, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890307.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890307.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 7, 1789 — 見出し（ブロック 2715）
 
@@ -730,7 +730,7 @@ Hahoonah | Taawautee | Omootoo
 
 ## Bounty Logbook Mar 8, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890308.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890308.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 8, 1789 — 見出し（ブロック 2723）
 
@@ -804,7 +804,7 @@ Hahoonah | Taawautee | Omootoo
 
 ## Bounty Logbook Mar 9, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890309.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890309.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 9, 1789 — 見出し（ブロック 2730）
 
@@ -878,7 +878,7 @@ Hahoonah | Taawautee | Omootoo
 
 ## Bounty Logbook Mar 10, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890310.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890310.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 10, 1789 — 見出し（ブロック 2737）
 
@@ -1026,7 +1026,7 @@ no terow }......2000
 
 ## Bounty Logbook Mar 11, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890311.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890311.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 11, 1789 — 見出し（ブロック 2748）
 
@@ -1110,7 +1110,7 @@ no terow }......2000
 
 ## Bounty Logbook Mar 12, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890312.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890312.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 12, 1789 — 見出し（ブロック 2756）
 
@@ -1164,7 +1164,7 @@ no terow }......2000
 
 ## Bounty Logbook Mar 13, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890313.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890313.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 13, 1789 — 見出し（ブロック 2761）
 
@@ -1398,7 +1398,7 @@ no terow }......2000
 
 ## Bounty Logbook Mar 14, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890314.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890314.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 14, 1789 — 見出し（ブロック 2784）
 
@@ -1502,7 +1502,7 @@ no terow }......2000
 
 ## Bounty Logbook Mar 15, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890315.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890315.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 15, 1789 — 見出し（ブロック 2794）
 
@@ -1596,7 +1596,7 @@ no terow }......2000
 
 ## Bounty Logbook Mar 16, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890316.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890316.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 16, 1789 — 見出し（ブロック 2803）
 
@@ -1670,7 +1670,7 @@ no terow }......2000
 
 ## Bounty Logbook Mar 17, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890317.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890317.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 17, 1789 — 見出し（ブロック 2810）
 
@@ -1734,7 +1734,7 @@ no terow }......2000
 
 ## Bounty Logbook Mar 18, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890318.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890318.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 18, 1789 — 見出し（ブロック 2816）
 
@@ -1818,7 +1818,7 @@ no terow }......2000
 
 ## Bounty Logbook Mar 19, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890319.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890319.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 19, 1789 — 見出し（ブロック 2824）
 
@@ -1982,7 +1982,7 @@ no terow }......2000
 
 ## Bounty Logbook Mar 20, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890320.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890320.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 20, 1789 — 見出し（ブロック 2840）
 
@@ -2066,7 +2066,7 @@ no terow }......2000
 
 ## Bounty Logbook Mar 21, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890321.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890321.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 21, 1789 — 見出し（ブロック 2848）
 
@@ -2140,7 +2140,7 @@ no terow }......2000
 
 ## Bounty Logbook Mar 22, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890322.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890322.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 22, 1789 — 見出し（ブロック 2855）
 
@@ -2214,7 +2214,7 @@ no terow }......2000
 
 ## Bounty Logbook Mar 23, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890323.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890323.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 23, 1789 — 見出し（ブロック 2862）
 
@@ -2388,7 +2388,7 @@ no terow }......2000
 
 ## Bounty Logbook Mar 24, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890324.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890324.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 24, 1789 — 見出し（ブロック 2879）
 
@@ -2472,7 +2472,7 @@ no terow }......2000
 
 ## Bounty Logbook Mar 25, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890325.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890325.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 25, 1789 — 見出し（ブロック 2887）
 
@@ -2546,7 +2546,7 @@ no terow }......2000
 
 ## Bounty Logbook Mar 26, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890326.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890326.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 26, 1789 — 見出し（ブロック 2894）
 
@@ -2640,7 +2640,7 @@ no terow }......2000
 
 ## Bounty Logbook Mar 27, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890327.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890327.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 27, 1789 — 見出し（ブロック 2903）
 
@@ -2734,7 +2734,7 @@ no terow }......2000
 
 ## Bounty Logbook Mar 28, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890328.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890328.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 28, 1789 — 見出し（ブロック 2912）
 
@@ -2798,7 +2798,7 @@ no terow }......2000
 
 ## Bounty Logbook Mar 29, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890329.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890329.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 29, 1789 — 見出し（ブロック 2918）
 
@@ -2872,7 +2872,7 @@ no terow }......2000
 
 ## Bounty Logbook Mar 30, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890330.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890330.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 30, 1789 — 見出し（ブロック 2925）
 
@@ -2956,7 +2956,7 @@ no terow }......2000
 
 ## Bounty Logbook Mar 31, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890331.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log890331.html>（⚠️海外サイト）
 
 ### Bounty Logbook Mar 31, 1789 — 見出し（ブロック 2933）
 

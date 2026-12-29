@@ -115,7 +115,7 @@ Viereck & Zucker, Aegyptische Urkunden aus den Königlichen Museen zu Berlin, Gr
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Arae_Narbonensis_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Arae_Narbonensis_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 227-229, n. 73 ).
@@ -152,7 +152,7 @@ Gruter, Inscriptionum Romanarum Corpus absolutissimum, Heidelberg, 1602, p. 229 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Arae_Narbonensis_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Arae_Narbonensis_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 227-229, n. 73 ).
@@ -189,7 +189,7 @@ Gruter, Inscriptionum Romanarum Corpus absolutissimum, Heidelberg, 1602, p. 229 
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Arae_Narbonensis_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Arae_Narbonensis_CIL.html</small>
 
 
 > CIL XII, n. 4333 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -292,7 +292,7 @@ Grenfell & Hunt, The Oxyrhynchus Papyri, IV, London, 1904, n. 721 ; Wenger, Die 
 
 ### 【版】Abbott
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_honorarius2_Abbott.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_honorarius2_Abbott.htm</small>
 
 
 > ( Abbott & Johnson, Municipal Administration in the Roman Empire, Princeton, 1926, p. 342, n. 41 ).
@@ -314,7 +314,7 @@ Evans, Antiquarian researches in Illyricum, Westminster, 1883, p. 12 ; Hübner, 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
 
 
 > CIL II, n. 5042 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -336,7 +336,7 @@ Hübner, Hermes, 3, 1868, pp. 283-289 ; CIL II (1869), n. 5042 = Suppl., 5406 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Sententia_arbitri_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Sententia_arbitri_CIL.htm</small>
 
 
 > CIL IX, n. 2827 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -358,7 +358,7 @@ Caraba, Bull. arch. Napol., 1, 1853, p. 180 ; Mommsen, Abhandl. der sächsischen
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Laudatio_murdiae_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Laudatio_murdiae_CIL.htm</small>
 
 
 > CIL VI, n. 10230 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -380,7 +380,7 @@ Winckelmann, Storia delle arti del disegno, Roma, 1784, pp. 200 ss. ; Rudorff, A
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Opera_publica_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Opera_publica_CIL.htm</small>
 
 
 > CIL VI, n. 40904 a ( Epigraphik Datenbank Clauss/Slaby ).
@@ -402,7 +402,7 @@ Mommsen, EE, II (1875), pp. 199 ss. ; CIL VI, n. 3824 = 31603 = 40904 a = CIL I2
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Furfensibus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Furfensibus_CIL.htm</small>
 
 
 > CIL IX, n. 3513 = CIL I2, n. 756 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -424,7 +424,7 @@ Ritschl, Priscae Latinitatis Monumenta Epigraphica, Berlin, 1862, Tab. LXXXII ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum2_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum2_AE.htm</small>
 
 
 > AE 1916, n. 60 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -446,7 +446,7 @@ NSc, 1915, p. 139 ; AE 1916, n. 60 ; Abbott & Johnson, Municipal Administration 
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_honorarius2_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_honorarius2_CIL.htm</small>
 
 
 > CIL III, n. 1741 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -477,7 +477,7 @@ Evans, Antiquarian researches in Illyricum, Westminster, 1883, p. 12 ; Hübner, 
 
 ### 【版】Abbott
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_sepulcralis1_Abbott.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_sepulcralis1_Abbott.htm</small>
 
 
 > ( Abbott & Johnson, Municipal Administration in the Roman Empire, Princeton, 1926, p. 342, n. 42 ).
@@ -499,7 +499,7 @@ Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-1916, n. 1977 ; Mommsen, Le
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
 
 
 > CIL II, n. 5042 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -521,7 +521,7 @@ Hübner, Hermes, 3, 1868, pp. 283-289 ; CIL II (1869), n. 5042 = Suppl., 5406 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Sententia_arbitri_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Sententia_arbitri_CIL.htm</small>
 
 
 > CIL IX, n. 2827 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -543,7 +543,7 @@ Caraba, Bull. arch. Napol., 1, 1853, p. 180 ; Mommsen, Abhandl. der sächsischen
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Laudatio_murdiae_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Laudatio_murdiae_CIL.htm</small>
 
 
 > CIL VI, n. 10230 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -565,7 +565,7 @@ Winckelmann, Storia delle arti del disegno, Roma, 1784, pp. 200 ss. ; Rudorff, A
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Opera_publica_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Opera_publica_CIL.htm</small>
 
 
 > CIL VI, n. 40904 a ( Epigraphik Datenbank Clauss/Slaby ).
@@ -587,7 +587,7 @@ Mommsen, EE, II (1875), pp. 199 ss. ; CIL VI, n. 3824 = 31603 = 40904 a = CIL I2
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Furfensibus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Furfensibus_CIL.htm</small>
 
 
 > CIL IX, n. 3513 = CIL I2, n. 756 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -609,7 +609,7 @@ Ritschl, Priscae Latinitatis Monumenta Epigraphica, Berlin, 1862, Tab. LXXXII ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum2_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum2_AE.htm</small>
 
 
 > AE 1916, n. 60 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -631,7 +631,7 @@ NSc, 1915, p. 139 ; AE 1916, n. 60 ; Abbott & Johnson, Municipal Administration 
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_sepulcralis1_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_sepulcralis1_CIL.htm</small>
 
 
 > CIL III, n. 5232 ( Epigraphik Datenbank Clauss/Slaby ).

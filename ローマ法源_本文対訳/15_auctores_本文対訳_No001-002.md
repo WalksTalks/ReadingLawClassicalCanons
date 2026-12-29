@@ -22,7 +22,7 @@
 
 ### 【版】Clark
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexproCaecina.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexproCaecina.htm</small>
 
 
 > Latin text ( Clark, 1918 )
@@ -42,7 +42,7 @@
 
 ### 【版】本文（ラテン語）
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/pro_caecina.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/pro_caecina.htm</small>
 
 
 > ( A. Clark, Cicero, Orationes, Oxford, 1918 ).
@@ -473,7 +473,7 @@
 
 ### 【版】Lesage
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexproManilia.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexproManilia.htm</small>
 
 
 > Latin text ( Lesage, 1854 )
@@ -493,7 +493,7 @@
 
 ### 【版】本文（ラテン語）
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/pro_manilia_lat.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/pro_manilia_lat.htm</small>
 
 
 > ( M. Lesage, Les auteurs latins expliqués d'après une méthode nouvelle, Paris, 1854 ).

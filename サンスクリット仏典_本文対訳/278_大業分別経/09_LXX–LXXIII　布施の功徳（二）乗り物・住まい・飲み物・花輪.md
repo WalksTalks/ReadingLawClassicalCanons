@@ -4,7 +4,7 @@
 |---|---|
 | 目録番号 | 278（Mahakarmavibhanga） |
 | GRETIL ファイル | sa_mahAkarmavibhaGga.xml |
-| URL | https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mahAkarmavibhaGga.xml |
+| URL | ⚠️海外サイト：https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mahAkarmavibhaGga.xml |
 | 底本 | Sylvain Lévi ed., *Mahā-karmavibhaṅga (La grande classification des actes) et Karmavibhaṅgopadeśa*, Paris 1932, pp. 21–105（工藤順之 2004 の新校訂も参照） |
 | 範囲 | 抽出本文の 231–262 行 |
 | 取得元 | GRETIL の GitHub 公開ミラー（2026年2月時点） |

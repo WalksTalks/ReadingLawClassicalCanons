@@ -22,7 +22,7 @@
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Emptio_servorum_Bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Emptio_servorum_Bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, pp. 332-334, n. 134 ).
@@ -294,7 +294,7 @@ De Petra, NSc, 1887, pp. 415-420 ; AE 1888, n. 19 ; Alibrandi, BIDR, 1, 1888, pp
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
 
 
 > CIL II, n. 5042 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -316,7 +316,7 @@ Hübner, Hermes, 3, 1868, pp. 283-289 ; CIL II (1869), n. 5042 = Suppl., 5406 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Minuciorum_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Minuciorum_CIL.html</small>
 
 
 > CIL V, n. 7749 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -338,7 +338,7 @@ Serra, Mem. Accad. imper. Genova, 2, 1809, pp. 89 ss. ; Rudorff, Q. et M. Minuci
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Nomen_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Nomen_CIL.html</small>
 
 
 > CIL XIV, n. 3471 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -360,7 +360,7 @@ Zdekauer, Bull.Inst., 1882, pp. 252 ss. ; CIL XIV (1887), n. 3471 ; Peltier, De 
 
 ### 【版】AE
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Emptio_servorum_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Emptio_servorum_AE.htm</small>
 
 
 > AE 1888, n. 19 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -875,7 +875,7 @@ Arangio-Ruiz & Pugliese Carratelli, PdelP, 10, 1955, pp. 470 ss. ; Catalano & Ga
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Obligatio_praediorum_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Obligatio_praediorum_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, p. 383, n. 118 ).
@@ -897,7 +897,7 @@ Gruter, Inscriptionum Romanarum Corpus absolutissimum, Heidelberg, 1602, p. 1100
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Fideicommissaria_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Fideicommissaria_CIL.htm</small>
 
 
 > CIL VI, n. 29791 = ILS 6034 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -919,7 +919,7 @@ Friedemann & Seebode, Miscellanea maximam partem critica, I, 4, Hildesheim, 1822
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium_CIL.htm</small>
 
 
 > CIL IV, n. 807 = ILS 6036 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -941,7 +941,7 @@ CIL IV, n. 807 ; Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-1916, n. 6
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Obligatio_praediorum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Obligatio_praediorum_CIL.htm</small>
 
 
 > CIL XI, n. 419 = ILS 6663 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1051,7 +1051,7 @@ Grenfell & Hunt, The Oxyrhynchus Papyri, II, London, 1899, n. 372 ; Moulton & Mi
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Emptio_equi_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Emptio_equi_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 436-437, n. 136 ).
@@ -1073,7 +1073,7 @@ Papiri greci e latini, VI, Firenze, 1920, n. 729 ; Meyer, ZVRW, 39, 1921, p. 255
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
 
 
 > CIL II, n. 5042 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1095,7 +1095,7 @@ Hübner, Hermes, 3, 1868, pp. 283-289 ; CIL II (1869), n. 5042 = Suppl., 5406 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Minuciorum_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Minuciorum_CIL.html</small>
 
 
 > CIL V, n. 7749 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1117,7 +1117,7 @@ Serra, Mem. Accad. imper. Genova, 2, 1809, pp. 89 ss. ; Rudorff, Q. et M. Minuci
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Nomen_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Nomen_CIL.html</small>
 
 
 > CIL XIV, n. 3471 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1139,7 +1139,7 @@ Zdekauer, Bull.Inst., 1882, pp. 252 ss. ; CIL XIV (1887), n. 3471 ; Peltier, De 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Domus_locandae_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Domus_locandae_CIL.htm</small>
 
 
 > CIL IV, n. 138 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1171,7 +1171,7 @@ Romanelli, Viaggio a Pompei ea Pesto e di ritorno ad Ercolano ed a Pozzuoli, I, 
 
 ### 【版】DDBDP
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Emptio_equi_DDBDP.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Emptio_equi_DDBDP.htm</small>
 
 
 > ChLA XXV, 782 = PSI VI, 729 = FIRA III, 136 = CPL 186 ( DDBDP ).
@@ -1207,7 +1207,7 @@ Papiri greci e latini, VI, Firenze, 1920, n. 729 ; Meyer, ZVRW, 39, 1921, p. 255
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 454-455, n. 144 ).
@@ -1229,7 +1229,7 @@ CIL IV, n. 807 ; Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-1916, n. 6
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Fideicommissaria_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Fideicommissaria_CIL.htm</small>
 
 
 > CIL VI, n. 29791 = ILS 6034 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1251,7 +1251,7 @@ Friedemann & Seebode, Miscellanea maximam partem critica, I, 4, Hildesheim, 1822
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium_CIL.htm</small>
 
 
 > CIL IV, n. 807 = ILS 6036 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1282,7 +1282,7 @@ CIL IV, n. 807 ; Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-1916, n. 6
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Domus_locandae_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Domus_locandae_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 453-454, n. 143 ).
@@ -1319,7 +1319,7 @@ Romanelli, Viaggio a Pompei ea Pesto e di ritorno ad Ercolano ed a Pozzuoli, I, 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
 
 
 > CIL II, n. 5042 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1341,7 +1341,7 @@ Hübner, Hermes, 3, 1868, pp. 283-289 ; CIL II (1869), n. 5042 = Suppl., 5406 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Minuciorum_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Minuciorum_CIL.html</small>
 
 
 > CIL V, n. 7749 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1363,7 +1363,7 @@ Serra, Mem. Accad. imper. Genova, 2, 1809, pp. 89 ss. ; Rudorff, Q. et M. Minuci
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Nomen_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Nomen_CIL.html</small>
 
 
 > CIL XIV, n. 3471 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1385,7 +1385,7 @@ Zdekauer, Bull.Inst., 1882, pp. 252 ss. ; CIL XIV (1887), n. 3471 ; Peltier, De 
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Domus_locandae_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Domus_locandae_CIL.htm</small>
 
 
 > CIL IV, n. 138 ( Epigraphik Datenbank Clauss/Slaby ).

@@ -197,7 +197,7 @@ Kenyon, Greek Papyri in the British Museum, III, London, 1907, n. 948 r ; Ashbur
 
 ### 【版】Ar
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Professio_legitimae_Arangio.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Professio_legitimae_Arangio.gr.html</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 186-190, n. 63 ).
@@ -251,7 +251,7 @@ Hunt, The Oxyrhynchus Papyri, VIII, London, 1911, n. 1114 ; Mitteis, ZSS, 32, 19
 
 ### 【版】DDDBP
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Professio_legitimae_DDBDP.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Professio_legitimae_DDBDP.gr.html</small>
 
 
 > P. Oxy. VIII, 1114 = Sel. Pap. II, 326 = ChLA III, 216 = CPL 217 ( DDBDP ).
@@ -455,7 +455,7 @@ Grenfell & Hunt, The Oxyrhynchus Papyri, XIV, London, 1920, n. 1699 ; Pintaudi, 
 
 ### 【版】Ar
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Professio_legitimi_Arangio.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Professio_legitimi_Arangio.gr.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 3-5, n. 1 ).
@@ -484,7 +484,7 @@ Guéraud, EPap, 6, 1940, pp. 21 ss. ; Arangio-Ruiz, FIRA III, Firenze, 1943, pp.
 
 ### 【版】DDDBP
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Professio_legitimi_DDBDP.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Professio_legitimi_DDBDP.gr.html</small>
 
 
 > SB VI, 9200 = CPL 163 ( Duke Data Bank of Documentary Papyri ).
@@ -573,7 +573,7 @@ Mees, Organisationsformen römischer Töpfer-Manufakturen am Beispiel von Arezzo
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Declaratio_Arangio.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Declaratio_Arangio.gr.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 184-186, n. 62 ).
@@ -620,7 +620,7 @@ Grenfell & Hunt, The Amherst Papyri, Being an Account of the Greek Papyri in the
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Declaratio_Bruns.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Declaratio_Bruns.gr.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, pp. 320-321, n. 125 ).
@@ -727,7 +727,7 @@ Hunt & Grenfell, New Classical Fragments and Other Greek and Latin Papyri, Oxfor
 
 ### 【版】A
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Petitio_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Petitio_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 66-67, n. 24 ).
@@ -770,7 +770,7 @@ Grenfell & Hunt, The Oxyrhynchus Papyri, IV, London, 1904, n. 720 ; Mitteis, ZSS
 
 ### 【版】B
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Petitio_Bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Petitio_Bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 421, n. 195 ).
@@ -813,7 +813,7 @@ Grenfell & Hunt, The Oxyrhynchus Papyri, IV, London, 1904, n. 720 ; Mitteis, ZSS
 
 ### 【版】DDDBP
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Petitio_DDBDP.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Petitio_DDBDP.htm</small>
 
 
 > ChLA IV, 269 = P. Oxy. IV, 720 = M. Chr. 324 = CPL 205 = Jur. Pap. 13 ( DDBDP ).
@@ -872,7 +872,7 @@ Vitelli, Papiri greco-egizii, Papiri Fiorentini, I, Milano, 1906, n. 19 ; Schneb
 
 ### 【版】Ar
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Agnitio_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Agnitio_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 182-184, n. 61 ).
@@ -914,7 +914,7 @@ Eger, ZSS, 32, 1911, pp. 378 ss. ; Lewald, ZSS, 33, 1912, p. 631 ; Mitteis, ZSS,
 
 ### 【版】DDDBP
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Agnitio_DDBDP.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Agnitio_DDBDP.htm</small>
 
 
 > ChLA XI, 486 = SB I, 1010 = CPL 216 = Jur. Pap. 27 ( DDBDP ) .

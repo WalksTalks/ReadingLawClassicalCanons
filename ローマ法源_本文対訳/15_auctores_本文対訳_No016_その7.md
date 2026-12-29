@@ -15,7 +15,7 @@
 
 ### 【版】本文（ラテン語）4
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/serv8.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/serv8.htm</small>
 
 
 > Servii Grammatici in Vergilii Aeneidos : Lib. 8 ( Thilo )

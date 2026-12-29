@@ -10,7 +10,7 @@
 
 ## Bounty Logbook Nov 1, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881101.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881101.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 1, 1788 — 見出し（ブロック 1442）
 
@@ -334,7 +334,7 @@
 
 ## Bounty Logbook Nov 2, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881102.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881102.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 2, 1788 — 見出し（ブロック 1474）
 
@@ -458,7 +458,7 @@
 
 ## Bounty Logbook Nov 3, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881103.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881103.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 3, 1788 — 見出し（ブロック 1486）
 
@@ -612,7 +612,7 @@
 
 ## Bounty Logbook Nov 4, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881104.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881104.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 4, 1788 — 見出し（ブロック 1501）
 
@@ -826,7 +826,7 @@
 
 ## Bounty Logbook Nov 5, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881105.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881105.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 5, 1788 — 見出し（ブロック 1522）
 
@@ -970,7 +970,7 @@
 
 ## Bounty Logbook Nov 6, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881106.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881106.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 6, 1788 — 見出し（ブロック 1536）
 
@@ -1114,7 +1114,7 @@
 
 ## Bounty Logbook Nov 7, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881107.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881107.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 7, 1788 — 見出し（ブロック 1550）
 
@@ -1208,7 +1208,7 @@
 
 ## Bounty Logbook Nov 8, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881108.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881108.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 8, 1788 — 見出し（ブロック 1559）
 
@@ -1332,7 +1332,7 @@
 
 ## Bounty Logbook Nov 9, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881109.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881109.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 9, 1788 — 見出し（ブロック 1571）
 
@@ -1556,7 +1556,7 @@
 
 ## Bounty Logbook Nov 10, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881110.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881110.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 10, 1788 — 見出し（ブロック 1593）
 
@@ -1640,7 +1640,7 @@
 
 ## Bounty Logbook Nov 11, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881111.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881111.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 11, 1788 — 見出し（ブロック 1601）
 
@@ -1774,7 +1774,7 @@
 
 ## Bounty Logbook Nov 12, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881112.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881112.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 12, 1788 — 見出し（ブロック 1614）
 
@@ -1868,7 +1868,7 @@
 
 ## Bounty Logbook Nov 13, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881113.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881113.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 13, 1788 — 見出し（ブロック 1623）
 
@@ -2010,7 +2010,7 @@ Towtow....................Servants
 
 ## Bounty Logbook Nov 14, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881114.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881114.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 14, 1788 — 見出し（ブロック 1636）
 
@@ -2094,7 +2094,7 @@ Towtow....................Servants
 
 ## Bounty Logbook Nov 15, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881115.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881115.html>（⚠️海外サイト）
 
 ### Bounty Logbook Nov 15, 1788 — 見出し（ブロック 1644）
 

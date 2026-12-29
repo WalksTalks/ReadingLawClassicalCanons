@@ -103,7 +103,7 @@ Grenfell & Hunt, The Oxyrhynchus Papyri, VI, London, 1908, n. 888 ; Mitteis, Gru
 
 ### 【版】Riccobono
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/XVvirum_riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/XVvirum_riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 329-330, n. 62 ).
@@ -131,7 +131,7 @@ Munter, Berichten van Napels en Sicilie : Byeen verzameld op eene reis gedaan in
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/XVvirum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/XVvirum_CIL.htm</small>
 
 
 > CIL X, n. 3698 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -190,7 +190,7 @@ Rea, The Oxyrhynchus Papyri, XXXIV, London, 1968, n. 2704 ; Girard & Senn, Les l
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Aurelium1_bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Aurelium1_bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, pp. 264-265, n. 92 ).
@@ -218,7 +218,7 @@ Grenfell & Hunt, The Amherst Papyri, Being an Account of the Greek Papyri in the
 
 ### 【版】DDBDP
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Aurelium1_DDBDP.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Aurelium1_DDBDP.htm</small>
 
 
 > P. Amh. II, 27 ( Duke Data Bank of Documentary Papyri ).
@@ -421,7 +421,7 @@ Wilhelm, BCH, 16, 1892, p. 102 ; Dittenberger et al., Sylloge inscriptionum grae
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Ordo_Girard.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Ordo_Girard.html</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 396-398, n. 12 ).
@@ -499,7 +499,7 @@ Poulle, Recueil des notices et mémoires de la Société archéologique du dépa
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Ordo_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Ordo_CIL.html</small>
 
 
 > CIL VIII, n. 17896 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -639,7 +639,7 @@ Hunt, The Oxyrhynchus Papyri, XVII, London, 1927, n. 2106 ; Hunt & Edgar, Select
 
 ### 【版】Kirchner
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Proconsulis2_.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Proconsulis2_.gr.html</small>
 
 
 > ( J. Kirchner, Inscriptiones Graecae II et III, I, Berlin, 1913-16, n. 1123 ).
@@ -667,7 +667,7 @@ Kirchner, Inscriptiones Graecae II et III, I, Berlin, 1913-16, n. 1123 ; Sironen
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/maximum_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/maximum_CIL.html</small>
 
 
 > p. 820 1913 1915 1919 1924 1933 2208 2209 2210 2328 CIL III, p. 820 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -745,7 +745,7 @@ Firenze, 1941, p. 398 ; Guarducci, Inscriptiones Creticae, III, Roma, 1942, n. 6
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Diocletiani_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Diocletiani_CIL.html</small>
 
 
 > CIL III, Suppl., n. 12134 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -768,7 +768,7 @@ Boeckh et al., Corpus Inscriptionum Graecarum, Berlin, 1828-77, n. 356 ; CIL III
 
 ### 【版】Sironen
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Proconsulis1_.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Proconsulis1_.gr.html</small>
 
 
 > ( E. Sironen, Inscriptiones Graecae II et III, V, Berlin, 2008, n. 13250 ).

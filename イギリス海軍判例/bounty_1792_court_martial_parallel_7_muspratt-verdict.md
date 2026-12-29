@@ -10,7 +10,7 @@
 
 ## 第1部　弁護：水夫ウィリアム・マスプラット（9月17日）
 
-〔出典：https://whalesite.org/pitcairn/fatefulvoyage/trial/trialQMuspratt.html〕
+〔出典：<https://whalesite.org/pitcairn/fatefulvoyage/trial/trialQMuspratt.html>（⚠️海外サイト）〕
 
 ### 第1部 ¶1514
 
@@ -204,7 +204,7 @@
 
 ## 第1部　弁護：水夫トーマス・バーキット（9月17日）
 
-〔出典：https://whalesite.org/pitcairn/fatefulvoyage/trial/trialRBurkett.html〕
+〔出典：<https://whalesite.org/pitcairn/fatefulvoyage/trial/trialRBurkett.html>（⚠️海外サイト）〕
 
 ### 第1部 ¶1533
 
@@ -728,7 +728,7 @@
 
 ## 第1部　弁護：水夫ジョン・ミルワード（9月17日）
 
-〔出典：https://whalesite.org/pitcairn/fatefulvoyage/trial/trialSMillward.html〕
+〔出典：<https://whalesite.org/pitcairn/fatefulvoyage/trial/trialSMillward.html>（⚠️海外サイト）〕
 
 ### 第1部 ¶1585
 
@@ -852,7 +852,7 @@
 
 ## 第1部　判決（1792年9月18日火曜日）
 
-〔出典：https://whalesite.org/pitcairn/fatefulvoyage/trial/trialTVerdict.html〕
+〔出典：<https://whalesite.org/pitcairn/fatefulvoyage/trial/trialTVerdict.html>（⚠️海外サイト）〕
 
 ### 第1部 ¶1597
 
@@ -956,7 +956,7 @@
 
 ## 補遺　ピーター・ヘイウッドの出生証明書（公式記録に「ここに添付」と記された文書）
 
-〔出典：Owen Rutter 編 *The Court-Martial of the “Bounty” Mutineers*（1931年）198頁、脚注2。https://archive.org/details/in.ernet.dli.2015.173617〕
+〔出典：Owen Rutter 編 *The Court-Martial of the “Bounty” Mutineers*（1931年）198頁、脚注2。<https://archive.org/details/in.ernet.dli.2015.173617>（⚠️海外サイト）〕
 
 ### 補遺 ¶1
 

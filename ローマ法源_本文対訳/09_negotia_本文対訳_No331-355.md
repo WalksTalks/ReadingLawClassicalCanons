@@ -176,7 +176,7 @@ Schwartz, Papyrus grecs de la Bibliothèque Nationale et Universitaire de Strasb
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Emptio_pueri1_Arangio.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Emptio_pueri1_Arangio.html</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 285-287, n. 88 ).
@@ -210,7 +210,7 @@ Cipariu, Annalibus gymnasii Blasiensis, 1855, pp. 2 and 21 ; Ackner, Baucommissi
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
 
 
 > CIL II, n. 5042 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -232,7 +232,7 @@ Hübner, Hermes, 3, 1868, pp. 283-289 ; CIL II (1869), n. 5042 = Suppl., 5406 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Minuciorum_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Minuciorum_CIL.html</small>
 
 
 > CIL V, n. 7749 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -254,7 +254,7 @@ Serra, Mem. Accad. imper. Genova, 2, 1809, pp. 89 ss. ; Rudorff, Q. et M. Minuci
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Spoletina_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Spoletina_CIL.htm</small>
 
 
 > CIL XI, n. 4766 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -276,7 +276,7 @@ Bormann, Instituto archaeologico C semestria feliciter peracta gratulati sunt iu
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Emptio_pueri1_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Emptio_pueri1_CIL.htm</small>
 
 
 > CIL III, p. 940, n. VII ( Epigraphik Datenbank Clauss/Slaby ).
@@ -489,7 +489,7 @@ Gradenwitz, Einführung in die Papyruskunde, Leipzig, 1900, pp. 89 ss. ; Costa, 
 
 ### 【版】Ar
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Descriptum1_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Descriptum1_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 7-9, n. 3 ).
@@ -518,7 +518,7 @@ De Ricci, RHD, 30, 1906, pp. 477 ss. ; Bruns, Fontes iuris Romani antiqui, I, T�
 
 ### 【版】DDBDP
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Descriptum1_DDBDP.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Descriptum1_DDBDP.htm</small>
 
 
 > BGU VII, 1692 = CPL 152 ( Duke Data Bank of Documentary Papyri ) .
@@ -601,7 +601,7 @@ Meyer, Juristische Papyri : Erklärung von Urkunden zur Einführung in die juris
 
 ### 【版】Ar
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Testatio_liberorum_Arangio.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Testatio_liberorum_Arangio.gr.html</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 9-11, n. 4 ).
@@ -652,7 +652,7 @@ Sanders, AJA, 32, 1928, pp. 309-329 ; AE 1929, n. 13 ; Cagnat, JS, 1929, pp. 74-
 
 ### 【版】DDBDP
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Testatio_liberorum_DDBDP.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Testatio_liberorum_DDBDP.gr.html</small>
 
 
 > P. Mich. III, 169 = CPL 162 ( Duke Data Bank of Documentary Papyri ).
@@ -983,7 +983,7 @@ Wilcken, Aegyptische Urkunden aus den Königlichen Museen zu Berlin, Griechische
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Descriptum2_Bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Descriptum2_Bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 420, n. 193 ).
@@ -1020,7 +1020,7 @@ AE 1906, n. 174 ; AE 1907, n. 90 ; Bruns, Fontes iuris Romani antiqui, I, Tübin
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
 
 
 > CIL II, n. 5042 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1042,7 +1042,7 @@ Hübner, Hermes, 3, 1868, pp. 283-289 ; CIL II (1869), n. 5042 = Suppl., 5406 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Minuciorum_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Minuciorum_CIL.html</small>
 
 
 > CIL V, n. 7749 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1064,7 +1064,7 @@ Serra, Mem. Accad. imper. Genova, 2, 1809, pp. 89 ss. ; Rudorff, Q. et M. Minuci
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Spoletina_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Spoletina_CIL.htm</small>
 
 
 > CIL XI, n. 4766 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1086,7 +1086,7 @@ Bormann, Instituto archaeologico C semestria feliciter peracta gratulati sunt iu
 
 ### 【版】AE
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Descriptum2_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Descriptum2_AE.htm</small>
 
 
 > AE 1906, n. 174 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -2166,7 +2166,7 @@ Plaumann, Abh. d. Preuss. Akad. d. Wiss., philos.-hist. Klasse, 1918, n. 17 ; Re
 
 ### 【版】Abbott
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_honorarius6_Abbott.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_honorarius6_Abbott.htm</small>
 
 
 > ( Abbott & Johnson, Municipal Administration..., Princeton, 1926, pp. 450-451, n. 125 ).
@@ -2188,7 +2188,7 @@ CIL VIII, n. 17899 ; EE, V (1884), p. 698 ; Dessau, Inscriptiones Latinae Select
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_patronatus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_patronatus_CIL.htm</small>
 
 
 > CIL V, n. 4919 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -2210,7 +2210,7 @@ CIL V, n. 4919 ; Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-1916, n. 6
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum3_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum3_AE.htm</small>
 
 
 > AE 1904, n. 59 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -2232,7 +2232,7 @@ CIL III, n. 14149, 21 ; Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-191
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_honorarius4_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_honorarius4_CIL.htm</small>
 
 
 > CIL II, n. 5941 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -2255,7 +2255,7 @@ Beltrán, RABM, 1949, pp. 541-542 ; Vives, Inscripciones latinas de la España r
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum4_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum4_AE.htm</small>
 
 
 > AE 1904, n. 21 = ILS 9374 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -2277,7 +2277,7 @@ Dessau, Inscriptiones Latinae Selectae, Berlin, 1892-1916, n. 9374 ; AE 1904, n.
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_honorarius6_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Titulus_honorarius6_CIL.htm</small>
 
 
 > CIL VIII, n. 17899 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -2308,7 +2308,7 @@ CIL VIII, n. 17899 ; EE, V (1884), p. 698 ; Dessau, Inscriptiones Latinae Select
 
 ### 【版】Ar
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Cretio_Herenniae_Arangio.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Cretio_Herenniae_Arangio.gr.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 179-180, n. 59 ).
@@ -2336,7 +2336,7 @@ Norsa & Scherillo, Papiri greci e latini, IX, Firenze, 1929, n. 1027 ; Taubensch
 
 ### 【版】DDDBP
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Cretio_Herenniae_DDBDP.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Cretio_Herenniae_DDBDP.gr.html</small>
 
 
 > PSI IX, 1027 = CPL 213 ( Duke Data Bank of Documentary Papyri ).

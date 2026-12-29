@@ -15,7 +15,7 @@
 
 ### 【版】本文（ラテン語）3
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius3_lat.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius3_lat.gr.htm</small>
 
 
 > C. Suetoni Tranquilli : Divus Tiberius ( Ihm )
@@ -970,7 +970,7 @@
 
 ### 【版】本文（ラテン語）4
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius4_lat.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius4_lat.gr.htm</small>
 
 
 > C. Suetoni Tranquilli : C. Caligula ( Ihm )

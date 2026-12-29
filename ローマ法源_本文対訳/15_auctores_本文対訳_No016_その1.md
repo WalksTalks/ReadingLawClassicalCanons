@@ -22,7 +22,7 @@
 
 ### 【版】Thilo
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexserv.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexserv.htm</small>
 
 
 > ~ Latin text : Thilo & Hagen, 1881 ~ liber I liber II liber III liber IV liber V liber VI liber VII liber VIII liber IX liber X liber XI liber XII Also see : Perseus Project.
@@ -32,7 +32,7 @@
 
 ### 【版】本文（ラテン語）1
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/serv1.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/serv1.htm</small>
 
 
 > Servii Grammatici in Vergilii Aeneidos : Lib. 1 ( Thilo )

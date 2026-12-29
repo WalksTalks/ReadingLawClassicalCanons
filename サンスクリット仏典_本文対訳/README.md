@@ -1,6 +1,6 @@
 # サンスクリット仏典 本文対訳
 
-ドイツのゲッティンゲン大学図書館が公開する電子テキスト集 [GRETIL](https://gretil.sub.uni-goettingen.de/)（Göttingen Register of Electronic Texts in Indian Languages）の仏典の原文（ローマ字）と、Claude（AI）による現代日本語の試訳です。201文献、1,817ファイルを収めています。専門家の校閲は受けていません。
+ドイツのゲッティンゲン大学図書館が公開する電子テキスト集 [GRETIL](https://gretil.sub.uni-goettingen.de/)（⚠️海外サイト）（Göttingen Register of Electronic Texts in Indian Languages）の仏典の原文（ローマ字）と、Claude（AI）による現代日本語の試訳です。201文献、1,817ファイルを収めています。専門家の校閲は受けていません。
 
 - 番号は、GRETIL の収録文献に付けた目録の通し番号です。抜けている番号は、未訳の文献か、仏典以外の文献です。
 - 長い文献はフォルダに分け、章や場面の順に番号を付けています。
@@ -9,7 +9,7 @@
 
 ## 原文の利用条件
 
-GRETIL の TEI-XML 版には、原文を [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（表示・非営利・継承）で配布するという表示があります（『法華経』のファイルで確認）。このフォルダの原文と、それをもとにした訳を使うときは、この条件に従ってください。リポジトリの MIT ライセンスは、このフォルダには当てはまりません。文献ごとの条件は、各ファイルにある GRETIL の URL で確かめてください。
+GRETIL の TEI-XML 版には、原文を [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（⚠️海外サイト）（表示・非営利・継承）で配布するという表示があります（『法華経』のファイルで確認）。このフォルダの原文と、それをもとにした訳を使うときは、この条件に従ってください。リポジトリの MIT ライセンスは、このフォルダには当てはまりません。文献ごとの条件は、各ファイルにある GRETIL の URL で確かめてください。
 
 ## 目次
 

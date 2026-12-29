@@ -74,7 +74,7 @@ Schubart & Kühn, Aegyptische Urkunden aus den Königlichen Museen zu Berlin, Gr
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Furfensibus_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Furfensibus_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 225-227, n. 72 ).
@@ -96,7 +96,7 @@ Ritschl, Priscae Latinitatis Monumenta Epigraphica, Berlin, 1862, Tab. LXXXII ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
 
 
 > CIL II, n. 5042 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -118,7 +118,7 @@ Hübner, Hermes, 3, 1868, pp. 283-289 ; CIL II (1869), n. 5042 = Suppl., 5406 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Sententia_arbitri_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Sententia_arbitri_CIL.htm</small>
 
 
 > CIL IX, n. 2827 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -140,7 +140,7 @@ Caraba, Bull. arch. Napol., 1, 1853, p. 180 ; Mommsen, Abhandl. der sächsischen
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Laudatio_murdiae_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Laudatio_murdiae_CIL.htm</small>
 
 
 > CIL VI, n. 10230 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -162,7 +162,7 @@ Winckelmann, Storia delle arti del disegno, Roma, 1784, pp. 200 ss. ; Rudorff, A
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Opera_publica_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Opera_publica_CIL.htm</small>
 
 
 > CIL VI, n. 40904 a ( Epigraphik Datenbank Clauss/Slaby ).
@@ -184,7 +184,7 @@ Mommsen, EE, II (1875), pp. 199 ss. ; CIL VI, n. 3824 = 31603 = 40904 a = CIL I2
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Furfensibus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Furfensibus_CIL.htm</small>
 
 
 > CIL IX, n. 3513 = CIL I2, n. 756 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -241,7 +241,7 @@ Grenfell & Hunt, The Oxyrhynchus Papyri, XIV, London, 1920, n. 1629 ; Schnebel, 
 
 ### 【版】Abbott
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum2_Abbott.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum2_Abbott.htm</small>
 
 
 > ( Abbott & Johnson, Municipal Administration in the Roman Empire, Princeton, 1926, p. 327, n. 31 ).
@@ -263,7 +263,7 @@ NSc, 1915, p. 139 ; AE 1916, n. 60 ; Abbott & Johnson, Municipal Administration 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
 
 
 > CIL II, n. 5042 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -285,7 +285,7 @@ Hübner, Hermes, 3, 1868, pp. 283-289 ; CIL II (1869), n. 5042 = Suppl., 5406 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Sententia_arbitri_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Sententia_arbitri_CIL.htm</small>
 
 
 > CIL IX, n. 2827 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -307,7 +307,7 @@ Caraba, Bull. arch. Napol., 1, 1853, p. 180 ; Mommsen, Abhandl. der sächsischen
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Laudatio_murdiae_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Laudatio_murdiae_CIL.htm</small>
 
 
 > CIL VI, n. 10230 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -329,7 +329,7 @@ Winckelmann, Storia delle arti del disegno, Roma, 1784, pp. 200 ss. ; Rudorff, A
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Opera_publica_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Opera_publica_CIL.htm</small>
 
 
 > CIL VI, n. 40904 a ( Epigraphik Datenbank Clauss/Slaby ).
@@ -351,7 +351,7 @@ Mommsen, EE, II (1875), pp. 199 ss. ; CIL VI, n. 3824 = 31603 = 40904 a = CIL I2
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Furfensibus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Furfensibus_CIL.htm</small>
 
 
 > CIL IX, n. 3513 = CIL I2, n. 756 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -373,7 +373,7 @@ Ritschl, Priscae Latinitatis Monumenta Epigraphica, Berlin, 1862, Tab. LXXXII ; 
 
 ### 【版】AE
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum2_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tituli_operum2_AE.htm</small>
 
 
 > AE 1916, n. 60 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -513,7 +513,7 @@ Harrauer & Pintaudi, Gedenkschrift Ulrike Horak, Firenze, 2004, n. 82 ; Sijpeste
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Brixiana_Bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Brixiana_Bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 287, n. 108 ).
@@ -575,7 +575,7 @@ Pais, CIL V, Suppl. Ital., Roma, 1884, n. 1273 ; Dessau, Inscriptiones Latinae S
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Laudatio_murdiae_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Laudatio_murdiae_CIL.htm</small>
 
 
 > CIL VI, n. 10230 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -597,7 +597,7 @@ Winckelmann, Storia delle arti del disegno, Roma, 1784, pp. 200 ss. ; Rudorff, A
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Institutiones_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Institutiones_CIL.htm</small>
 
 
 > CIL XIV, n. 431 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -635,7 +635,7 @@ Abramenko, ZPE, 99, 1993, pp. 211-212 ; Blázquez Martínez, Anuario de Historia
 
 ### 【版】Pais
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Brixiana_Pais.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Brixiana_Pais.htm</small>
 
 
 > H. Pais, CIL V, Suppl. Ital., n. 1273 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -666,7 +666,7 @@ Pais, CIL V, Suppl. Ital., Roma, 1884, n. 1273 ; Dessau, Inscriptiones Latinae S
 
 ### 【版】Stylow
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_salutaris_Stylow.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_salutaris_Stylow.htm</small>
 
 
 > ( A. Stylow & J.-V. Madruga Flores, Faventia, 20, 1998, pp. 29-36 ).
@@ -689,7 +689,7 @@ Hispania Epigraphica, 8, 1998, n. 35.
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_salutaris_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_salutaris_CIL.htm</small>
 
 
 > CIL II2, 7, n. 946 ( Epigraphische Datenbank Heidelberg ).
@@ -1274,7 +1274,7 @@ Berger, Die Strafklauseln in den Papyrusurkunden : Ein Beitrag zum gräko-ägypt
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Laudatio_Turiae_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Laudatio_Turiae_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 209-218, n. 69 ).
@@ -1311,7 +1311,7 @@ Fabretti, Inscriptionum antiquarum quae in aedibus paternis asservantur explicat
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Bonanza_CIL.htm</small>
 
 
 > CIL II, n. 5042 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1333,7 +1333,7 @@ Hübner, Hermes, 3, 1868, pp. 283-289 ; CIL II (1869), n. 5042 = Suppl., 5406 ; 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Sententia_arbitri_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Sententia_arbitri_CIL.htm</small>
 
 
 > CIL IX, n. 2827 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1355,7 +1355,7 @@ Caraba, Bull. arch. Napol., 1, 1853, p. 180 ; Mommsen, Abhandl. der sächsischen
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Laudatio_murdiae_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Laudatio_murdiae_CIL.htm</small>
 
 
 > CIL VI, n. 10230 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1377,7 +1377,7 @@ Winckelmann, Storia delle arti del disegno, Roma, 1784, pp. 200 ss. ; Rudorff, A
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Areae_ILGN.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Areae_ILGN.htm</small>
 
 
 > E. Espérandieu, Inscriptions latines de Gaule, n. 186 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1399,7 +1399,7 @@ Digonnet, Mém. Acad. Vaucluse, 1904, pp. 209 ss. ; Espérandieu, CRAI, 1904, pp
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Laudatio_Turiae_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Laudatio_Turiae_CIL.htm</small>
 
 
 > CIL VI, n. 41062 ( Epigraphik Datenbank Clauss/Slaby ).

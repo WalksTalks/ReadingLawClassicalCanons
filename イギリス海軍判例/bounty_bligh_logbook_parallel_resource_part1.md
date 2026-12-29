@@ -12,7 +12,7 @@
 
 ## Bligh's Resource Logbook Aug 21, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890821.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890821.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Aug 21, 1789 — 見出し（ブロック 4030）
 
@@ -76,7 +76,7 @@ N62W | 62 | 9..43S | 9..36S | 0..54W
 
 ## Bligh's Resource Logbook Aug 22, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890822.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890822.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Aug 22, 1789 — 見出し（ブロック 4033）
 
@@ -132,7 +132,7 @@ N78W | 76 | 9°..27′S | 9°..06′ | 2°..10′W
 
 ## Bligh's Resource Logbook Aug 23, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890823.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890823.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Aug 23, 1789 — 見出し（ブロック 4035）
 
@@ -188,7 +188,7 @@ N49W | 28 | 9°..09′S | 8..53′S | 2°:32′W
 
 ## Bligh's Resource Logbook Aug 24, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890824.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890824.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Aug 24, 1789 — 見出し（ブロック 4037）
 
@@ -294,7 +294,7 @@ N79W | 16 | 9°06′S | 8°..44′S | 2°..48′W
 
 ## Bligh's Resource Logbook Aug 25, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890825.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890825.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Aug 25, 1789 — 見出し（ブロック 4044）
 
@@ -410,7 +410,7 @@ N77W | 39 | 8°..57′S | 8..50S | 3°..27′W
 
 ## Bligh's Resource Logbook Aug 26, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890826.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890826.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Aug 26, 1789 — 見出し（ブロック 4052）
 
@@ -516,7 +516,7 @@ Course | Dist. | Obsd. | D R
 
 ## Bligh's Resource Logbook Aug 27, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890827.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890827.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Aug 27, 1789 — 見出し（ブロック 4059）
 
@@ -592,7 +592,7 @@ South | 3 | 8..53S | 8..53S
 
 ## Bligh's Resource Logbook Aug 28, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890828.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890828.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Aug 28, 1789 — 見出し（ブロック 4063）
 
@@ -688,7 +688,7 @@ Course | Dist. | Obsd. | D R
 
 ## Bligh's Resource Logbook Aug 29, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890829.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890829.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Aug 29, 1789 — 見出し（ブロック 4069）
 
@@ -804,7 +804,7 @@ Course | Dist. | Obsd. | D R | of Coupang
 
 ## Bligh's Resource Logbook Aug 30, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890830.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890830.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Aug 30, 1789 — 見出し（ブロック 4077）
 
@@ -940,7 +940,7 @@ NW | 78 | 7..53S | 7..53S | 4°..54W
 
 ## Bligh's Resource Logbook Aug 31, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890831.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890831.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Aug 31, 1789 — 見出し（ブロック 4087）
 
@@ -1036,7 +1036,7 @@ WbS | 47 | 8°..01′S | 8°..01′S | 5°..40′W
 
 ## Bligh's Resource Logbook Sep 1, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890901.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890901.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Sep 1, 1789 — 見出し（ブロック 4093）
 
@@ -1152,7 +1152,7 @@ N86°W | 45 | 7°..58′S | 8°..06′So | 6°25′W
 
 ## Bligh's Resource Logbook Sep 2, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890902.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890902.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Sep 2, 1789 — 見出し（ブロック 4101）
 
@@ -1218,7 +1218,7 @@ W½S | 73 | 7°56′S | 7..56 So. | 7..39 W
 
 ## Bligh's Resource Logbook Sep 3, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890903.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890903.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Sep 3, 1789 — 見出し（ブロック 4104）
 
@@ -1294,7 +1294,7 @@ W¼S | 86 | 8°..00′S | 7..58S | 9°:06′ West
 
 ## Bligh's Resource Logbook Sep 4, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890904.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890904.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Sep 4, 1789 — 見出し（ブロック 4108）
 
@@ -1390,7 +1390,7 @@ WbS | 21 | 8..04 So. | 7..56 So. | 9°..27′W
 
 ## Bligh's Resource Logbook Sep 5, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890905.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890905.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Sep 5, 1789 — 見出し（ブロック 4114）
 
@@ -1486,7 +1486,7 @@ W½S | 9 | 8..06S | 8..06S | 9°..36′W
 
 ## Bligh's Resource Logbook Sep 6, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890906.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890906.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Sep 6, 1789 — 見出し（ブロック 4120）
 
@@ -1592,7 +1592,7 @@ W9N | 50 | 7°..58′S | 7..48S | 10°..26′W
 
 ## Bligh's Resource Logbook Sep 7, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890907.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890907.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Sep 7, 1789 — 見出し（ブロック 4127）
 
@@ -1678,7 +1678,7 @@ W24°N | 64 | 7:32S | 7..36S | 4°..24′W
 
 ## Bligh's Resource Logbook Sep 8, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890908.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890908.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Sep 8, 1789 — 見出し（ブロック 4132）
 
@@ -1784,7 +1784,7 @@ West | 49 | 7°..34′ So | 7°..36′S | 12°..13′W
 
 ## Bligh's Resource Logbook Sep 9, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890909.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890909.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Sep 9, 1789 — 見出し（ブロック 4139）
 
@@ -1900,7 +1900,7 @@ West | 45 | 7°..32′ So | 7°..32′ So | 12°..58′ W
 
 ## Bligh's Resource Logbook Sep 10, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890910.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890910.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Sep 10, 1789 — 見出し（ブロック 4147）
 
@@ -2016,7 +2016,7 @@ Course | Dist. | Obsd. | D R | of Coupang
 
 ## Bligh's Resource Logbook Sep 11, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890911.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890911.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Sep 11, 1789 — 見出し（ブロック 4155）
 
@@ -2162,7 +2162,7 @@ Course | Dist. | Obsd. | D R | of Coupang
 
 ## Bligh's Resource Logbook Sep 12, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890912.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890912.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Sep 12, 1789 — 見出し（ブロック 4166）
 
@@ -2248,7 +2248,7 @@ Course | Dist. | Obsd. | D R | of Coupang
 
 ## Bligh's Resource Logbook Sep 13, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890913.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890913.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Sep 13, 1789 — 見出し（ブロック 4171）
 
@@ -2354,7 +2354,7 @@ Course | Dist. | Obsd. | D R | of Coupang
 
 ## Bligh's Resource Logbook Sep 14, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890914.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890914.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Sep 14, 1789 — 見出し（ブロック 4178）
 
@@ -2404,7 +2404,7 @@ H | K | F | Courses | Winds | Remarks Monday 14 Sep'r. 1789
 
 ## Bligh's Resource Logbook Sep 15, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890915.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890915.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Sep 15, 1789 — 見出し（ブロック 4180）
 
@@ -2454,7 +2454,7 @@ H | K | F | Winds | Remarks in Sourabya Road Tuesday Sept'r. 15th. 1789
 
 ## Bligh's Resource Logbook Sep 16, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890916.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/resource/890916.html>（⚠️海外サイト）
 
 ### Bligh's Resource Logbook Sep 16, 1789 — 見出し（ブロック 4182）
 

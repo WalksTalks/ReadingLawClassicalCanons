@@ -15,7 +15,7 @@
 | サミュエル・ヴィンセント艦長 | ファルマス | 第20条 | 停職（執行猶予） |
 | クリストファー・フォッグ艦長 | ブレダ | 第20条 | 停職（執行猶予） |
 
-原文は、[State Trials 第14巻](https://archive.org/stream/completeofstatet0014tbho/completeofstatet0014tbho_djvu.txt)（1812年）537–546欄の全文です。スキャンの文字認識の乱れは、[1730年版](https://archive.org/stream/completecollecti05salm/completecollecti05salm_djvu.txt)と[1776年版](https://archive.org/stream/bim_eighteenth-century_a-complete-collection-of_1776_5/bim_eighteenth-century_a-complete-collection-of_1776_5_djvu.txt)で直しました。
+原文は、[State Trials 第14巻](https://archive.org/stream/completeofstatet0014tbho/completeofstatet0014tbho_djvu.txt)（⚠️海外サイト）（1812年）537–546欄の全文です。スキャンの文字認識の乱れは、[1730年版](https://archive.org/stream/completecollecti05salm/completecollecti05salm_djvu.txt)（⚠️海外サイト）と[1776年版](https://archive.org/stream/bim_eighteenth-century_a-complete-collection-of_1776_5/bim_eighteenth-century_a-complete-collection-of_1776_5_djvu.txt)（⚠️海外サイト）で直しました。
 
 この記録は、証言と判決を要約して出版されたものです。一問一答の速記録ではなく、海軍の手書き原本とも照合していません。
 
@@ -183,15 +183,15 @@
 
 ### 内容上の注意
 
-1. 裁判長の名は、参照した State Trials の3版ではいずれも Whiston です。[国王文書の要録](https://prod.british-history.ac.uk/node/62351)（1702年10月）は William Whetstone（ウェットストン）としており、Whiston は誤記とみられます。
+1. 裁判長の名は、参照した State Trials の3版ではいずれも Whiston です。[国王文書の要録](https://prod.british-history.ac.uk/node/62351)（⚠️海外サイト）（1702年10月）は William Whetstone（ウェットストン）としており、Whiston は誤記とみられます。
 2. ヴィンセントとフォッグは、裁く側の名簿にも載っています。カークビーの審理では外れて女王側の証人となり、最後に自分たちが被告となりました。
 3. ハドソンも協議書に署名しましたが、判決はありません。同じ要録は、軍法会議の開始前に死亡したとしています。
-4. カークビーは、1703年4月16日にプリマス沖のブリストル号上で銃殺されました（執行したアクトン艦長の当日の手紙による。[植民地関係国家文書要録](https://archive.org/stream/calendarofstatep1703grea/calendarofstatep1703grea_djvu.txt)の1702–1703年巻 第583号、C.O. 318/3, No. 15）。
+4. カークビーは、1703年4月16日にプリマス沖のブリストル号上で銃殺されました（執行したアクトン艦長の当日の手紙による。[植民地関係国家文書要録](https://archive.org/stream/calendarofstatep1703grea/calendarofstatep1703grea_djvu.txt)（⚠️海外サイト）の1702–1703年巻 第583号、C.O. 318/3, No. 15）。
 5. 日付は、原文のまま当時のイングランドの暦（ユリウス暦）です。
 
 ### 適用された戦時服務規程
 
-適用されたのは1661年の法律（13 Car. II c. 9）の条文とみられます。記録には条文の番号しか出てきません。次の要旨は[法律の本文](https://www.legislation.gov.uk/aep/Cha2st1/13/9/enacted)によります。
+適用されたのは1661年の法律（13 Car. II c. 9）の条文とみられます。記録には条文の番号しか出てきません。次の要旨は[法律の本文](https://www.legislation.gov.uk/aep/Cha2st1/13/9/enacted)（⚠️海外サイト）によります。
 
 | 条 | 要旨 |
 | --- | --- |
@@ -211,7 +211,7 @@
 | 協議書 第4項の末尾 | each ship で途切れる | 1730年版、1776年版も同じ | そのまま残した |
 | アーサーを訴えた掌砲長の艦名 | 空白 | 1730年版、1776年版も空白 | 空白のまま |
 
-[1703年の初版](https://archive.org/details/bim_eighteenth-century_an-account-of-the-arraig_1703)も参照しましたが、文字認識の質が低く、全体の照合には使えませんでした。1812年版の編者注は、記録の本文ではないため省きました。
+[1703年の初版](https://archive.org/details/bim_eighteenth-century_an-account-of-the-arraig_1703)（⚠️海外サイト）も参照しましたが、文字認識の質が低く、全体の照合には使えませんでした。1812年版の編者注は、記録の本文ではないため省きました。
 
 ### 表記と訳語
 

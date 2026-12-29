@@ -22,7 +22,7 @@
 
 ### 【版】Miller
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexDeOfficis.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexDeOfficis.htm</small>
 
 
 > ~ Latin text : Miller, 1913 ~ Liber I Liber II Liber III ~ French text : Appuhn, 1933 ~ Livre I Livre II Livre III Also see : Society for Ancient Languages.
@@ -32,7 +32,7 @@
 
 ### 【版】本文（ラテン語）1
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/deofficiis1_lat.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/deofficiis1_lat.htm</small>
 
 
 > ( W. Miller, Cicero, Marcus Tullius. De Officiis, Cambridge, 1913 ).

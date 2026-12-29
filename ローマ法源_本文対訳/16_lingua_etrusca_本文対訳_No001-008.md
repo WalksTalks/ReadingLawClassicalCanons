@@ -254,7 +254,7 @@ Tocco, Atti del XXXIX Convegno di Studi sulla Magna Grecia (Taranto, 1999), Tara
 
 ### 【版】Mommsen
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Etrusca/Rapinensis_Mommsen.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Etrusca/Rapinensis_Mommsen.htm</small>
 
 
 > ( Th. Mommsen, Die unteritalischen Dialekte, Leipzig, 1850, p. 336, Taf. XIV ).
@@ -303,7 +303,7 @@ Radmilli, Bullettino di Paletnologia Italiana, 64, 1954-5, pp. 369-374 ; Cianfar
 
 ### 【版】La Regina
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Etrusca/Rapinensis_LaRegina.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Etrusca/Rapinensis_LaRegina.htm</small>
 
 
 ※ イタリア中部のマッルキニ族の方言（ラテン文字で記された、オスク・ウンブリア系の言語）による青銅板碑文。ラテン語ではないため、以下は学界で一般に示される解釈に基づく大意にとどめる。語の解釈には大きな争いがある（※定訳未確認）。
@@ -598,7 +598,7 @@ Scarano Ussani & Torelli, La Tabula Cortonensis. Un documento giuridico, storico
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Leges/bantia_bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Leges/bantia_bruns.htm</small>
 
 
 オスク語（ラテン文字表記）の本文と、ビュッヘラーによるラテン語訳が収められている。日本語訳はラテン語訳に基づく。
@@ -633,7 +633,7 @@ Marini, Gli atti e monumenti de' fratelli arvali, II, Roma, 1795, 570 ; Rosini, 
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Leges/bantia_girard.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Leges/bantia_girard.html</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 190-195, n. 1 ).
@@ -825,7 +825,7 @@ Marini, Gli atti e monumenti de' fratelli arvali, II, Roma, 1795, 570 ; Rosini, 
 
 ### 【版】Crawf
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Leges/bantia_crawford.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Leges/bantia_crawford.html</small>
 
 
 > ( M. H. Crawford et al., Roman Statutes, I, London, 1996, pp. 271-292, n. 13 ).
@@ -883,7 +883,7 @@ Marini, Gli atti e monumenti de' fratelli arvali, II, Roma, 1795, 570 ; Rosini, 
 
 ### 【版】Buck
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Varia/Cippus_Abellanus_Buck.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Varia/Cippus_Abellanus_Buck.htm</small>
 
 
 > ( C. D. Buck, A Grammar Of Oscan And Umbrian..., Boston, 1904, pp. 226-230, n. 1 ).
@@ -975,7 +975,7 @@ Donaldson, Varronianus : A Critical and Historical Introduction to the Ethnograp
 
 ### 【版】La Regina
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Varia/Cippus_Abellanus_LaRegina.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Varia/Cippus_Abellanus_LaRegina.htm</small>
 
 
 > ( A. La Regina in Studi sull’Italia dei Sanniti, Milano, 2000 ).

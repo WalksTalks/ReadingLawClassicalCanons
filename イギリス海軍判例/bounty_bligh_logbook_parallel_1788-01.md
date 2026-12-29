@@ -10,7 +10,7 @@
 
 ## Bounty Logbook Jan 1, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880101.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880101.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 1, 1788 — 見出し（ブロック 95）
 
@@ -108,7 +108,7 @@ So.56E | 104 | 35°..53′N | 35°..5′N | 11°..17′W | 11°..25′W | 11°..
 
 ## Bounty Logbook Jan 2, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880102.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880102.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 2, 1788 — 見出し（ブロック 98）
 
@@ -206,7 +206,7 @@ So41°W | 98 | 34°..39′N | 34°..35′N | 12°..35′W | 12°..16′W |  | 65
 
 ## Bounty Logbook Jan 3, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880103.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880103.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 3, 1788 — 見出し（ブロック 101）
 
@@ -304,7 +304,7 @@ So35°W | 118 | 33°..03′No | 33°..07′No | 13°..56′W | 13°..33′W |  |
 
 ## Bounty Logbook Jan 4, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880104.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880104.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 4, 1788 — 見出し（ブロック 104）
 
@@ -402,7 +402,7 @@ So34°W | 159 | 30°..52′N | 30°..49′N | 15°..41′W | 15°..02′W |  | 6
 
 ## Bounty Logbook Jan 5, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880105.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880105.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 5, 1788 — 見出し（ブロック 107）
 
@@ -500,7 +500,7 @@ S27°W | 141 | 28°..46′N | 28°..59′N | 16°..54′W | 15°..53′W |  | 66
 
 ## Bounty Logbook Jan 6, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880106.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880106.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 6, 1788 — 見出し（ブロック 110）
 
@@ -692,7 +692,7 @@ Course | Dist | Obsd | D. R. | D. R. | T. K. | L. & T. K.
 
 ## Bounty Logbook Jan 7-9, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880107.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880107.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 7-9, 1788 — 見出し（ブロック 121）
 
@@ -758,7 +758,7 @@ Wednesday | 9 | NEBN /  / Variable / Westly / NBE | The first and latter part Mo
 
 ## Bounty Logbook - Remarks at Tenerife
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880107a.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880107a.html>（⚠️海外サイト）
 
 ### Bounty Logbook - Remarks at Tenerife — 見出し（ブロック 124）
 
@@ -1192,7 +1192,7 @@ Wednesday | 9 | NEBN /  / Variable / Westly / NBE | The first and latter part Mo
 
 ## Bounty Logbook Jan 10, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880110.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880110.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 10, 1788 — 見出し（ブロック 167）
 
@@ -1326,7 +1326,7 @@ B羅針盤 | 19..41
 
 ## Bounty Logbook Jan 11, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880111.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880111.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 11, 1788 — 見出し（ブロック 175）
 
@@ -1474,7 +1474,7 @@ So14°W | 116 | 26°34′N | 26°36′N | 16°48′W
 
 ## Bounty Logbook Jan 12, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880112.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880112.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 12, 1788 — 見出し（ブロック 183）
 
@@ -1572,7 +1572,7 @@ So26°W | 161 | 24°..08′N | 24°..08′N | 18°..06′W |  |  | 68½°
 
 ## Bounty Logbook Jan 13, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880113.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880113.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 13, 1788 — 見出し（ブロック 186）
 
@@ -1676,7 +1676,7 @@ So57°W | 71 | 23°..29′No | 23°..35′No | 19°..11′W | 19°..07′W |  | 
 
 ## Bounty Logbook Jan 14, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880114.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880114.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 14, 1788 — 見出し（ブロック 189）
 
@@ -1780,7 +1780,7 @@ So.70°W | 37 | 23°..16′No | 23°..16′No | 19°..50′W | 19°..59′Wt
 
 ## Bounty Logbook Jan 15, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880115.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880115.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 15, 1788 — 見出し（ブロック 192）
 
@@ -1884,7 +1884,7 @@ West | 5 | 23°..16′No | 23°..12′No | 19°..56′W | 19°..49′W |  | Ther
 
 ## Bounty Logbook Jan 16, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880116.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880116.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 16, 1788 — 見出し（ブロック 195）
 
@@ -1988,7 +1988,7 @@ So18°W | 59 | 22°..20′N | 22°..32′N | 20°..16′W | 20°..04′W |  | Th
 
 ## Bounty Logbook Jan 17, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880117.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880117.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 17, 1788 — 見出し（ブロック 198）
 
@@ -2092,7 +2092,7 @@ So¾Wt | 70 | 21°..10′N | 21°..11′N | 20°..27′Wt | 20°..15′Wt | 20°
 
 ## Bounty Logbook Jan 18, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880118.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880118.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 18, 1788 — 見出し（ブロック 201）
 
@@ -2224,7 +2224,7 @@ So¾W | 140 | 18°..51′N | 18°..51′N | 20°..41′W | 20°..38′W | 20°..
 
 ## Bounty Logbook Jan 19, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880119.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880119.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 19, 1788 — 見出し（ブロック 204）
 
@@ -2328,7 +2328,7 @@ SSW¾W | 115 | 17°..20′N | 17°..20′N | 21°..44′W | 21°..29′W | 21°.
 
 ## Bounty Logbook Jan 20, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880120.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880120.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 20, 1788 — 見出し（ブロック 207）
 
@@ -2432,7 +2432,7 @@ So31Wt | 142 | 15°..18′N | 15°..15′N | 23°..00′W | 22°..46′W | 22°.
 
 ## Bounty Logbook Jan 21, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880121.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880121.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 21, 1788 — 見出し（ブロック 210）
 
@@ -2530,7 +2530,7 @@ So18°W | 168 | 12°..39′N | 12°..39′N | 23°..54′W |  |  | 75°
 
 ## Bounty Logbook Jan 22, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880122.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880122.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 22, 1788 — 見出し（ブロック 213）
 
@@ -2636,7 +2636,7 @@ So.5°Wt | 191 | 9°..29′No | 9°..29′No | 24°..12′W | 23°..58′W | 23�
 
 ## Bounty Logbook Jan 23, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880123.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880123.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 23, 1788 — 見出し（ブロック 216）
 
@@ -2740,7 +2740,7 @@ So.2°W | 147 | 7°..12′No | 6°..46′No | 24°..18′W | 24°..03′W | 23°
 
 ## Bounty Logbook Jan 24, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880124.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880124.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 24, 1788 — 見出し（ブロック 219）
 
@@ -2844,7 +2844,7 @@ So5°Et | 90 | 5°..32′No | 5°..35′No | 24°..10′Wt | 24°..00′W | 23°
 
 ## Bounty Logbook Jan 25, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880125.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880125.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 25, 1788 — 見出し（ブロック 222）
 
@@ -2948,7 +2948,7 @@ SBE¼E | 101 | None | 3°..54′No | 23°..55′W | 23°..45′W | 23°..37′Wt
 
 ## Bounty Logbook Jan 26, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880126.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880126.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 26, 1788 — 見出し（ブロック 225）
 
@@ -3052,7 +3052,7 @@ SBE | 13 | 3°..41′No | 3°..43′No | 23°..53′Wt | 23°..00′Wt | 22°..5
 
 ## Bounty Logbook Jan 27, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880127.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880127.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 27, 1788 — 見出し（ブロック 228）
 
@@ -3121,7 +3121,7 @@ So.25E | 32 | 3°..10′No | 3°..19′No | 23°..39′W | 22°..26′W | 22°..
 
 ## Bounty Logbook Jan 28, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880128.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880128.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 28, 1788 — 見出し（ブロック 231）
 
@@ -3190,7 +3190,7 @@ So31°Et | 80 | 2°..33′No | 3°..05′N | 22°..57′W | 21°..30′W | 21°.
 
 ## Bounty Logbook Jan 29, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880129.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880129.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 29, 1788 — 見出し（ブロック 234）
 
@@ -3259,7 +3259,7 @@ S55°E | 34 | None | 2°..14′No | 22°..29′W | 21°..06′W | 20°..58′W |
 
 ## Bounty Logbook Jan 30, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880130.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880130.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 30, 1788 — 見出し（ブロック 237）
 
@@ -3338,7 +3338,7 @@ So7°Et | 7 | 2°..07′No | 1°..50′No | 22°..27′W | 20°..37′W | 20°..
 
 ## Bounty Logbook Jan 31, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880131.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880131.html>（⚠️海外サイト）
 
 ### Bounty Logbook Jan 31, 1788 — 見出し（ブロック 241）
 

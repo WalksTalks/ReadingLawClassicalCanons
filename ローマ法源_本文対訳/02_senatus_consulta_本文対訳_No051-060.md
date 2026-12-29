@@ -163,7 +163,7 @@ Chishull, Antiquitates Asiaticae Christianam Aeram antecedentes, London, 1728, p
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/SCCsecul.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/SCCsecul.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, pp. 191-193, n. 46 ).
@@ -246,7 +246,7 @@ Daremberg & Saglio, Dictionnaire des antiquités grecques et romaines, VIII, Par
 
 ### 【版】Riccobono
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/SCCsecul_riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/SCCsecul_riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 273-276, n. 40 ).
@@ -314,7 +314,7 @@ Daremberg & Saglio, Dictionnaire des antiquités grecques et romaines, VIII, Par
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/SCCsecul_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/SCCsecul_CIL.htm</small>
 
 
 > CIL VI, n. 877 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -351,7 +351,7 @@ Daremberg & Saglio, Dictionnaire des antiquités grecques et romaines, VIII, Par
 
 ### 【版】Riccobono
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/sccaqu_riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/sccaqu_riccobono.htm</small>
 
 
 > Frontinus, de Aquaeductu urbis Romae ( FIRA I, Firenze, 1941 ).
@@ -401,7 +401,7 @@ Biondi, Scr. Giur., II, 1965, pp. 326 ss. ; Girard & Senn, Les lois des Romains,
 
 ### 【版】Krohn
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/sccaqu.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/sccaqu.htm</small>
 
 
 > Frontinus, de Aquaeductu urbis Romae ( Krohn, Leipzig, 1922 ).
@@ -522,7 +522,7 @@ Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, pp. 193-194, n. 48 ; Ric
 
 ### 【版】de Visscher
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/cyrene1_Visscher.htm#1</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/cyrene1_Visscher.htm#1</small>
 
 
 > ( F. de Visscher, Les édits d’Auguste découverts a Cyrène, Osnabrück, 1965 ).
@@ -586,7 +586,7 @@ Arangio-Ruiz, Rivista di filologia, 58, 1930, pp. 220-230 ; Dessau, Geschichte d
 
 ### 【版】Ricc
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/cyrene1_riccobono.htm#1</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/cyrene1_riccobono.htm#1</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 403-414, n. 68 ).
@@ -1032,7 +1032,7 @@ Arangio-Ruiz, Rivista di filologia, 58, 1930, pp. 220-230 ; Dessau, Geschichte d
 
 ### 【版】Crawf
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Germanici1_crawford.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Germanici1_crawford.htm</small>
 
 
 > ( M. H. Crawford et al., Roman Statutes, I, London, 1996, pp. 505-543, n. 37 ).
@@ -1104,7 +1104,7 @@ Fraschetti, JRS, 92, 2002, p. 236 ; AE 2003, n. 47, 48, 49 and 50 ; Devillers, T
 
 ### 【版】CILA
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Germanici_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Germanici_CIL.htm</small>
 
 
 > J. González Fernández, CILA, II, 3, n. 927 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1144,7 +1144,7 @@ Fraschetti, JRS, 92, 2002, p. 236 ; AE 2003, n. 47, 48, 49 and 50 ; Devillers, T
 
 ### 【版】Sánch
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Siarensis.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Siarensis.htm</small>
 
 
 > ( Álvaro Sánchez-Ostiz Gutiérrez, Tabula Siarensis..., Pamplona, 1999, pp. 50-73 ).
@@ -1208,7 +1208,7 @@ Lebek, ZPE, 77, 1989, pp. 39-41 / 78, 1989, pp. 45-82 ; AE 1991, n. 20 ; Dumont,
 
 ### 【版】Fisher
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Senatus/Germanici.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Senatus/Germanici.htm</small>
 
 
 > Tacitus, Annales, II, 83 ( Fisher, Oxford, 1906 ).

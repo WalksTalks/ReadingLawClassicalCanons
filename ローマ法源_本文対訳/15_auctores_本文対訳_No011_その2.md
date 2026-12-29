@@ -15,7 +15,7 @@
 
 ### 【版】本文（ラテン語）2
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/VelleiusPaterculus2.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/VelleiusPaterculus2.htm</small>
 
 
 > ( F. W. Shipley, Velleius Paterculus, Compendium of Roman History, London, 1924 ).

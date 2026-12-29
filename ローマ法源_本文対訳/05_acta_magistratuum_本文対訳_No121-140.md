@@ -22,7 +22,7 @@
 
 ### 【版】Riccobono
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Aegypti1_riccobono.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Aegypti1_riccobono.gr.html</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 318-321, n. 58 ).
@@ -75,7 +75,7 @@ Cailliaud, Voyage à l'Oasis de Thèbes et dans les déserts situés à l'Orient
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Leges/twelve_Girard.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Leges/twelve_Girard.html</small>
 
 
 ※ ジラール＆サンによる十二表法の復元。法文を引用する後代の著作家の文脈も含めて掲げる版。大文字部分は古い法文そのものとされる引用、小文字部分は後代の著作家の文章。各断片末尾の典拠は、新たに訳した断片では括弧内に示し、ブルンス版・リッコボーノ版と共通する断片では省略した（試訳、定訳未確認）。
@@ -825,7 +825,7 @@ Alessandro d'Alessandro, Dies geniales, Roma, 1520 ; Turnebus, Adversariorum lib
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Edictum1_Girard.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Edictum1_Girard.html</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 348-351, n. 4 ).
@@ -858,7 +858,7 @@ Scialoja, BIDR, 9, 1896-97, pp. 183-184 = St. giur., II, 1934, pp. 81 ss. ; Dare
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Aegypti1_Girard.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Aegypti1_Girard.gr.html</small>
 
 
 > ( P. F. Girard, Textes de droit romain, 2nd ed., Paris, 1895, pp. 145-147, n. 4 ).
@@ -942,7 +942,7 @@ Grenfell & Hunt, The Oxyrhynchus Papyri, VI, London, 1908, n. 899 ; Wilcken, Gru
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Decretum1_Girard.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Decretum1_Girard.html</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 377-380, n. 8 ).
@@ -1005,7 +1005,7 @@ Mommsen, Hermes, 2, 1867, pp. 102-127 and 173 ; Spano, Memorie sopra l'antica ci
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Decretum1_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Decretum1_CIL.html</small>
 
 
 > CIL X, n. 7852 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1304,7 +1304,7 @@ Bureth, ANRW, II, 10, 1, 1988, p. 481 ; Montevecchi, La papirologia, Milano, 198
 
 ### 【版】Abbott
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Rustici_Abbott.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Rustici_Abbott.htm</small>
 
 
 > ( Abbott & Johnson, Municipal Administration..., Princeton, 1926, pp. 381-383, n. 65a ).
@@ -1327,7 +1327,7 @@ Ramsay, JRS, 14, 1924, pp. 179 ss. ; Robinson, TAPhA, 55, 1924, pp. 5 ss. ; AE 1
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Feminarum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Feminarum_CIL.htm</small>
 
 
 > CIL VI, n. 877, ll. 110-114 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1350,7 +1350,7 @@ CIL VI, n. 877 ; AE 1892, n. 1 ; Dessau, Inscriptiones Latinae Selectae, Berlin,
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Centumvirorum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Centumvirorum_CIL.htm</small>
 
 
 > CIL XI, n. 3805 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1375,7 +1375,7 @@ Bitto, Accademia Peloritana dei Pericolanti, 55, 1979, pp. 91-143 ; Nicolet, CRA
 
 ### 【版】AE
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Rustici_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Rustici_AE.htm</small>
 
 
 > AE 1925, n. 126 ( Epigraphik Datenbank Clauss/Slaby ).

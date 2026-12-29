@@ -8,9 +8,9 @@ La Melanie, 2 Dods. 122（1816年6月18日、高等海事裁判所、Sir William
 
 英文は、スキャンの文字起こし三つを照合して復元したものです。日本語訳はこの文書のために作成した試訳で、既存の公刊訳ではありません。
 
-- Dodson 判例集第2巻、[スキャンA](https://archive.org/stream/reportscasesarg02scotgoog/reportscasesarg02scotgoog_djvu.txt)（本文の基礎）
-- 同、[スキャンB](https://archive.org/stream/reportscasesarg01dodsgoog/reportscasesarg01dodsgoog_djvu.txt)
-- 米国版 [English Admiralty Reports](https://archive.org/stream/englishadmiralt02appegoog/englishadmiralt02appegoog_djvu.txt)（1853年）
+- Dodson 判例集第2巻、[スキャンA](https://archive.org/stream/reportscasesarg02scotgoog/reportscasesarg02scotgoog_djvu.txt)（⚠️海外サイト）（本文の基礎）
+- 同、[スキャンB](https://archive.org/stream/reportscasesarg01dodsgoog/reportscasesarg01dodsgoog_djvu.txt)（⚠️海外サイト）
+- 米国版 [English Admiralty Reports](https://archive.org/stream/englishadmiralt02appegoog/englishadmiralt02appegoog_djvu.txt)（⚠️海外サイト）（1853年）
 
 ## 判決全文と対訳
 

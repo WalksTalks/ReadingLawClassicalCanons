@@ -22,7 +22,7 @@
 
 ### 【版】Sironen
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Diocletiani_Sironen.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Diocletiani_Sironen.gr.html</small>
 
 
 > ( E. Sironen, Inscriptiones Graecae II et III, V, Berlin, 2008, n. 13249 ).
@@ -45,7 +45,7 @@ Boeckh et al., Corpus Inscriptionum Graecarum, Berlin, 1828-77, n. 356 ; CIL III
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/maximum_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/maximum_CIL.html</small>
 
 
 > p. 820 1913 1915 1919 1924 1933 2208 2209 2210 2328 CIL III, p. 820 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -123,7 +123,7 @@ Firenze, 1941, p. 398 ; Guarducci, Inscriptiones Creticae, III, Roma, 1942, n. 6
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Diocletiani_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Diocletiani_CIL.html</small>
 
 
 > CIL III, Suppl., n. 12134 ( Epigraphik Datenbank Clauss/Slaby ).

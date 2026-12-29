@@ -22,7 +22,7 @@
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Antonii_bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Antonii_bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 239, n. 68 ).
@@ -51,7 +51,7 @@ Firenze, 1941, p. 307, n. 54 ; Bourne, Coleman-Norton & Johnson, Ancient Roman S
 
 ### 【版】Riccobono
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Antonii_riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Antonii_riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, p. 307, n. 54 ).
@@ -116,7 +116,7 @@ Fröhner, Les inscriptions grecques du Musée du Louvre, Paris, 1865, p. 157, n.
 
 ### 【版】Gir
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Asia1_Girard.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Asia1_Girard.html</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 366-368, n. 6 ).
@@ -169,7 +169,7 @@ Pleket, The Greek Inscriptions in the Rijksmuseum van Oudheden at Leyden, Leiden
 
 ### 【版】Engelmann
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Asia1_Engelmann.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Asia1_Engelmann.gr.html</small>
 
 
 > ( H. Engelmann, Die Inschriften von Kyme, Bonn, 1976, n. 17 ).
@@ -255,7 +255,7 @@ Rupprecht & Hengstl, Sammelbuch griechischer Urkunden aus Aegypten, XVIII, Wiesb
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Feminarum_bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Feminarum_bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 248, n. 74 ).
@@ -278,7 +278,7 @@ CIL VI, n. 877 ; AE 1892, n. 1 ; Dessau, Inscriptiones Latinae Selectae, Berlin,
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Feminarum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Feminarum_CIL.htm</small>
 
 
 > CIL VI, n. 877, ll. 110-114 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -610,7 +610,7 @@ Hanson, BASP, 21, 1984, pp. 84-85 ; Rupprecht & Hengstl, Sammelbuch griechischer
 
 ### 【版】Ehrenberg
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Augusti_ehrenberg.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Augusti_ehrenberg.htm</small>
 
 
 > ( V. Ehrenberg & A. H. M. Jones, Documents illustrating..., Oxford, 1955, p. 87, n. 101 )
@@ -633,7 +633,7 @@ Gruter, Inscriptionum Romanarum Corpus absolutissimum, Heidelberg, 1602, pp. 187
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Feminarum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Feminarum_CIL.htm</small>
 
 
 > CIL VI, n. 877, ll. 110-114 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -656,7 +656,7 @@ CIL VI, n. 877 ; AE 1892, n. 1 ; Dessau, Inscriptiones Latinae Selectae, Berlin,
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Augusti_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Augusti_CIL.htm</small>
 
 
 > CIL XI, n. 3303 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -730,7 +730,7 @@ Preisigke, Sammelbuch griechischer Urkunden aus Aegypten, I, Strassburg-Berlin, 
 
 ### 【版】Abbott
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Centumvirorum_Abbott.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Centumvirorum_Abbott.htm</small>
 
 
 > ( Abbott & Johnson, Municipal Administration..., Princeton, 1926, pp. 342-343, n. 43 ).
@@ -755,7 +755,7 @@ Bitto, Accademia Peloritana dei Pericolanti, 55, 1979, pp. 91-143 ; Nicolet, CRA
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Feminarum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Feminarum_CIL.htm</small>
 
 
 > CIL VI, n. 877, ll. 110-114 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -778,7 +778,7 @@ CIL VI, n. 877 ; AE 1892, n. 1 ; Dessau, Inscriptiones Latinae Selectae, Berlin,
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Centumvirorum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Centumvirorum_CIL.htm</small>
 
 
 > CIL XI, n. 3805 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -947,7 +947,7 @@ Kenyon & Bell, Greek Papyri in the British Museum, London, 1907, n. 1171 v (c) ;
 
 ### 【版】Pippidi
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Laberii_Maximi_.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Laberii_Maximi_.gr.html</small>
 
 
 > ( D. M. Pippidi, Inscriptiones Daciae et Scythiae Minoris antiquae.., I, Bucuresti, 1983, n. 68 ).
@@ -975,7 +975,7 @@ Pârvan, Histria, 4, 1916, pp. 558-593, n. 16 ; AE 1919, n. 10 ; Wilhelm, Anzeig
 
 ### 【版】AE
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Laberii_Maximi_AE_.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Laberii_Maximi_AE_.gr.html</small>
 
 
 > AE 1919, n. 10 ( Epigraphische Datenbank Heidelberg ).
@@ -1096,7 +1096,7 @@ Keil, JÖAI, 23, 1926, pp. 280-286 ; Robert, BCH, 53, 1929, p. 151 ; Hondius, Su
 
 ### 【版】Wankel
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Ephesios4.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Ephesios4.htm</small>
 
 
 > ( H. Wankel, Die Inschriften von Ephesos, Ia, Bonn, 1979, n. 19 A + Add. p. 2 ).
@@ -1124,7 +1124,7 @@ CIL III, n. 6066, 6067, 6068, 6069, 6091, 7124, 7125, 14195-19, 14195-20, 14195-
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Ephesios4_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Ephesios4_CIL.htm</small>
 
 
 > CIL III, n. 6066 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1156,7 +1156,7 @@ CIL III, n. 6066, 6067, 6068, 6069, 6091, 7124, 7125, 14195-19, 14195-20, 14195-
 
 ### 【版】Wankel
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Ephesios5.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Ephesios5.htm</small>
 
 
 > ( H. Wankel, Die Inschriften von Ephesos, Ia, Bonn, 1979, n. 19 B ).
@@ -1179,7 +1179,7 @@ CIL III, n. 6073 and 7129 ; Curtius, Hermes, 4, 1870, p. 217 ; Dessau, Inscripti
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Ephesios5_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Ephesios5_CIL.htm</small>
 
 
 > CIL III, n. 6073 ( Epigraphik Datenbank Clauss/Slaby ).

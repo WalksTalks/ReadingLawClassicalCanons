@@ -10,7 +10,7 @@
 
 ## 第1部　検察側証人：船大工ウィリアム・パーセル（9月13日）
 
-〔出典：https://whalesite.org/pitcairn/fatefulvoyage/trial/trialDPurcell.html〕
+〔出典：<https://whalesite.org/pitcairn/fatefulvoyage/trial/trialDPurcell.html>（⚠️海外サイト）〕
 
 ### 第1部 ¶475
 
@@ -1894,7 +1894,7 @@
 
 ## 第1部　検察側証人：海軍大尉（当時海軍士官候補生）トーマス・ヘイワード（9月14日）
 
-〔出典：https://whalesite.org/pitcairn/fatefulvoyage/trial/trialEHayward.html〕
+〔出典：<https://whalesite.org/pitcairn/fatefulvoyage/trial/trialEHayward.html>（⚠️海外サイト）〕
 
 ### 第1部 ¶663
 

@@ -22,7 +22,7 @@
 
 ### 【版】Clark
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexproMarcello.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexproMarcello.htm</small>
 
 
 > Latin text ( Clark, 1918 )
@@ -42,7 +42,7 @@
 
 ### 【版】本文（ラテン語）
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/pro_Marcello.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/pro_Marcello.htm</small>
 
 
 > ( A. Clark, Cicero, Orationes, Oxford, 1918 ).

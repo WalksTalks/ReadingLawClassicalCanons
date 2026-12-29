@@ -22,7 +22,7 @@
 
 ### 【版】Kempf
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexValere.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexValere.htm</small>
 
 
 > ~ Latin text : Kempf, 1888 ~ Liber I Liber II Liber III Liber IV Liber V Liber VI Liber VII Liber VIII Liber IX – ~ French text : Constant, 1935 ~ Livre I Livre II Livre III Livre IV Livre V Livre VI Livre VII Livre VIII Livre IX – Also see : The Latin Library.
@@ -32,7 +32,7 @@
 
 ### 【版】本文（ラテン語）1
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Valere1_lat.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Valere1_lat.htm</small>
 
 
 > ( C. Kempf, Valerii Maximi Factorum et dictorum memorabilium libri novem, 2nd ed., Leipzig, 1888 ).
@@ -884,7 +884,7 @@
 
 ### 【版】本文（ラテン語）2
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Valere2_lat.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Valere2_lat.htm</small>
 
 
 > ( C. Kempf, Valerii Maximi Factorum et dictorum memorabilium libri novem, 2nd ed., Leipzig, 1888 ).

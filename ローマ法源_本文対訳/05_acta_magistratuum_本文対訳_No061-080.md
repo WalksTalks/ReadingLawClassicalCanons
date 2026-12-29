@@ -358,7 +358,7 @@ Seyrig, Syria, 27, 1950, pp. 32-34 ; Lewis & Reinhold, Roman Civilization, I, Ne
 
 ### 【版】R
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Edictum1_Riccobono.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Edictum1_Riccobono.html</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 315-317, n. 56 ).
@@ -386,7 +386,7 @@ Scialoja, BIDR, 9, 1896-97, pp. 183-184 = St. giur., II, 1934, pp. 81 ss. ; Dare
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Leges/twelve_Girard.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Leges/twelve_Girard.html</small>
 
 
 ※ ジラール＆サンによる十二表法の復元。法文を引用する後代の著作家の文脈も含めて掲げる版。大文字部分は古い法文そのものとされる引用、小文字部分は後代の著作家の文章。各断片末尾の典拠は、新たに訳した断片では括弧内に示し、ブルンス版・リッコボーノ版と共通する断片では省略した（試訳、定訳未確認）。
@@ -1136,7 +1136,7 @@ Alessandro d'Alessandro, Dies geniales, Roma, 1520 ; Turnebus, Adversariorum lib
 
 ### 【版】G
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Edictum1_Girard.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Edictum1_Girard.html</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 348-351, n. 4 ).
@@ -1169,7 +1169,7 @@ Scialoja, BIDR, 9, 1896-97, pp. 183-184 = St. giur., II, 1934, pp. 81 ss. ; Dare
 
 ### 【版】DDBDP
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Edictum1_DDDBP_.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Edictum1_DDDBP_.gr.html</small>
 
 
 > ChLA X, 416 = BGU II, 628 v = W. Chr. 462 = CPL 103 ( DDBDP ).
@@ -1192,7 +1192,7 @@ Scialoja, BIDR, 9, 1896-97, pp. 183-184 = St. giur., II, 1934, pp. 81 ss. ; Dare
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Leges/twelve_Girard.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Leges/twelve_Girard.html</small>
 
 
 ※ ジラール＆サンによる十二表法の復元。法文を引用する後代の著作家の文脈も含めて掲げる版。大文字部分は古い法文そのものとされる引用、小文字部分は後代の著作家の文章。各断片末尾の典拠は、新たに訳した断片では括弧内に示し、ブルンス版・リッコボーノ版と共通する断片では省略した（試訳、定訳未確認）。
@@ -1942,7 +1942,7 @@ Alessandro d'Alessandro, Dies geniales, Roma, 1520 ; Turnebus, Adversariorum lib
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Edictum1_Girard.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Edictum1_Girard.html</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 348-351, n. 4 ).

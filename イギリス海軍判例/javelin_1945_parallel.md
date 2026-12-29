@@ -17,8 +17,8 @@ Discovery カタログ（API 経由で照会）で確認した結果は次のと
 
 - 所属系列：ADM 116「Admiralty: Record Office: Cases」。上位の分類見出しは「MUTINIES (67)」（Discovery ID C70343）。同じ見出しの下には、HMS NORTHWAY（ADM 116/6422）、HMS LOTHIAN（ADM 116/6423）、BYMS 2014（ADM 116/6424）、HMS APOLLO（ADM 116/6425）の事件ファイルが並んでいます。
 - カタログの URL：
-  - https://discovery.nationalarchives.gov.uk/details/r/C11060394
-  - https://discovery.nationalarchives.gov.uk/details/r/C11060395
+  - ⚠️海外サイト：https://discovery.nationalarchives.gov.uk/details/r/C11060394
+  - ⚠️海外サイト：https://discovery.nationalarchives.gov.uk/details/r/C11060395
 - カタログには、ファイルの中身の一覧（軍法会議の議事録本文、審理前の取調記録、査問委員会の報告、海軍本部内の意見書、刑期見直しの書類などが含まれているかどうか）は載っていません。そのため、逐語的な議事録がこの2巻に含まれているかどうかは、原本を閲覧するか複製を取り寄せないと確かめられません。
 - 閲覧方法：デジタル化されていないため、キュー（Kew）での閲覧、または Discovery を通じた複製（デジタル・紙）の注文が必要です。
 
@@ -34,9 +34,9 @@ Discovery カタログ（API 経由で照会）で確認した結果は次のと
 
 | # | 日付 | 種別 | 出典表記 | URL |
 |---|---|---|---|---|
-| A | 1945年11月22日 | 書面答弁（Written Answer） | HC Deb 22 November 1945 vol 416 c757W | https://api.parliament.uk/historic-hansard/written-answers/1945/nov/22/hms-javelin-incident-inquiry |
-| B | 1945年12月12日 | 口頭答弁 | HC Deb 12 December 1945 vol 417 c385 | https://api.parliament.uk/historic-hansard/commons/1945/dec/12/hms-javelin-incident |
-| C | 1945年12月19日 | 口頭答弁および補足質問 | HC Deb 19 December 1945 vol 417 cc1314–6 | https://api.parliament.uk/historic-hansard/commons/1945/dec/19/hms-javelin-mutiny （指示された現行サイト https://hansard.parliament.uk/commons/1945-12-19/debates/62598691-d5a0-4ec1-8437-c8cb8fee38f6/HmsJavelin(Mutiny) は、こちらからの取得では HTTP 403 の bot 確認ページを返しました。本文は上記の Historic Hansard 版から取得しています。） |
+| A | 1945年11月22日 | 書面答弁（Written Answer） | HC Deb 22 November 1945 vol 416 c757W | ⚠️海外サイト：https://api.parliament.uk/historic-hansard/written-answers/1945/nov/22/hms-javelin-incident-inquiry |
+| B | 1945年12月12日 | 口頭答弁 | HC Deb 12 December 1945 vol 417 c385 | ⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1945/dec/12/hms-javelin-incident |
+| C | 1945年12月19日 | 口頭答弁および補足質問 | HC Deb 19 December 1945 vol 417 cc1314–6 | ⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1945/dec/19/hms-javelin-mutiny （指示された現行サイト ⚠️海外サイト：https://hansard.parliament.uk/commons/1945-12-19/debates/62598691-d5a0-4ec1-8437-c8cb8fee38f6/HmsJavelin(Mutiny) は、こちらからの取得では HTTP 403 の bot 確認ページを返しました。本文は上記の Historic Hansard 版から取得しています。） |
 
 網羅性の確認：Historic Hansard の「sittings」日別ページ（両院の議事・書面答弁を含む）を、1945年9月1日から1946年12月31日まで1日ずつ取得し、「Javelin」を検索しました。該当したのは上の3日（1945年11月22日、12月12日、12月19日）だけでした。
 
@@ -46,8 +46,8 @@ Discovery カタログ（API 経由で照会）で確認した結果は次のと
 - Internet Archive の全文検索（「Javelin」＋「mutiny」、「Javelin」＋「court martial」）では、本件の議事録や海軍本部報告書のデジタル化資料は見つかりませんでした。
 - Wikisource、Trove、英国新聞アーカイブ（British Newspaper Archive）についても検索しましたが、本件の軍法会議の逐語記録や海軍本部公式報告の公開全文は見つかりませんでした。英国新聞アーカイブは有料サービスで、本文は確認していません。
 - 二次資料（参考にとどめ、対訳には含めていません）：
-  - Peter Daniel「The Mutiny on the Javelin」（*The Mariner's Mirror*, 1999年11月）。当事者による回想です。https://snr.org.uk/mutiny-javelin/ （なお、この要旨には「September 1946」とありますが、事件は1945年9月です。）
-  - K.D.M. Cameron（当時 RNVR 少尉）による回想。https://web.archive.org/web/20170211075618/http://www.hms-javelin.co.uk/hms-javelin-mutiny.htm
+  - Peter Daniel「The Mutiny on the Javelin」（*The Mariner's Mirror*, 1999年11月）。当事者による回想です。⚠️海外サイト：https://snr.org.uk/mutiny-javelin/ （なお、この要旨には「September 1946」とありますが、事件は1945年9月です。）
+  - K.D.M. Cameron（当時 RNVR 少尉）による回想。⚠️海外サイト：https://web.archive.org/web/20170211075618/http://www.hms-javelin.co.uk/hms-javelin-mutiny.htm
   - 海軍大臣は12月19日の答弁で「私自身が証拠のすべての言葉に目を通した」と述べています。このことから、審理記録（証拠）が海軍本部に存在したことはわかりますが、その本文は公開されていません。
 
 ### 1.5 表記上の注意
@@ -60,7 +60,7 @@ Discovery カタログ（API 経由で照会）で確認した結果は次のと
 ## 第2節　文書A：1945年11月22日 下院 書面答弁「H.M.S. "JAVELIN" (INCIDENT, INQUIRY)」
 
 出典：HC Deb 22 November 1945 vol 416 c757W
-URL：https://api.parliament.uk/historic-hansard/written-answers/1945/nov/22/hms-javelin-incident-inquiry
+URL：⚠️海外サイト：https://api.parliament.uk/historic-hansard/written-answers/1945/nov/22/hms-javelin-incident-inquiry
 
 | English (verbatim) | 日本語訳 |
 |---|---|
@@ -74,7 +74,7 @@ URL：https://api.parliament.uk/historic-hansard/written-answers/1945/nov/22/hms
 ## 第3節　文書B：1945年12月12日 下院 口頭答弁「H.M.S. "Javelin" (Incident)」
 
 出典：HC Deb 12 December 1945 vol 417 c385
-URL：https://api.parliament.uk/historic-hansard/commons/1945/dec/12/hms-javelin-incident
+URL：⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1945/dec/12/hms-javelin-incident
 
 | English (verbatim) | 日本語訳 |
 |---|---|
@@ -88,7 +88,7 @@ URL：https://api.parliament.uk/historic-hansard/commons/1945/dec/12/hms-javelin
 ## 第4節　文書C：1945年12月19日 下院 口頭答弁「H.M.S. "Javelin" (Mutiny)」（全文）
 
 出典：HC Deb 19 December 1945 vol 417 cc1314–6
-URL：https://api.parliament.uk/historic-hansard/commons/1945/dec/19/hms-javelin-mutiny
+URL：⚠️海外サイト：https://api.parliament.uk/historic-hansard/commons/1945/dec/19/hms-javelin-mutiny
 
 | English (verbatim) | 日本語訳 |
 |---|---|

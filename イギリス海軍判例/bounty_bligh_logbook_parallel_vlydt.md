@@ -12,7 +12,7 @@
 
 ## Bligh's Vlydt Journal Introduction
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/vlydt/000.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/vlydt/000.html>（⚠️海外サイト）
 
 ### Bligh's Vlydt Journal Introduction — 見出し（ブロック 4517）
 
@@ -66,7 +66,7 @@
 
 ## Bligh's Vlydt Journal Oct 17-Nov 1, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/vlydt/891017.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/vlydt/891017.html>（⚠️海外サイト）
 
 ### Bligh's Vlydt Journal Oct 17-Nov 1, 1789 — 見出し（ブロック 4522）
 
@@ -108,7 +108,7 @@ Nov'r. / Sund'y | 1 | S / SSE / SE / So. | SWbW½W | 147 | 18°..15′S | 83°..
 
 ## Bligh's Vlydt Journal Nov 2-20, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/vlydt/891102.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/vlydt/891102.html>（⚠️海外サイト）
 
 ### Bligh's Vlydt Journal Nov 2-20, 1789 — 見出し（ブロック 4524）
 
@@ -153,7 +153,7 @@ Friday | 20 | ENE / NEbE | S65°W | 138 | 29°..36′ | 48..48 |  | Varia'n PM 2
 
 ## Bligh's Vlydt Journal Nov 21-Dec 5, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/vlydt/891121.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/vlydt/891121.html>（⚠️海外サイト）
 
 ### Bligh's Vlydt Journal Nov 21-Dec 5, 1789 — 見出し（ブロック 4526）
 
@@ -194,7 +194,7 @@ Saturd'y | 5 | Calm / N | S73°W | 69 | 34..55 | 37°37′ | 30..08 | 28..20a / 
 
 ## Bligh's Vlydt Journal Dec 6-17, 1789
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/vlydt/891206.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/vlydt/891206.html>（⚠️海外サイト）
 
 ### Bligh's Vlydt Journal Dec 6-17, 1789 — 見出し（ブロック 4528）
 
@@ -232,7 +232,7 @@ Thursday | 17th | Wly |  |  |  |  |  |  |  |  | Do Wr. This afternoon we got int
 
 ## Bligh's Vlydt Journal Cape of Good Hope
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/vlydt/891218.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/vlydt/891218.html>（⚠️海外サイト）
 
 ### Bligh's Vlydt Journal Cape of Good Hope — 見出し（ブロック 4530）
 
@@ -606,7 +606,7 @@ Thursday | 17th | Wly |  |  |  |  |  |  |  |  | Do Wr. This afternoon we got int
 
 ## Bligh's Vlydt Journal Jan 3-26, 1790
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/vlydt/900103.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/vlydt/900103.html>（⚠️海外サイト）
 
 ### Bligh's Vlydt Journal Jan 3-26, 1790 — 見出し（ブロック 4567）
 
@@ -657,7 +657,7 @@ Tuesd'y | 26 | SEbE | NWbN | 79 | 0..8S | 18..5 |  | 11..20a / 11..15m | 71..19 
 
 ## Bligh's Vlydt Journal Jan 27-Feb 17, 1790
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/vlydt/900127.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/vlydt/900127.html>（⚠️海外サイト）
 
 ### Bligh's Vlydt Journal Jan 27-Feb 17, 1790 — 見出し（ブロック 4569）
 
@@ -705,7 +705,7 @@ Wednesd'y | 17th | ENE to / ESE | NbW | 58 | 22..33 | 38..00 |  | 5..30a / 6..50
 
 ## Bligh's Vlydt Journal Feb 18-Mar 3, 1790
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/vlydt/900218.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/vlydt/900218.html>（⚠️海外サイト）
 
 ### Bligh's Vlydt Journal Feb 18-Mar 3, 1790 — 見出し（ブロック 4571）
 
@@ -746,7 +746,7 @@ Wednesd'y | 3rd | SWly / NW / West / SW / NW / WNW / NNW | N51°E | 94 | 41°..4
 
 ## Bligh's Vlydt Journal Mar 4-11, 1790
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/vlydt/900304.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/vlydt/900304.html>（⚠️海外サイト）
 
 ### Bligh's Vlydt Journal Mar 4-11, 1790 — 見出し（ブロック 4573）
 
@@ -782,7 +782,7 @@ Thursday | 11th | WbN /  / West /  / WSW /  / SW /  / SWbS | E¼N | 133 | 49..27
 
 ## Bligh's Vlydt Journal Mar 12-13, 1790
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/vlydt/900312.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/vlydt/900312.html>（⚠️海外サイト）
 
 ### Bligh's Vlydt Journal Mar 12-13, 1790 — 見出し（ブロック 4575）
 
@@ -814,7 +814,7 @@ Saturday | 13th | Wly |  |  |  |  |  |  | 36°..57′ | 70 | PM Thick Foggy Wr. 
 
 ### Log of the Proceedings of His Majestys Ship Bounty in a Voyage to the South Seas, (to take the Breadfruit plant from the Society Islands to the West Indies,) under the Command of Lieutenant William Bligh, 1 Dec. 1787 - 22 Oct. 1788 - file 62（ブロック 4577）
 
-- 出典：<https://www.sl.nsw.gov.au/collection-items/log-proceedings-his-majestys-ship-bounty-voyage-south-seas-take-breadfruit-plant>
+- 出典：<https://www.sl.nsw.gov.au/collection-items/log-proceedings-his-majestys-ship-bounty-voyage-south-seas-take-breadfruit-plant>（⚠️海外サイト）
 
 **English**
 
@@ -842,7 +842,7 @@ Saturday | 13th | Wly |  |  |  |  |  |  | 36°..57′ | 70 | PM Thick Foggy Wr. 
 
 ### Log of the Proceedings of His Majestys Ship Bounty in a Voyage to the South Seas, (to take the Breadfruit plant from the Society Islands to the West Indies,) under the Command of Lieutenant William Bligh, 1 Dec. 1787 - 22 Oct. 1788 - file 63（ブロック 4578）
 
-- 出典：<https://www.sl.nsw.gov.au/collection-items/log-proceedings-his-majestys-ship-bounty-voyage-south-seas-take-breadfruit-plant-0>
+- 出典：<https://www.sl.nsw.gov.au/collection-items/log-proceedings-his-majestys-ship-bounty-voyage-south-seas-take-breadfruit-plant-0>（⚠️海外サイト）
 
 **English**
 
@@ -858,7 +858,7 @@ Saturday | 13th | Wly |  |  |  |  |  |  | 36°..57′ | 70 | PM Thick Foggy Wr. 
 
 ### Log of the Proceedings of His Majestys Ship Bounty in a Voyage to the South Seas, (to take the Breadfruit plant from the Society Islands to the West Indies,) under the Command of Lieutenant William Bligh, 1 Dec. 1787 - 22 Oct. 1788 - file 64（ブロック 4579）
 
-- 出典：<https://www.sl.nsw.gov.au/collection-items/log-proceedings-his-majestys-ship-bounty-voyage-south-seas-take-breadfruit-plant-1>
+- 出典：<https://www.sl.nsw.gov.au/collection-items/log-proceedings-his-majestys-ship-bounty-voyage-south-seas-take-breadfruit-plant-1>（⚠️海外サイト）
 
 **English**
 
@@ -906,7 +906,7 @@ Saturday | 13th | Wly |  |  |  |  |  |  | 36°..57′ | 70 | PM Thick Foggy Wr. 
 
 ### Log of the Proceedings of His Majestys Ship Bounty in a Voyage to the South Seas, (to take the Breadfruit plant from the Society Islands to the West Indies,) under the Command of Lieutenant William Bligh, 1 Dec. 1787 - 22 Oct. 1788 - file 65（ブロック 4580）
 
-- 出典：<https://www.sl.nsw.gov.au/collection-items/log-proceedings-his-majestys-ship-bounty-voyage-south-seas-take-breadfruit-plant-2>
+- 出典：<https://www.sl.nsw.gov.au/collection-items/log-proceedings-his-majestys-ship-bounty-voyage-south-seas-take-breadfruit-plant-2>（⚠️海外サイト）
 
 **English**
 
@@ -974,7 +974,7 @@ Saturday | 13th | Wly |  |  |  |  |  |  | 36°..57′ | 70 | PM Thick Foggy Wr. 
 
 ### Log of the Proceedings of His Majestys Ship Bounty in a Voyage to the South Seas, (to take the Breadfruit plant from the Society Islands to the West Indies,) under the Command of Lieutenant William Bligh, 1 Dec. 1787 - 22 Oct. 1788 - file 66（ブロック 4581）
 
-- 出典：<https://www.sl.nsw.gov.au/collection-items/log-proceedings-his-majestys-ship-bounty-voyage-south-seas-take-breadfruit-plant-3>
+- 出典：<https://www.sl.nsw.gov.au/collection-items/log-proceedings-his-majestys-ship-bounty-voyage-south-seas-take-breadfruit-plant-3>（⚠️海外サイト）
 
 **English**
 
@@ -992,7 +992,7 @@ Saturday | 13th | Wly |  |  |  |  |  |  | 36°..57′ | 70 | PM Thick Foggy Wr. 
 
 ### Log of the Proceedings of His Majestys Ship Bounty in a Voyage to the South Seas, (to take the Breadfruit plant from the Society Islands to the West Indies,) under the Command of Lieutenant William Bligh, 1 Dec. 1787 - 22 Oct. 1788 - file 67（ブロック 4582）
 
-- 出典：<https://www.sl.nsw.gov.au/collection-items/log-proceedings-his-majestys-ship-bounty-voyage-south-seas-take-breadfruit-plant-4>
+- 出典：<https://www.sl.nsw.gov.au/collection-items/log-proceedings-his-majestys-ship-bounty-voyage-south-seas-take-breadfruit-plant-4>（⚠️海外サイト）
 
 **English**
 

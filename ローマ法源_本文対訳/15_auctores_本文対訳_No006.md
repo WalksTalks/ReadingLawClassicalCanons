@@ -22,7 +22,7 @@
 
 ### 【版】Clark
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexproMilone.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexproMilone.htm</small>
 
 
 > Latin text ( Clark, 1918 )
@@ -47,7 +47,7 @@
 
 ### 【版】本文（ラテン語）1
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/pro_Milone_Clark.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/pro_Milone_Clark.htm</small>
 
 
 > ( A. Clark, Cicero, Orationes, Oxford, 1918 ).
@@ -469,7 +469,7 @@
 
 ### 【版】本文（ラテン語）2
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/pro_Milone.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/pro_Milone.htm</small>
 
 
 > ( J.-B. Greenough & G. L. Kittredge, Select Orations and Letters of Cicero, Boston, 1896 ).

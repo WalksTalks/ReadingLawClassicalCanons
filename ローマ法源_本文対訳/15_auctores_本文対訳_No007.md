@@ -22,7 +22,7 @@
 
 ### 【版】Mueller
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexDeLegibus.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/indexDeLegibus.htm</small>
 
 
 > ~ Latin text : Mueller, 1933 ~ Liber I Liber II Liber III ~ French text : Appuhn, 1954 ~ Livre I Livre II Livre III Also see : IntraText.
@@ -32,7 +32,7 @@
 
 ### 【版】本文（ラテン語）1
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/delegibus1_lat.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/delegibus1_lat.htm</small>
 
 
 > ( C. F. W. Mueller, M. Tullius Cicero, De legibus libri tres, Leipzig, 1933 ).
@@ -759,7 +759,7 @@
 
 ### 【版】本文（ラテン語）2
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/delegibus2_lat.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/delegibus2_lat.htm</small>
 
 
 > ( C. F. W. Mueller, M. Tullius Cicero, De legibus libri tres, Leipzig, 1933 ).
@@ -1562,7 +1562,7 @@
 
 ### 【版】本文（ラテン語）3
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/delegibus3_lat.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/delegibus3_lat.htm</small>
 
 
 > ( C. F. W. Mueller, M. Tullius Cicero, De legibus libri tres, Leipzig, 1933 ).

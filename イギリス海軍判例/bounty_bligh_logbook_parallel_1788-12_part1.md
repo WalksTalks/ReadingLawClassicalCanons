@@ -10,7 +10,7 @@
 
 ## Bounty Logbook Dec 1, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881201.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881201.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 1, 1788 — 見出し（ブロック 1823）
 
@@ -104,7 +104,7 @@
 
 ## Bounty Logbook Dec 2, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881202.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881202.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 2, 1788 — 見出し（ブロック 1832）
 
@@ -178,7 +178,7 @@
 
 ## Bounty Logbook Dec 3, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881203.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881203.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 3, 1788 — 見出し（ブロック 1839）
 
@@ -302,7 +302,7 @@
 
 ## Bounty Logbook Dec 4, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881204.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881204.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 4, 1788 — 見出し（ブロック 1851）
 
@@ -396,7 +396,7 @@
 
 ## Bounty Logbook Dec 5, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881205.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881205.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 5, 1788 — 見出し（ブロック 1860）
 
@@ -470,7 +470,7 @@
 
 ## Bounty Logbook Dec 6, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881206.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881206.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 6, 1788 — 見出し（ブロック 1867）
 
@@ -594,7 +594,7 @@
 
 ## Bounty Logbook Dec 7, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881207.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881207.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 7, 1788 — 見出し（ブロック 1879）
 
@@ -658,7 +658,7 @@
 
 ## Bounty Logbook Dec 8, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881208.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881208.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 8, 1788 — 見出し（ブロック 1885）
 
@@ -907,7 +907,7 @@ Areva Erryah ........ Yellow
 
 ## Bounty Logbook Dec 9, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881209.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881209.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 9, 1788 — 見出し（ブロック 1909）
 
@@ -981,7 +981,7 @@ Areva Erryah ........ Yellow
 
 ## Bounty Logbook Dec 10, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881210.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881210.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 10, 1788 — 見出し（ブロック 1916）
 
@@ -1095,7 +1095,7 @@ Areva Erryah ........ Yellow
 
 ## Bounty Logbook Dec 11, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881211.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881211.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 11, 1788 — 見出し（ブロック 1927）
 
@@ -1209,7 +1209,7 @@ Areva Erryah ........ Yellow
 
 ## Bounty Logbook Dec 12, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881212.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881212.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 12, 1788 — 見出し（ブロック 1938）
 
@@ -1313,7 +1313,7 @@ Areva Erryah ........ Yellow
 
 ## Bounty Logbook Dec 13, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881213.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881213.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 13, 1788 — 見出し（ブロック 1948）
 
@@ -1397,7 +1397,7 @@ Areva Erryah ........ Yellow
 
 ## Bounty Logbook Dec 14, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881214.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881214.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 14, 1788 — 見出し（ブロック 1956）
 
@@ -1541,7 +1541,7 @@ Areva Erryah ........ Yellow
 
 ## Bounty Logbook Dec 15, 1788
 
-- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881215.html>
+- 出典：<https://whalesite.org/pitcairn/fatefulvoyage/logbook/log881215.html>（⚠️海外サイト）
 
 ### Bounty Logbook Dec 15, 1788 — 見出し（ブロック 1970）
 

@@ -22,7 +22,7 @@
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Onesimi_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Onesimi_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 163-165, n. 53 ) .
@@ -44,7 +44,7 @@ CIL III (1873), n. 6998 = 13652 ; Dessau, Inscriptiones Latinae Selectae, Berlin
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_CIL.htm</small>
 
 
 > CIL III, p. 924 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -66,7 +66,7 @@ Huschke, ZGR, 12, 1845, pp. 173-219 ; CIL III (1873), p. 924 ; Marquardt, Manuel
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Silvani_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Silvani_CIL.html</small>
 
 
 > CIL X, n. 444 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -88,7 +88,7 @@ Henzen & Orelli, Inscriptionum Latinarum amplissima collectio, III, Zürich, 185
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Arae_urbanae_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Arae_urbanae_CIL.htm</small>
 
 
 > CIL VI, n. 826 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -110,7 +110,7 @@ Gruter, Inscriptionum Romanarum Corpus absolutissimum, Heidelberg, 1602, p. 61 ;
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Veleiate_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Veleiate_CIL.html</small>
 
 
 > CIL XI, n. 1147 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -184,7 +184,7 @@ Maffei, Museum Veronense, Verona, 1749, pp. 301 ss. ; Muratori, Symbolae Littera
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Onesimi_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Onesimi_CIL.html</small>
 
 
 > CIL III, n. 6998 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -215,7 +215,7 @@ CIL III (1873), n. 6998 = 13652 ; Dessau, Inscriptiones Latinae Selectae, Berlin
 
 ### 【版】Sanz Palom
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Frag_Hadriana1.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Frag_Hadriana1.htm</small>
 
 
 > ( G. Sanz Palomera, Gerión, 25, 2007, pp. 378-379 ).
@@ -239,7 +239,7 @@ De Vos, Rus Africum : Terra, acqua, olio nell’Africa settentrionale : Scavo e 
 
 ### 【版】AE
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Frag_Hadriana2.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Frag_Hadriana2.htm</small>
 
 
 > AE 2001, n. 2083 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -272,7 +272,7 @@ De Vos, Rus Africum : Terra, acqua, olio nell’Africa settentrionale : Scavo e 
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/eborariorum_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/eborariorum_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 94-96, n. 33 ).
@@ -302,7 +302,7 @@ Borsari, BCAR, 15, 1887, pp. 3-7 ; Hülsen, Mitt. kais. arch. Inst. in Rom., 188
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Libellus_CIL.htm</small>
 
 
 > CIL III, p. 924 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -324,7 +324,7 @@ Huschke, ZGR, 12, 1845, pp. 173-219 ; CIL III (1873), p. 924 ; Marquardt, Manuel
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Silvani_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Silvani_CIL.html</small>
 
 
 > CIL X, n. 444 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -346,7 +346,7 @@ Henzen & Orelli, Inscriptionum Latinarum amplissima collectio, III, Zürich, 185
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Arae_urbanae_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Arae_urbanae_CIL.htm</small>
 
 
 > CIL VI, n. 826 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -368,7 +368,7 @@ Gruter, Inscriptionum Romanarum Corpus absolutissimum, Heidelberg, 1602, p. 61 ;
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Veleiate_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Veleiate_CIL.html</small>
 
 
 > CIL XI, n. 1147 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -442,7 +442,7 @@ Maffei, Museum Veronense, Verona, 1749, pp. 301 ss. ; Muratori, Symbolae Littera
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Onesimi_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Onesimi_CIL.html</small>
 
 
 > CIL III, n. 6998 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -464,7 +464,7 @@ CIL III (1873), n. 6998 = 13652 ; Dessau, Inscriptiones Latinae Selectae, Berlin
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/eborariorum_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/eborariorum_CIL.html</small>
 
 
 > CIL VI, n. 33885 ( Epigraphik Datenbank Clauss/Slaby ).

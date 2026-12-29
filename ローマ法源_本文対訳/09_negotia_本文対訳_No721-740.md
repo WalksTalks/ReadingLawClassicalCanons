@@ -658,7 +658,7 @@ Rea, The Oxyrhynchus Papyri, LVIII, London, 1991, n. 3933 ; JJP, 23, 1993, p. 13
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Ravenna_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Ravenna_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 446-450, n. 140 ).
@@ -690,7 +690,7 @@ Maffei, Istoria Diplomatica..., Mantova, 1727, pp. 165-166 ; Tassin & Toustain, 
 
 ### 【版】Tjäder
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Ravenna_DDBDP.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Ravenna_DDBDP.htm</small>
 
 
 > P. Ital. II, 37 ( Duke Data Bank of Documentary Papyri ).

@@ -452,7 +452,7 @@ Picard, Ephèse et Claros, Paris, 1922, p. 145, n. 5 ; Roussel in Supplementum E
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Paullus_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Paullus_Girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 343-344, n. 1 ).
@@ -476,7 +476,7 @@ Girard & Senn, Les lois des Romains, Napoli, 1977, pp. 343-344, n. 1 ; Michel in
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Paullus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Paullus_CIL.htm</small>
 
 
 > CIL II, n. 5041 = CIL I2, n. 614 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -602,7 +602,7 @@ Dittenberger et al., Sylloge inscriptionum graecarum, 3rd ed., Leipzig, 1915-24,
 
 ### 【版】Flacel
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Amphictiones1.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Amphictiones1.gr.html</small>
 
 
 > ( R. Flacelière in G. Colin, Fouilles de Delphes, III, 4, 2, Paris, 1954, n. 160 ).
@@ -625,7 +625,7 @@ Couve, BCH, 18, 1894, pp. 249 ss. ; Pomtow, Philologus, 54, 1895, p. 358, n. 3 ;
 
 ### 【版】Lefèvre
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Amphictiones2.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Amphictiones2.gr.html</small>
 
 
 > ( F. Lefèvre, Corpus des inscriptions de Delphes, IV, Paris, 2002, n. 105 ).
@@ -818,7 +818,7 @@ Xanthudidis, 'Αρχ. Ἐφ., 1920, pp. 82 ss. ; Crönert in Supplementum Epigra
 
 ### 【版】Br
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Pontificum_bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Pontificum_bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 249, n. 76 ).
@@ -858,7 +858,7 @@ Krauter, Bürgerrecht und Kultteilnahme, Berlin, 2004, p. 282 ; Pighi, La religi
 
 ### 【版】Ricc
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Pontificum_riccobono.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Pontificum_riccobono.htm</small>
 
 
 > ( S. Riccobono, Fontes iuris Romani antejustiniani, I, Firenze, 1941, pp. 330-331, n. 63 ).
@@ -883,7 +883,7 @@ Krauter, Bürgerrecht und Kultteilnahme, Berlin, 2004, p. 282 ; Pighi, La religi
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Pontificum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Pontificum_CIL.htm</small>
 
 
 > CIL X, n. 8259 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1140,7 +1140,7 @@ Segre, Rivista di filologia, 66, 1938, pp. 253-263 ; Robert, REG, 52, 1939, p. 4
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Praetoris_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Praetoris_Girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 346-347, n. 3 ).
@@ -1178,7 +1178,7 @@ Lanciani, BCAR, 10, 1882, p. 159 / 12, 1884, p. 59 ; CIL I2, n. 838-839 = CIL VI
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Edicta/Praetoris_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Edicta/Praetoris_CIL.htm</small>
 
 
 > CIL VI, n. 31614-31615 ( Epigraphik Datenbank Clauss/Slaby ).

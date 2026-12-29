@@ -15,7 +15,7 @@
 
 ### 【版】本文（ラテン語）2
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/serv6.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/serv6.htm</small>
 
 
 > Servii Grammatici in Vergilii Aeneidos : Lib. 6 ( Thilo )

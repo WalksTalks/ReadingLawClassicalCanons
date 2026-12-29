@@ -58,7 +58,7 @@ Asimov, The Roman Empire, Boston, 1967 ; Bryce, The Holy Roman Empire, 4th ed., 
 
 ### 【版】Girard
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Veteranum1_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Veteranum1_Girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 496-498, n. 24 ).
@@ -92,7 +92,7 @@ AE 1955, n. 114 ; Lot, Nouvelles recherches sur l'impôt foncier et la capitatio
 
 ### 【版】AE
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Veteranum1_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Veteranum1_AE.htm</small>
 
 
 > AE 1937, n. 6 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -125,7 +125,7 @@ AE 1955, n. 114 ; Lot, Nouvelles recherches sur l'impôt foncier et la capitatio
 
 ### 【版】Kalinka
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Christianis_TAM.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Christianis_TAM.gr.html</small>
 
 
 > ( E. Kalinka, Tituli Asiae Minoris, II, 3, Vienna, 1944, n. 785 ).
@@ -153,7 +153,7 @@ Mommsen, Arch.-epigr. Mitth. aus Oesterreich, XVI, 1893, p. 93 ; Ricci, BIDR, 18
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Veteranum1_AE.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Veteranum1_AE.htm</small>
 
 
 > AE 1937, n. 6 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -177,7 +177,7 @@ AE 1955, n. 114 ; Lot, Nouvelles recherches sur l'impôt foncier et la capitatio
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Christianis_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Christianis_CIL.html</small>
 
 
 > CIL III, Suppl. 2, n. 12132 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -255,7 +255,7 @@ Asimov, The Roman Empire, Boston, 1967 ; Bryce, The Holy Roman Empire, 4th ed., 
 
 ### 【版】M
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Accusationibus_codtheod.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Accusationibus_codtheod.htm</small>
 
 
 > Cod. Theod. 9, 5, 1 ( Mommsen & Meyer, Berlin, 1905 ).
@@ -270,7 +270,7 @@ Asimov, The Roman Empire, Boston, 1967 ; Bryce, The Holy Roman Empire, 4th ed., 
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Accusationibus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Accusationibus_CIL.htm</small>
 
 
 > CIL V, n. 2781 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -307,7 +307,7 @@ Muratori, Novus thesaurus veterum inscriptionum..., II, Milano, 1740, p. 580 ; M
 
 ### 【版】K
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Accusationibus_codjust.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Accusationibus_codjust.htm</small>
 
 
 > Cod. Iust. 9, 8, 3 ( Krueger, Berlin, 1877 ).
@@ -342,7 +342,7 @@ Muratori, Novus thesaurus veterum inscriptionum..., II, Milano, 1740, p. 580 ; M
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Accusationibus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Accusationibus_CIL.htm</small>
 
 
 > CIL V, n. 2781 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -379,7 +379,7 @@ Muratori, Novus thesaurus veterum inscriptionum..., II, Milano, 1740, p. 580 ; M
 
 ### 【版】G
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Accusationibus_Girard.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Accusationibus_Girard.htm</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 499-501, n. 25 ).
@@ -412,7 +412,7 @@ Muratori, Novus thesaurus veterum inscriptionum..., II, Milano, 1740, p. 580 ; M
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Accusationibus_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Accusationibus_CIL.htm</small>
 
 
 > CIL V, n. 2781 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -485,7 +485,7 @@ CIL III, Suppl. 2 (1902), n. 12044 = 13569 ; Guarducci, Inscriptiones Creticae, 
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Caesarianos_bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Caesarianos_bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, pp. 267-268, n. 95 ).
@@ -508,7 +508,7 @@ Muratori, Novus thesaurus veterum inscriptionum..., II, Milano, 1740, p. 580 ; H
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Caesarianos_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Caesarianos_CIL.htm</small>
 
 
 > CIL V, n. 2781, ll. 31-34 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -767,7 +767,7 @@ Hombert & Préaux, CE, 14, 1933, pp. 166-167 ; Bilabel & Kiessling, Sammelbuch g
 
 ### 【版】G
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Ablavii_Girard.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Ablavii_Girard.html</small>
 
 
 > ( P. F. Girard & F. Senn, Les lois des Romains, Napoli, 1977, pp. 502-505, n. 26 ).
@@ -825,7 +825,7 @@ Pococke, Inscriptionum antiquarum graecarum et latinarum liber, London, 1752, p.
 
 ### 【版】MAMA
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Ablavii_MAMA.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Ablavii_MAMA.htm</small>
 
 
 > ( Calder, Monumenta Asiae Minoris Antiqua, VII, Manchester, 1956, n. 305 ).
@@ -863,7 +863,7 @@ Pococke, Inscriptionum antiquarum graecarum et latinarum liber, London, 1752, p.
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Ablavii_CIL.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Ablavii_CIL.html</small>
 
 
 > CIL III, n. 352 ( Epigraphik Datenbank Clauss/Slaby ).

@@ -15,7 +15,7 @@
 
 ### 【版】本文（ラテン語）5
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius5_lat.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius5_lat.gr.htm</small>
 
 
 > C. Suetoni Tranquilli : Divus Claudius ( Ihm )
@@ -560,7 +560,7 @@
 
 ### 【版】本文（ラテン語）6
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius6_lat.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius6_lat.gr.htm</small>
 
 
 > C. Suetoni Tranquilli : Nero ( Ihm )

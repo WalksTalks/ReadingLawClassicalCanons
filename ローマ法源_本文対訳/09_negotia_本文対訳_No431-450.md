@@ -158,7 +158,7 @@ Pintaudi, Dostálová & Vidman, Papyri Graecae Wessely Pragenses, II, Firenze, 1
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Fabrum_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Fabrum_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, p. 112, n. 39 ).
@@ -202,7 +202,7 @@ Gruter, Inscriptionum Romanarum Corpus absolutissimum, Heidelberg, 1602, p. 1101
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium1_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium1_CIL.htm</small>
 
 
 > CIL VI, n. 1585 a ( Epigraphik Datenbank Clauss/Slaby ).
@@ -237,7 +237,7 @@ Marini, Gli atti e monumenti de' fratelli Arvali, Roma, 1795, pp. 257 and 423 ; 
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Fabrum_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Fabrum_CIL.htm</small>
 
 
 > CIL XI, n. 970 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -353,7 +353,7 @@ Brashear, Aegyptische Urkunden aus den Königlichen Museen zu Berlin, Griechisch
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Rufi_Bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Rufi_Bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, pp. 404-405, n. 186 ).
@@ -375,7 +375,7 @@ Gruter, Inscriptionum Romanarum Corpus absolutissimum, Heidelberg, 1602, p. 209 
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Rufi_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Rufi_CIL.htm</small>
 
 
 > CIL II, n. 4125 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -407,7 +407,7 @@ Orelli, Inscriptionum Latinarum amplissima collectio, I, Zürich, 1828, n. 897 ;
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium1_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium1_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 359-361, n. 110 ).
@@ -452,7 +452,7 @@ Marini, Gli atti e monumenti de' fratelli Arvali, Roma, 1795, pp. 257 and 423 ; 
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium1_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium1_CIL.htm</small>
 
 
 > CIL VI, n. 1585 a ( Epigraphik Datenbank Clauss/Slaby ).
@@ -522,7 +522,7 @@ Aegyptische Urkunden aus den Königlichen Museen zu Berlin, Griechische Urkunden
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Testamentum_Longini_Arangio.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Testamentum_Longini_Arangio.gr.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 146-153, n. 50 ).
@@ -625,7 +625,7 @@ Karlowa, N. Heidelberg Jahrb., 4, 1894, pp. 189 ss. ; Mommsen, SB Berliner Akad.
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Testamentum_Longini_Bruns.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Testamentum_Longini_Bruns.gr.html</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, pp. 311-315, n. 119 ).
@@ -722,7 +722,7 @@ Papyri Greek and Egyptian : Edited by various hands in honour of Eric Gardner Tu
 
 ### 【版】Arangio
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Puteolani_Arangio.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Puteolani_Arangio.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, p. 113, n. 40 ).
@@ -745,7 +745,7 @@ Brissonius, De formulis et solennibus populi Romani verbis libri VIII, Frankfurt
 
 ### 【版】(icon)
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium1_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Hospitium1_CIL.htm</small>
 
 
 > CIL VI, n. 1585 a ( Epigraphik Datenbank Clauss/Slaby ).
@@ -780,7 +780,7 @@ Marini, Gli atti e monumenti de' fratelli Arvali, Roma, 1795, pp. 257 and 423 ; 
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Puteolani_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Puteolani_CIL.htm</small>
 
 
 > CIL X, n. 1786 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -869,7 +869,7 @@ Grenfell & Hunt, The Oxyrhynchus Papyri, VI, London, 1908, n. 910 ; Hohmann, Zur
 
 ### 【版】Bruns
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_deae_Bruns.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_deae_Bruns.htm</small>
 
 
 > ( C. G. Bruns, Fontes iuris Romani antiqui, I, Tübingen, 1909, p. 374, n. 169 ).
@@ -891,7 +891,7 @@ Boissevain, Mnem, 16, 1888, p. 439 ; Mommsen, BIDR, 1, 1888, p. 129 ; AE 1889, n
 
 ### 【版】CIL
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_deae_CIL.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Tabula_deae_CIL.htm</small>
 
 
 > CIL XIII, n. 8830 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -922,7 +922,7 @@ Boissevain, Mnem, 16, 1888, p. 439 ; Mommsen, BIDR, 1, 1888, p. 129 ; AE 1889, n
 
 ### 【版】Ar
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Datio_tutoris_Arangio.gr.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Datio_tutoris_Arangio.gr.htm</small>
 
 
 > ( V. Arangio-Ruiz, Fontes iuris Romani antejustiniani, III, Firenze, 1943, pp. 68-69, n. 25 ).
@@ -965,7 +965,7 @@ Grenfell, Bodleian Quaterly Review, 2, 1917-19, pp. 259-262 ; AE 1919, 23 ; Mitt
 
 ### 【版】DDBDP
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Datio_tutoris_DDBDP.gr.html</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Datio_tutoris_DDBDP.gr.html</small>
 
 
 > SB III, 6223 = CPL 202 ( Duke Data Bank of Documentary Papyri ).
@@ -997,7 +997,7 @@ Grenfell, Bodleian Quaterly Review, 2, 1917-19, pp. 259-262 ; AE 1919, 23 ; Mitt
 
 ### 【版】Merlin
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Cultor_mancianus_ILTun.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Cultor_mancianus_ILTun.htm</small>
 
 
 > ILTun, n. 630 ( Epigraphik Datenbank Clauss/Slaby ).
@@ -1019,7 +1019,7 @@ Saumagne, CRAI, 1937, pp. 292 ss. ; AE 1938, n. 73 ; Merlin, Inscriptions Latine
 
 ### 【版】Saum
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Negotia/Cultor_mancianus_Saumagne.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Negotia/Cultor_mancianus_Saumagne.htm</small>
 
 
 > ( C. Saumagne et al., Tablettes Albertini..., Paris, 1952, p. 113 ).

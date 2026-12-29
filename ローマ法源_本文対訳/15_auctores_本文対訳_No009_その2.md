@@ -15,7 +15,7 @@
 
 ### 【版】本文（ラテン語）2
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/deofficiis2_lat.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/deofficiis2_lat.htm</small>
 
 
 > ( W. Miller, Cicero, Marcus Tullius. De Officiis, Cambridge, 1913 ).
@@ -627,7 +627,7 @@
 
 ### 【版】本文（ラテン語）3
 
-<small>https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/deofficiis3_lat.htm</small>
+<small>⚠️海外サイト：https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/deofficiis3_lat.htm</small>
 
 
 > ( W. Miller, Cicero, Marcus Tullius. De Officiis, Cambridge, 1913 ).
