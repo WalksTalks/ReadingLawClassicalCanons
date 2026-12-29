@@ -44,5 +44,5 @@
 
 ## 別のリポジトリにあるもの
 
-- [江戸の医家四人の著作集](https://github.com/WalksTalks/edo-ika-chosakushu)（貝原益軒、三浦梅園、緒方洪庵の112作品の原文。機械で読み取ったままで校正しておらず、現代語訳もありません。対訳がまだない[『大和本草』](https://github.com/WalksTalks/edo-ika-chosakushu/blob/main/%E8%B2%9D%E5%8E%9F%E7%9B%8A%E8%BB%92/04_%E5%A4%A7%E5%92%8C%E6%9C%AC%E8%8D%89/README.md)も、全巻を収めています）
+- [江戸の医家四人の著作集](https://github.com/WalksTalks/edo-ika-chosakushu)（貝原益軒、三浦梅園、緒方洪庵の112作品の原文。機械で読み取ったままで校正しておらず、現代語訳もありません。[『大和本草』](https://github.com/WalksTalks/edo-ika-chosakushu/blob/main/%E8%B2%9D%E5%8E%9F%E7%9B%8A%E8%BB%92/04_%E5%A4%A7%E5%92%8C%E6%9C%AC%E8%8D%89/README.md)は全巻を収めています）
 - [平野重誠『一夕医話』](https://github.com/WalksTalks/isseki-iwa)（原文と現代語訳）
