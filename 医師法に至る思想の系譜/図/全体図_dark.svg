@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 1154" width="760" height="1154" role="img" aria-labelledby="t" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic UI','Yu Gothic',Meiryo,'Noto Sans CJK JP','Noto Sans JP',IPAGothic,sans-serif">
+<title id="t">古代からの三つの系統と舶来の系統が、医制と医師法で合わさる</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7d8590"/></marker></defs>
+<rect width="760" height="1154" fill="#0d1117"/>
+<text x="24" y="28" font-size="15" fill="#f0f6fc" font-weight="600">古代からの三つの系統と舶来の系統が、医制と医師法で合わさる</text>
+<text x="24" y="48" font-size="11.5" fill="#9198a1">矢印は考え方のつながりを示す。直接の引用や影響が証明されたという意味ではない。</text>
+<text x="24" y="80" font-size="13" fill="#f0f6fc" font-weight="600">古代に始まる三つの系統</text>
+<line x1="24" x2="554" y1="88" y2="88" stroke="#4493f8" stroke-width="2"/>
+<text x="570" y="80" font-size="13" fill="#f0f6fc" font-weight="600">舶来思想の系統</text>
+<line x1="570" x2="736" y1="88" y2="88" stroke="#db6d28" stroke-width="2"/>
+<g fill="none" stroke="#7d8590" stroke-width="1.25"><path d="M107 140V164" marker-end="url(#a)"/><path d="M289 140V164" marker-end="url(#a)"/><path d="M471 140V164" marker-end="url(#a)"/><path d="M653 140V266" marker-end="url(#a)"/><path d="M107 242V266" marker-end="url(#a)"/><path d="M289 242V266" marker-end="url(#a)"/><path d="M471 242V266" marker-end="url(#a)"/><path d="M107 362V386" marker-end="url(#a)"/><path d="M289 362V386" marker-end="url(#a)"/><path d="M471 362V386" marker-end="url(#a)"/><path d="M653 362V488" marker-end="url(#a)"/><path d="M198 464V488" marker-end="url(#a)"/><path d="M471 464V488" marker-end="url(#a)"/><path d="M289 566V590" marker-end="url(#a)"/><path d="M653 566V674" marker-end="url(#a)"/><path d="M289 650V674" marker-end="url(#a)"/><path d="M107 752V776" marker-end="url(#a)"/><path d="M289 752V776" marker-end="url(#a)"/><path d="M471 752V776" marker-end="url(#a)"/><path d="M653 752V776" marker-end="url(#a)"/><path d="M107 890V914" marker-end="url(#a)"/><path d="M289 890V914" marker-end="url(#a)"/><path d="M471 890V914" marker-end="url(#a)"/><path d="M653 890V914" marker-end="url(#a)"/><path d="M198 1010V1034" marker-end="url(#a)"/><path d="M653 1010V1034" marker-end="url(#a)"/></g>
+<rect x="24" y="96" width="166" height="44" rx="8" fill="none" stroke="#7d8590" stroke-width="1.25"/>
+<text x="107" y="123" font-size="13" fill="#f0f6fc" font-weight="600" text-anchor="middle">生命を預かる重い職</text>
+<rect x="206" y="96" width="166" height="44" rx="8" fill="none" stroke="#7d8590" stroke-width="1.25"/>
+<text x="289" y="123" font-size="13" fill="#f0f6fc" font-weight="600" text-anchor="middle">官が医の力量を試す</text>
+<rect x="388" y="96" width="166" height="44" rx="8" fill="none" stroke="#7d8590" stroke-width="1.25"/>
+<text x="471" y="123" font-size="13" fill="#f0f6fc" font-weight="600" text-anchor="middle">医療は仁政の一部</text>
+<rect x="570" y="96" width="166" height="44" rx="8" fill="#db6d28" fill-opacity="0.1" stroke="#db6d28" stroke-width="1.25"/>
+<text x="653" y="115" font-size="13" fill="#f0f6fc" font-weight="600" text-anchor="middle">西洋の衛生行政から</text>
+<text x="653" y="132" font-size="13" fill="#f0f6fc" font-weight="600" text-anchor="middle">憲法第25条へ</text>
+<rect x="24" y="164" width="166" height="78" rx="8" fill="none" stroke="#7d8590" stroke-width="1.25"/>
+<text x="36" y="188" font-size="13" fill="#f0f6fc" font-weight="600">唐『千金要方』</text>
+<text x="36" y="210" font-size="11.5" fill="#f0f6fc">「人命至重」と説く</text>
+<text x="36" y="228" font-size="11.5" fill="#f0f6fc">元と明の医戒の「司命」</text>
+<rect x="206" y="164" width="166" height="78" rx="8" fill="none" stroke="#7d8590" stroke-width="1.25"/>
+<text x="218" y="188" font-size="13" fill="#f0f6fc" font-weight="600">唐と日本の官医の試験</text>
+<text x="218" y="210" font-size="11.5" fill="#f0f6fc">太医署と医疾令</text>
+<text x="218" y="228" font-size="11.5" fill="#f0f6fc">元は開業を制限（1305年）</text>
+<rect x="388" y="164" width="166" height="78" rx="8" fill="none" stroke="#7d8590" stroke-width="1.25"/>
+<text x="400" y="188" font-size="13" fill="#f0f6fc" font-weight="600">中国の古典</text>
+<text x="400" y="210" font-size="11.5" fill="#f0f6fc">『周礼』の医師</text>
+<text x="400" y="228" font-size="11.5" fill="#f0f6fc">『孟子』の仁政と仁術</text>
+<rect x="24" y="266" width="166" height="96" rx="8" fill="none" stroke="#7d8590" stroke-width="1.25"/>
+<text x="36" y="290" font-size="13" fill="#f0f6fc" font-weight="600">江戸の医書</text>
+<text x="36" y="312" font-size="11.5" fill="#f0f6fc">貝原益軒『養生訓』</text>
+<text x="36" y="330" font-size="11.5" fill="#f0f6fc">多紀元徳『医家初訓』</text>
+<text x="36" y="348" font-size="11.5" fill="#f0f6fc">平野重誠『一夕医話』</text>
+<rect x="206" y="266" width="166" height="96" rx="8" fill="none" stroke="#7d8590" stroke-width="1.25"/>
+<text x="218" y="290" font-size="13" fill="#f0f6fc" font-weight="600">江戸の考試と良医論</text>
+<text x="218" y="312" font-size="11.5" fill="#f0f6fc">幕府医学館の考試</text>
+<text x="218" y="330" font-size="11.5" fill="#f0f6fc">益軒『大和本草』</text>
+<rect x="388" y="266" width="166" height="96" rx="8" fill="none" stroke="#7d8590" stroke-width="1.25"/>
+<text x="400" y="290" font-size="13" fill="#f0f6fc" font-weight="600">江戸の仁術と施薬</text>
+<text x="400" y="312" font-size="11.5" fill="#f0f6fc">「医は仁術」</text>
+<text x="400" y="330" font-size="11.5" fill="#f0f6fc">益軒『君子訓』</text>
+<text x="400" y="348" font-size="11.5" fill="#f0f6fc">三浦梅園の慈悲無尽</text>
+<rect x="570" y="266" width="166" height="96" rx="8" fill="#db6d28" fill-opacity="0.1" stroke="#db6d28" stroke-width="1.25"/>
+<text x="582" y="290" font-size="13" fill="#f0f6fc" font-weight="600">蘭学の「健康」</text>
+<text x="582" y="312" font-size="11.5" fill="#f0f6fc">緒方洪庵『病学通論』</text>
+<text x="582" y="330" font-size="11.5" fill="#f0f6fc">杉田成卿訳『医戒』</text>
+<rect x="24" y="386" width="348" height="78" rx="8" fill="none" stroke="#7d8590" stroke-width="1.25"/>
+<text x="36" y="410" font-size="13" fill="#f0f6fc" font-weight="600">長州藩の伺（1850年）・佐賀藩の達（1851年）</text>
+<text x="36" y="432" font-size="11.5" fill="#f0f6fc">人命に関わる重い職なので、無免許の者を取り締まる</text>
+<text x="36" y="450" font-size="11.5" fill="#f0f6fc">佐賀藩は医学寮の試験と開業免状を実施</text>
+<rect x="388" y="386" width="166" height="78" rx="8" fill="none" stroke="#7d8590" stroke-width="1.25"/>
+<text x="400" y="410" font-size="13" fill="#f0f6fc" font-weight="600">高階の建言（1868年）</text>
+<text x="400" y="432" font-size="11.5" fill="#f0f6fc">医は「御仁濟之御一端」</text>
+<text x="400" y="450" font-size="11.5" fill="#f0f6fc">西洋の医学校と病院を紹介</text>
+<rect x="24" y="488" width="530" height="78" rx="8" fill="#4493f8" fill-opacity="0.12" stroke="#4493f8" stroke-width="2"/>
+<text x="36" y="512" font-size="13" fill="#f0f6fc" font-weight="600">布告第1039号（明治元年12月）　三つの系統が合わさる</text>
+<text x="36" y="534" font-size="11.5" fill="#f0f6fc">「不容易職」「聖朝仁慈」「試考シ免許」が一文にそろう</text>
+<text x="36" y="552" font-size="11.5" fill="#f0f6fc">全国の医師に免許制を予告する</text>
+<rect x="570" y="488" width="166" height="78" rx="8" fill="#db6d28" fill-opacity="0.1" stroke="#db6d28" stroke-width="1.25"/>
+<text x="582" y="512" font-size="13" fill="#f0f6fc" font-weight="600">西洋の衛生行政</text>
+<text x="582" y="534" font-size="11.5" fill="#f0f6fc">長与専斎らが</text>
+<text x="582" y="552" font-size="11.5" fill="#f0f6fc">制度に取り入れる</text>
+<rect x="24" y="590" width="530" height="60" rx="8" fill="none" stroke="#7d8590" stroke-width="1.25"/>
+<text x="36" y="614" font-size="13" fill="#f0f6fc" font-weight="600">大学東校と東校の規則（明治2年〜5年）</text>
+<text x="36" y="636" font-size="11.5" fill="#f0f6fc">「司命ノ職」「其任最モ至重」から「健康ヲ保護スル」医学へ</text>
+<rect x="24" y="674" width="712" height="78" rx="8" fill="#4493f8" fill-opacity="0.12" stroke="#4493f8" stroke-width="2"/>
+<text x="36" y="698" font-size="13" fill="#f0f6fc" font-weight="600">医制（明治7年8月）　舶来の系統が加わる</text>
+<text x="36" y="720" font-size="11.5" fill="#f0f6fc">根拠は「人民ノ健康ヲ保護」へ。試験、免状、病院、届出を制度にする</text>
+<text x="36" y="738" font-size="11.5" fill="#f0f6fc">「司命」「仁」「性命」の語は、本文に一つもない</text>
+<rect x="24" y="776" width="166" height="114" rx="8" fill="none" stroke="#7d8590" stroke-width="1.25"/>
+<text x="36" y="800" font-size="13" fill="#f0f6fc" font-weight="600">条文からは消える</text>
+<text x="36" y="822" font-size="11.5" fill="#f0f6fc">1906年の議会の説明では</text>
+<text x="36" y="840" font-size="11.5" fill="#f0f6fc">「非常ニ重且大ナルモノ」</text>
+<rect x="206" y="776" width="166" height="114" rx="8" fill="none" stroke="#7d8590" stroke-width="1.25"/>
+<text x="218" y="800" font-size="13" fill="#f0f6fc" font-weight="600">試験と免許の規則</text>
+<text x="218" y="822" font-size="11.5" fill="#f0f6fc">医学校通則（1882年）</text>
+<text x="218" y="840" font-size="11.5" fill="#f0f6fc">医師免許規則（1883年）</text>
+<text x="218" y="858" font-size="11.5" fill="#f0f6fc">専門学校令（1903年）</text>
+<text x="218" y="876" font-size="11.5" fill="#f0f6fc">医師法（1906年）</text>
+<rect x="388" y="776" width="166" height="114" rx="8" fill="none" stroke="#7d8590" stroke-width="1.25"/>
+<text x="400" y="800" font-size="13" fill="#f0f6fc" font-weight="600">救済の定めに残る</text>
+<text x="400" y="822" font-size="11.5" fill="#f0f6fc">医制は極貧の患者から</text>
+<text x="400" y="840" font-size="11.5" fill="#f0f6fc">入院料を取らない</text>
+<text x="400" y="858" font-size="11.5" fill="#f0f6fc">恤救規則（1874年）</text>
+<rect x="570" y="776" width="166" height="114" rx="8" fill="#db6d28" fill-opacity="0.1" stroke="#db6d28" stroke-width="1.25"/>
+<text x="582" y="800" font-size="13" fill="#f0f6fc" font-weight="600">衛生行政と生存権</text>
+<text x="582" y="822" font-size="11.5" fill="#f0f6fc">医制以来の衛生行政に、</text>
+<text x="582" y="840" font-size="11.5" fill="#f0f6fc">西洋の生存権の思想が</text>
+<text x="582" y="858" font-size="11.5" fill="#f0f6fc">大正期に加わる</text>
+<text x="582" y="876" font-size="11.5" fill="#f0f6fc">（福田徳三、森戸辰男）</text>
+<rect x="24" y="914" width="348" height="96" rx="8" fill="none" stroke="#7d8590" stroke-width="1.25"/>
+<text x="36" y="938" font-size="13" fill="#f0f6fc" font-weight="600">国民医療法（1942年）</text>
+<text x="36" y="960" font-size="11.5" fill="#f0f6fc">「國民體力ノ向上ニ寄與スル」ことが医師の「本分」</text>
+<text x="36" y="978" font-size="11.5" fill="#f0f6fc">厚生大臣は「職責ノ重大」から説明した</text>
+<text x="36" y="996" font-size="11.5" fill="#f0f6fc">免許のない者の医業を禁じる</text>
+<rect x="388" y="914" width="166" height="96" rx="8" fill="none" stroke="#7d8590" stroke-width="1.25"/>
+<text x="400" y="938" font-size="13" fill="#f0f6fc" font-weight="600">医師法に条文はない</text>
+<text x="400" y="960" font-size="11.5" fill="#f0f6fc">1948年の審議で根拠に</text>
+<text x="400" y="978" font-size="11.5" fill="#f0f6fc">挙がったのは、仁政でなく</text>
+<text x="400" y="996" font-size="11.5" fill="#f0f6fc">憲法第25条</text>
+<rect x="570" y="914" width="166" height="96" rx="8" fill="#db6d28" fill-opacity="0.1" stroke="#db6d28" stroke-width="1.25"/>
+<text x="582" y="938" font-size="13" fill="#f0f6fc" font-weight="600">日本国憲法 第25条</text>
+<text x="582" y="960" font-size="11.5" fill="#f0f6fc">1946年公布。生存権と、</text>
+<text x="582" y="978" font-size="11.5" fill="#f0f6fc">「公衆衛生の向上及び</text>
+<text x="582" y="996" font-size="11.5" fill="#f0f6fc">増進」に努める国</text>
+<rect x="24" y="1034" width="712" height="96" rx="8" fill="#4493f8" fill-opacity="0.12" stroke="#4493f8" stroke-width="2"/>
+<text x="36" y="1058" font-size="13" fill="#f0f6fc" font-weight="600">医師法（1948年）　国民の健康な生活のための、試験と免許</text>
+<text x="36" y="1080" font-size="11.5" fill="#f0f6fc">第1条：公衆衛生の向上と「國民の健康な生活」の確保を、医師の務めとする</text>
+<text x="36" y="1098" font-size="11.5" fill="#f0f6fc">第2条、第17条：国家試験に合格し、免許を受けた医師だけが医業を行う</text>
+<text x="36" y="1116" font-size="11.5" fill="#f0f6fc">第19条：正当な事由がなければ、診療の求めを拒めない</text>
+</svg>
