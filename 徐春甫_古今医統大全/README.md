@@ -9,12 +9,19 @@
 
 ## 原文と訳について
 
-- 原文の出典：GitHub で公開されている電子テキスト二種（[ShiraTheMogul/fanyahanwen-corpus](https://github.com/ShiraTheMogul/fanyahanwen-corpus)、[lhw828/GuWen](https://github.com/lhw828/GuWen)）。元は簡体字なので、繁体字に戻しました。古典の本文は公有領域です。
+- 原文の出典：GitHub で公開されている電子テキスト二種（[ShiraTheMogul/fanyahanwen-corpus](https://github.com/ShiraTheMogul/fanyahanwen-corpus)、[lhw828/GuWen](https://github.com/lhw828/GuWen)）。元は簡体字なので、繁体字に戻しました。利用条件は「[ライセンス](#ライセンス)」にあります。
 - 京都大学附属図書館蔵の万治三年（1660）跋刊本（[富士川文庫 RB00002494](https://rmda.kulib.kyoto-u.ac.jp/item/rb00002494)）の画像を見て、抜けた字、意味の通らない字、抜けた小見出しを直しました。一字ずつの校正はしていません。**薬の分量も一つずつは照合していません。** 引用するときは画像で確かめてください。
 - 訳は Claude（AI）による試訳です。専門家の校閲も、通読しての校正も受けていません。
 - 訳文のない段落がないこと、原文の字が抜けていないことは、機械で確かめました。薬の分量の訳は、原文と機械で突き合わせ、食い違いを直しました。
 - 巻99の一節（房中術のうち、若年者を対象とする部分）は、有害なため原文も訳も省き、注だけにしました。
 - 各巻の頭にある目録は省きました。細かい凡例と注意は、各ファイルの冒頭にあります。
+
+## ライセンス
+
+- **訳文・注記・目次など、新しく加えた部分**：MIT ライセンスです（このリポジトリの [LICENSE](../LICENSE)）。
+- **原文の電子テキスト**：MIT ではありません。ほかの方が作ったもので、次の二つによります。
+  - [ShiraTheMogul/fanyahanwen-corpus](https://github.com/ShiraTheMogul/fanyahanwen-corpus)：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)（⚠️海外サイト）と表示されています。本文はこちらを基に、繁体字に直し、抜けた字などを刊本の画像で補いました。原文を使うときは、この条件（出典の表示と、同じ条件での公開）に従ってください。
+  - [lhw828/GuWen](https://github.com/lhw828/GuWen)：照合に使いました。利用条件の表示が見つからず、確認できていません。
 
 ## 目次
 
