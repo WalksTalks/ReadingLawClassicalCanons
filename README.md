@@ -1,5 +1,5 @@
 # ReadingLawClassicalCanons
-原文日本語Claude訳を読むレポジトリ
+法律の古典、Claude訳を読むレポジトリ
 
 ## 外部リンクの表記
 
